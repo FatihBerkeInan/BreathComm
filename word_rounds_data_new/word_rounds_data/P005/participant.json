@@ -1,0 +1,50 @@
+{
+  "participant_id": "P005",
+  "created": "2026-11-02T22:41:34",
+  "mapping": {
+    "YES": "T01",
+    "NO": "T07",
+    "HELP": "T12",
+    "WATER": "T11",
+    "STOP": "T04",
+    "PAIN": "T08",
+    "MORE": "T10",
+    "BATHROOM": "T09"
+  },
+  "mapping_seed": 562679941,
+  "baseline": {
+    "amplitude": 64.62101476097907,
+    "t_insp": 0.8609090909083079,
+    "rate_bpm": 10.53185887310068,
+    "breath_duration": 5.696999999994818,
+    "n_breaths": 11,
+    "source": "inspiration_only",
+    "inactive_gap_s": 4.786999999995646,
+    "signal_semantics": "inspiration_only",
+    "expiration_measured": false,
+    "rate_definition": "inspiration_onset_frequency",
+    "inactive_meaning": "expiration_or_hold_not_distinguished"
+  },
+  "calibrations": [
+    {
+      "time": "2026-11-02T22:42:37",
+      "file": "calibration_20261102_224237.csv",
+      "n_breaths": 11,
+      "n_inspirations": 11,
+      "amplitude": 64.62101476097907,
+      "amplitude_sd": 27.777287785822924,
+      "t_insp": 0.8609090909083079,
+      "t_insp_sd": 0.30787998090888546,
+      "inactive_gap_s": 4.786999999995646,
+      "inactive_gap_sd": 4.87216184049307,
+      "breath_duration": 5.696999999994818,
+      "breath_duration_sd": 4.75134096860654,
+      "rate_bpm": 10.53185887310068,
+      "signal_semantics": "inspiration_only",
+      "expiration_measured": false,
+      "inactive_meaning": "expiration_or_hold_not_distinguished",
+      "detection_threshold": 33.53970226387318,
+      "detection_baseline": 11.79676723361926
+    }
+  ]
+}

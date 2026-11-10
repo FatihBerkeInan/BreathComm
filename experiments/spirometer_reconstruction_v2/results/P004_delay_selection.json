@@ -1,0 +1,98 @@
+[
+  {
+    "subject": "P004",
+    "delay_seconds": 0.25,
+    "held_round": 1,
+    "training_rounds": [
+      2,
+      3
+    ],
+    "chosen": "ridge100",
+    "inner_mse": {
+      "ridge100": 1790.5606718077,
+      "hgb_original": 2176.3036226978716,
+      "rich_hgb": 1997.4487853568758,
+      "fast_hgb": 2155.181846455061
+    }
+  },
+  {
+    "subject": "P004",
+    "delay_seconds": 0.25,
+    "held_round": 2,
+    "training_rounds": [
+      1,
+      3
+    ],
+    "chosen": "fast_hgb",
+    "inner_mse": {
+      "ridge100": 3839.90069432096,
+      "hgb_original": 3797.867379363064,
+      "rich_hgb": 3806.835628744642,
+      "fast_hgb": 3764.778164541269
+    }
+  },
+  {
+    "subject": "P004",
+    "delay_seconds": 0.25,
+    "held_round": 3,
+    "training_rounds": [
+      1,
+      2
+    ],
+    "chosen": "fast_hgb",
+    "inner_mse": {
+      "ridge100": 5158.358001181826,
+      "hgb_original": 5114.073959375483,
+      "rich_hgb": 5089.535891752155,
+      "fast_hgb": 5054.99622467597
+    }
+  },
+  {
+    "subject": "P004",
+    "delay_seconds": 0.5,
+    "held_round": 1,
+    "training_rounds": [
+      2,
+      3
+    ],
+    "chosen": "ridge100",
+    "inner_mse": {
+      "ridge100": 1781.7532065936175,
+      "hgb_original": 2180.5158313280026,
+      "rich_hgb": 1942.848886044686,
+      "fast_hgb": 2207.1621878049073
+    }
+  },
+  {
+    "subject": "P004",
+    "delay_seconds": 0.5,
+    "held_round": 2,
+    "training_rounds": [
+      1,
+      3
+    ],
+    "chosen": "fast_hgb",
+    "inner_mse": {
+      "ridge100": 3727.5116699501095,
+      "hgb_original": 3683.0963022990677,
+      "rich_hgb": 3767.4884183723498,
+      "fast_hgb": 3666.8231524659727
+    }
+  },
+  {
+    "subject": "P004",
+    "delay_seconds": 0.5,
+    "held_round": 3,
+    "training_rounds": [
+      1,
+      2
+    ],
+    "chosen": "hgb_original",
+    "inner_mse": {
+      "ridge100": 5114.29091646612,
+      "hgb_original": 5022.355020343965,
+      "rich_hgb": 5126.188882355775,
+      "fast_hgb": 5066.285696771873
+    }
+  }
+]

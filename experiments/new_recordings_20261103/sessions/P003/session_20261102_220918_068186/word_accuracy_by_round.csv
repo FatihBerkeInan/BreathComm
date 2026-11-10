@@ -1,0 +1,10 @@
+inputs,test_round,selected_model,correct,n
+Respiratory belt,1,dtw,1,8
+Respiratory belt,2,centroid,2,8
+Respiratory belt,3,ridge_1000,4,8
+EMG,1,centroid,0,8
+EMG,2,centroid,0,8
+EMG,3,centroid,0,8
+Belt + EMG,1,ridge_10,0,8
+Belt + EMG,2,dtw,4,8
+Belt + EMG,3,centroid,1,8

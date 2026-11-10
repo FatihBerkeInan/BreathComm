@@ -1,0 +1,18 @@
+Preparing causal sensor features
+Prepared round 1: 2220 regression samples; 8 word trials
+Prepared round 2: 2220 regression samples; 8 word trials
+Prepared round 3: 2220 regression samples; 8 word trials
+Reused completed reconstruction fits; classification rerun
+Word selection {'inputs': 'Respiratory belt', 'test_round': 1, 'features': 'Respiratory belt|shape', 'model': 'ridge.1', 'inner_correct': 8, 'inner_n': 16, 'correct': 4, 'n': 8}
+Word selection {'inputs': 'EMG', 'test_round': 1, 'features': 'EMG|original', 'model': 'ridge.1', 'inner_correct': 5, 'inner_n': 16, 'correct': 1, 'n': 8}
+Word selection {'inputs': 'Belt + EMG', 'test_round': 1, 'features': 'Belt + EMG|original', 'model': 'centroid', 'inner_correct': 6, 'inner_n': 16, 'correct': 2, 'n': 8}
+Word selection {'inputs': 'Any inputs', 'test_round': 1, 'features': 'Respiratory belt|shape', 'model': 'ridge.1', 'inner_correct': 8, 'inner_n': 16, 'correct': 4, 'n': 8}
+Word selection {'inputs': 'Respiratory belt', 'test_round': 2, 'features': 'Respiratory belt|shape', 'model': 'centroid', 'inner_correct': 9, 'inner_n': 16, 'correct': 4, 'n': 8}
+Word selection {'inputs': 'EMG', 'test_round': 2, 'features': 'EMG|summary', 'model': 'centroid', 'inner_correct': 4, 'inner_n': 16, 'correct': 2, 'n': 8}
+Word selection {'inputs': 'Belt + EMG', 'test_round': 2, 'features': 'Belt + EMG|shape', 'model': 'ridge.1', 'inner_correct': 4, 'inner_n': 16, 'correct': 2, 'n': 8}
+Word selection {'inputs': 'Any inputs', 'test_round': 2, 'features': 'Respiratory belt|shape', 'model': 'centroid', 'inner_correct': 9, 'inner_n': 16, 'correct': 4, 'n': 8}
+Word selection {'inputs': 'Respiratory belt', 'test_round': 3, 'features': 'Respiratory belt|reconstructed_spiro', 'model': 'centroid', 'inner_correct': 8, 'inner_n': 16, 'correct': 4, 'n': 8}
+Word selection {'inputs': 'EMG', 'test_round': 3, 'features': 'EMG|summary', 'model': 'ridge.1', 'inner_correct': 4, 'inner_n': 16, 'correct': 0, 'n': 8}
+Word selection {'inputs': 'Belt + EMG', 'test_round': 3, 'features': 'Belt + EMG|summary', 'model': 'centroid', 'inner_correct': 4, 'inner_n': 16, 'correct': 1, 'n': 8}
+Word selection {'inputs': 'Any inputs', 'test_round': 3, 'features': 'Respiratory belt|reconstructed_spiro', 'model': 'centroid', 'inner_correct': 8, 'inner_n': 16, 'correct': 4, 'n': 8}
+FINISHED [{"inputs": "Respiratory belt", "r2": 0.5384982605508204, "r": 0.7339043115052222, "rmse": 395.0005305305356}, {"inputs": "EMG", "r2": -0.0153582142622843, "r": 0.0445642380309988, "rmse": 585.8961593041007}, {"inputs": "Belt + EMG", "r2": 0.5183708897409063, "r": 0.720630276499814, "rmse": 403.5221436006725}] [{"inputs": "Respiratory belt", "correct": 12, "n": 24, "accuracy_percent": 50.0}, {"inputs": "EMG", "correct": 3, "n": 24, "accuracy_percent": 12.5}, {"inputs": "Belt + EMG", "correct": 5, "n": 24, "accuracy_percent": 20.833333333333336}, {"inputs": "Any inputs", "correct": 12, "n": 24, "accuracy_percent": 50.0}]

@@ -1,0 +1,26 @@
+{
+  "version": "spirometer_reconstruction_v2",
+  "cohort": [
+    "P002",
+    "P004",
+    "P005",
+    "P006__final_",
+    "P007",
+    "P008__fin_"
+  ],
+  "historical_subject": "P001_historical",
+  "source_sha256": {
+    "evaluate.py": "28b0378a288cd8f958742a334f801e008edcc49ab94817adcf10b2349bc24126",
+    "evaluate_delay.py": "cdc4bac4d6e354c1f880f4212e9da80fc703e7cb41ef17433c5c6731a2a8bf81",
+    "offline_guard.py": "31b2a56ff98b6a58368dea73dcf7792931c6f9fe653b8395a190e82c94f3a8d1",
+    "pipeline.py": "647d33d2b9cdc5982c9058b2e33a464f88be560ab578e86713473e0e3860b5b4",
+    "report.py": "31794e17c638ad80e960adff74ca1e6c53732740a09b9018e29322d5fc992f56",
+    "verify.py": "c5c38e079aa237b9e8ad1c63c771c1d06c7cd436dffb027b23d8c0c22abe566f"
+  },
+  "immediate_candidates": 10,
+  "fixed_added_latencies_s": [
+    0.25,
+    0.5
+  ],
+  "working_defaults_unchanged": true
+}

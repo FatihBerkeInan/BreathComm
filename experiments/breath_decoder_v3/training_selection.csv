@@ -1,0 +1,64 @@
+subject,sensor,test_round,kind,gap_weight,inner_correct,inner_n,training_breaths
+P002,EMG,1,trees,2.0,10,16,42
+P002,EMG,2,logistic_regularized,2.0,8,16,42
+P002,EMG,3,logistic_regularized,2.0,8,16,42
+P002,Belt,1,logistic_regularized,2.0,12,16,48
+P002,Belt,2,logistic_regularized,2.0,13,16,48
+P002,Belt,3,trees,2.0,12,16,48
+P002,Belt + EMG,1,trees,2.0,14,16,48
+P002,Belt + EMG,2,trees,2.0,13,16,48
+P002,Belt + EMG,3,trees,2.0,12,16,48
+P003,EMG,1,trees,0.0,3,16,48
+P003,EMG,2,trees,0.0,3,16,48
+P003,EMG,3,trees,0.0,4,16,48
+P003,Belt,1,logistic_regularized,2.0,2,16,15
+P003,Belt,2,trees,2.0,3,16,24
+P003,Belt,3,logistic,0.0,4,16,27
+P003,Belt + EMG,1,trees,0.0,1,16,15
+P003,Belt + EMG,2,trees,0.0,2,16,24
+P003,Belt + EMG,3,logistic_regularized,0.5,4,16,27
+P004,EMG,1,trees,0.0,5,16,48
+P004,EMG,2,logistic_regularized,2.0,3,16,48
+P004,EMG,3,trees,2.0,6,16,48
+P004,Belt,1,logistic,0.5,1,16,21
+P004,Belt,2,logistic,0.0,1,16,24
+P004,Belt,3,trees,0.5,6,16,33
+P004,Belt + EMG,1,logistic,0.0,2,16,21
+P004,Belt + EMG,2,logistic_regularized,0.0,2,16,24
+P004,Belt + EMG,3,trees,2.0,6,16,33
+P005,EMG,1,trees,0.0,6,16,48
+P005,EMG,2,logistic_regularized,2.0,2,16,48
+P005,EMG,3,logistic_regularized,0.0,4,16,48
+P005,Belt,1,trees,2.0,8,16,45
+P005,Belt,2,trees,2.0,4,16,36
+P005,Belt,3,trees,2.0,7,16,33
+P005,Belt + EMG,1,logistic_regularized,2.0,9,16,45
+P005,Belt + EMG,2,trees,2.0,5,16,36
+P005,Belt + EMG,3,logistic_regularized,2.0,5,16,33
+P006__final_,EMG,1,logistic_regularized,2.0,2,16,48
+P006__final_,EMG,2,logistic_regularized,0.5,3,16,48
+P006__final_,EMG,3,logistic_regularized,0.5,4,16,48
+P006__final_,Belt,1,trees,2.0,13,16,39
+P006__final_,Belt,2,trees,2.0,9,16,39
+P006__final_,Belt,3,logistic_regularized,2.0,11,16,42
+P006__final_,Belt + EMG,1,trees,2.0,12,16,39
+P006__final_,Belt + EMG,2,trees,2.0,9,16,39
+P006__final_,Belt + EMG,3,trees,2.0,10,16,42
+P007,EMG,1,logistic_regularized,0.0,6,16,48
+P007,EMG,2,trees,0.0,5,16,48
+P007,EMG,3,trees,0.5,3,16,48
+P007,Belt,1,logistic_regularized,2.0,12,16,48
+P007,Belt,2,logistic_regularized,2.0,11,16,48
+P007,Belt,3,trees,2.0,13,16,48
+P007,Belt + EMG,1,trees,2.0,11,16,48
+P007,Belt + EMG,2,logistic_regularized,2.0,11,16,48
+P007,Belt + EMG,3,trees,2.0,13,16,48
+P008__fin_,EMG,1,logistic_regularized,0.0,4,16,48
+P008__fin_,EMG,2,trees,0.0,5,16,48
+P008__fin_,EMG,3,logistic_regularized,0.5,5,16,48
+P008__fin_,Belt,1,trees,2.0,10,16,48
+P008__fin_,Belt,2,logistic_regularized,2.0,12,16,48
+P008__fin_,Belt,3,logistic_regularized,2.0,13,16,48
+P008__fin_,Belt + EMG,1,trees,2.0,11,16,48
+P008__fin_,Belt + EMG,2,trees,2.0,11,16,48
+P008__fin_,Belt + EMG,3,logistic_regularized,2.0,13,16,48

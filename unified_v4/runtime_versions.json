@@ -1,0 +1,11 @@
+{
+  "python": "3.12.7",
+  "numpy": "1.26.4",
+  "pandas": "2.2.2",
+  "scipy": "1.12.0",
+  "scikit-learn": "1.5.1",
+  "joblib": "1.4.2",
+  "matplotlib": "3.9.2",
+  "ipympl": "0.9.6",
+  "nbformat": "5.10.4"
+}

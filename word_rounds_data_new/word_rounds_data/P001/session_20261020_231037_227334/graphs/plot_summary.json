@@ -1,0 +1,14 @@
+{
+  "participant": "P001",
+  "session": "session_20261020_231037_227334",
+  "samples": 489811,
+  "duration_s": 408.164795,
+  "inspirations": 10,
+  "files": [
+    "P001_calibration.png",
+    "P001_round_1.png",
+    "P001_round_2.png",
+    "P001_round_3.png",
+    "P001_session_overview.png"
+  ]
+}

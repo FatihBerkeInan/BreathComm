@@ -1,0 +1,1703 @@
+{
+  "participant": "P002",
+  "created": "2026-11-02T20:47:42.564984-05:00",
+  "source": "serial",
+  "acquisition": {
+    "source": "serial",
+    "sim_mode": "follow",
+    "port": "COM4",
+    "baud": 500000,
+    "spiro_signal": "sensor",
+    "columns": "timestamp,spiro,emg,resp_belt",
+    "time_scale": 0.001,
+    "use_host_time": false,
+    "auto_zero": true,
+    "nominal_fs": 1200.0,
+    "device_protocol": "breathcomm_r4"
+  },
+  "seed": 211323558,
+  "sequence": [
+    {
+      "round": 1,
+      "position": 1,
+      "word": "STOP"
+    },
+    {
+      "round": 1,
+      "position": 2,
+      "word": "MORE"
+    },
+    {
+      "round": 1,
+      "position": 3,
+      "word": "YES"
+    },
+    {
+      "round": 1,
+      "position": 4,
+      "word": "PAIN"
+    },
+    {
+      "round": 1,
+      "position": 5,
+      "word": "HELP"
+    },
+    {
+      "round": 1,
+      "position": 6,
+      "word": "BATHROOM"
+    },
+    {
+      "round": 1,
+      "position": 7,
+      "word": "WATER"
+    },
+    {
+      "round": 1,
+      "position": 8,
+      "word": "NO"
+    },
+    {
+      "round": 2,
+      "position": 1,
+      "word": "BATHROOM"
+    },
+    {
+      "round": 2,
+      "position": 2,
+      "word": "NO"
+    },
+    {
+      "round": 2,
+      "position": 3,
+      "word": "HELP"
+    },
+    {
+      "round": 2,
+      "position": 4,
+      "word": "YES"
+    },
+    {
+      "round": 2,
+      "position": 5,
+      "word": "MORE"
+    },
+    {
+      "round": 2,
+      "position": 6,
+      "word": "PAIN"
+    },
+    {
+      "round": 2,
+      "position": 7,
+      "word": "WATER"
+    },
+    {
+      "round": 2,
+      "position": 8,
+      "word": "STOP"
+    },
+    {
+      "round": 3,
+      "position": 1,
+      "word": "MORE"
+    },
+    {
+      "round": 3,
+      "position": 2,
+      "word": "NO"
+    },
+    {
+      "round": 3,
+      "position": 3,
+      "word": "BATHROOM"
+    },
+    {
+      "round": 3,
+      "position": 4,
+      "word": "YES"
+    },
+    {
+      "round": 3,
+      "position": 5,
+      "word": "PAIN"
+    },
+    {
+      "round": 3,
+      "position": 6,
+      "word": "HELP"
+    },
+    {
+      "round": 3,
+      "position": 7,
+      "word": "WATER"
+    },
+    {
+      "round": 3,
+      "position": 8,
+      "word": "STOP"
+    }
+  ],
+  "mapping": {
+    "YES": "T06",
+    "NO": "T12",
+    "HELP": "T01",
+    "WATER": "T10",
+    "STOP": "T07",
+    "PAIN": "T11",
+    "MORE": "T05",
+    "BATHROOM": "T04"
+  },
+  "units": "Source device units; timestamps in seconds",
+  "range_convention": "start inclusive, end exclusive",
+  "flow_zero_adc": null,
+  "calibration_signal": "sensor",
+  "word_preview_s": 2.0,
+  "template_config": {
+    "depth_levels": {
+      "S": 0.75,
+      "M": 1.25,
+      "D": 1.75
+    },
+    "length_factors": {
+      "short": 0.5,
+      "normal": 1.0,
+      "long": 1.5
+    },
+    "hold_s": 0.8,
+    "max_duration_s": 12.0,
+    "tail_s": 0.4,
+    "fs": 100.0,
+    "scale_timing_to_baseline": true,
+    "ti_limits": [
+      0.6,
+      3.5
+    ],
+    "te_limits": [
+      0.8,
+      4.5
+    ]
+  },
+  "inspiration_gap_pairs_s_before_compression": {
+    "T01": [
+      0.6,
+      1.2
+    ],
+    "T02": [
+      0.6,
+      1.8
+    ],
+    "T03": [
+      0.6,
+      2.4
+    ],
+    "T04": [
+      1.2,
+      0.6
+    ],
+    "T05": [
+      1.2,
+      1.8
+    ],
+    "T06": [
+      1.2,
+      2.4
+    ],
+    "T07": [
+      1.8,
+      0.6
+    ],
+    "T08": [
+      1.8,
+      1.2
+    ],
+    "T09": [
+      1.8,
+      2.4
+    ],
+    "T10": [
+      2.4,
+      0.6
+    ],
+    "T11": [
+      2.4,
+      1.2
+    ],
+    "T12": [
+      2.4,
+      1.8
+    ]
+  },
+  "device_firmware": "BreathComm_R4_Buffered_v1.1",
+  "sensor_semantics": "inspiration_only; baseline = expiration or hold, not distinguished",
+  "status": "recording",
+  "ranges": [
+    {
+      "phase": "calibration_countdown",
+      "round": "",
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 937.890247,
+      "end_source_s": 940.890247,
+      "start_session_s": 0.0,
+      "end_session_s": 3.0,
+      "status": "complete"
+    },
+    {
+      "phase": "calibration",
+      "round": "",
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 940.890247,
+      "end_source_s": 1000.890247,
+      "start_session_s": 3.0,
+      "end_session_s": 63.0,
+      "status": "planned"
+    },
+    {
+      "phase": "preparation",
+      "round": "",
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1000.890247,
+      "end_source_s": 1001.2818112345999,
+      "start_session_s": 63.0,
+      "end_session_s": 63.391564234599855,
+      "status": "planned"
+    },
+    {
+      "phase": "round_countdown",
+      "round": 1,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1001.2818112345999,
+      "end_source_s": 1004.2818112345999,
+      "start_session_s": 63.391564234599855,
+      "end_session_s": 66.39156423459985,
+      "status": "planned"
+    },
+    {
+      "phase": "word_preview",
+      "round": 1,
+      "position": 1,
+      "word": "STOP",
+      "template_id": "T07",
+      "start_source_s": 1004.2818112345999,
+      "end_source_s": 1006.2818112345999,
+      "start_session_s": 66.39156423459985,
+      "end_session_s": 68.39156423459985,
+      "status": "planned"
+    },
+    {
+      "phase": "word",
+      "round": 1,
+      "position": 1,
+      "word": "STOP",
+      "template_id": "T07",
+      "start_source_s": 1006.2818112345999,
+      "end_source_s": 1014.2599779012619,
+      "start_session_s": 68.39156423459985,
+      "end_session_s": 76.36973090126185,
+      "status": "planned"
+    },
+    {
+      "phase": "rest",
+      "round": 1,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1014.2599779012619,
+      "end_source_s": 1016.2599779012619,
+      "start_session_s": 76.36973090126185,
+      "end_session_s": 78.36973090126185,
+      "status": "planned"
+    },
+    {
+      "phase": "word_preview",
+      "round": 1,
+      "position": 2,
+      "word": "MORE",
+      "template_id": "T05",
+      "start_source_s": 1016.2599779012619,
+      "end_source_s": 1018.2599779012619,
+      "start_session_s": 78.36973090126185,
+      "end_session_s": 80.36973090126185,
+      "status": "planned"
+    },
+    {
+      "phase": "word",
+      "round": 1,
+      "position": 2,
+      "word": "MORE",
+      "template_id": "T05",
+      "start_source_s": 1018.2599779012619,
+      "end_source_s": 1027.755019567923,
+      "start_session_s": 80.36973090126185,
+      "end_session_s": 89.86477256792296,
+      "status": "planned"
+    },
+    {
+      "phase": "rest",
+      "round": 1,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1027.755019567923,
+      "end_source_s": 1029.755019567923,
+      "start_session_s": 89.86477256792296,
+      "end_session_s": 91.86477256792296,
+      "status": "planned"
+    },
+    {
+      "phase": "word_preview",
+      "round": 1,
+      "position": 3,
+      "word": "YES",
+      "template_id": "T06",
+      "start_source_s": 1029.755019567923,
+      "end_source_s": 1031.755019567923,
+      "start_session_s": 91.86477256792296,
+      "end_session_s": 93.86477256792296,
+      "status": "planned"
+    },
+    {
+      "phase": "word",
+      "round": 1,
+      "position": 3,
+      "word": "YES",
+      "template_id": "T06",
+      "start_source_s": 1031.755019567923,
+      "end_source_s": 1040.0163112345858,
+      "start_session_s": 93.86477256792296,
+      "end_session_s": 102.12606423458578,
+      "status": "planned"
+    },
+    {
+      "phase": "rest",
+      "round": 1,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1040.0163112345858,
+      "end_source_s": 1042.0163112345858,
+      "start_session_s": 102.12606423458578,
+      "end_session_s": 104.12606423458578,
+      "status": "planned"
+    },
+    {
+      "phase": "word_preview",
+      "round": 1,
+      "position": 4,
+      "word": "PAIN",
+      "template_id": "T11",
+      "start_source_s": 1042.0163112345858,
+      "end_source_s": 1044.0163112345858,
+      "start_session_s": 104.12606423458578,
+      "end_session_s": 106.12606423458578,
+      "status": "planned"
+    },
+    {
+      "phase": "word",
+      "round": 1,
+      "position": 4,
+      "word": "PAIN",
+      "template_id": "T11",
+      "start_source_s": 1044.0163112345858,
+      "end_source_s": 1054.1113529012468,
+      "start_session_s": 106.12606423458578,
+      "end_session_s": 116.2211059012468,
+      "status": "planned"
+    },
+    {
+      "phase": "rest",
+      "round": 1,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1054.1113529012468,
+      "end_source_s": 1056.1113529012468,
+      "start_session_s": 116.2211059012468,
+      "end_session_s": 118.2211059012468,
+      "status": "planned"
+    },
+    {
+      "phase": "word_preview",
+      "round": 1,
+      "position": 5,
+      "word": "HELP",
+      "template_id": "T01",
+      "start_source_s": 1056.1113529012468,
+      "end_source_s": 1058.1113529012468,
+      "start_session_s": 118.2211059012468,
+      "end_session_s": 120.2211059012468,
+      "status": "planned"
+    },
+    {
+      "phase": "word",
+      "round": 1,
+      "position": 5,
+      "word": "HELP",
+      "template_id": "T01",
+      "start_source_s": 1058.1113529012468,
+      "end_source_s": 1066.406394567908,
+      "start_session_s": 120.2211059012468,
+      "end_session_s": 128.51614756790786,
+      "status": "planned"
+    },
+    {
+      "phase": "rest",
+      "round": 1,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1066.406394567908,
+      "end_source_s": 1068.406394567908,
+      "start_session_s": 128.51614756790786,
+      "end_session_s": 130.51614756790786,
+      "status": "planned"
+    },
+    {
+      "phase": "word_preview",
+      "round": 1,
+      "position": 6,
+      "word": "BATHROOM",
+      "template_id": "T04",
+      "start_source_s": 1068.406394567908,
+      "end_source_s": 1070.406394567908,
+      "start_session_s": 130.51614756790786,
+      "end_session_s": 132.51614756790786,
+      "status": "planned"
+    },
+    {
+      "phase": "word",
+      "round": 1,
+      "position": 6,
+      "word": "BATHROOM",
+      "template_id": "T04",
+      "start_source_s": 1070.406394567908,
+      "end_source_s": 1078.701436234569,
+      "start_session_s": 132.51614756790786,
+      "end_session_s": 140.81118923456893,
+      "status": "planned"
+    },
+    {
+      "phase": "rest",
+      "round": 1,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1078.701436234569,
+      "end_source_s": 1080.701436234569,
+      "start_session_s": 140.81118923456893,
+      "end_session_s": 142.81118923456893,
+      "status": "planned"
+    },
+    {
+      "phase": "word_preview",
+      "round": 1,
+      "position": 7,
+      "word": "WATER",
+      "template_id": "T10",
+      "start_source_s": 1080.701436234569,
+      "end_source_s": 1082.701436234569,
+      "start_session_s": 142.81118923456893,
+      "end_session_s": 144.81118923456893,
+      "status": "planned"
+    },
+    {
+      "phase": "word",
+      "round": 1,
+      "position": 7,
+      "word": "WATER",
+      "template_id": "T10",
+      "start_source_s": 1082.701436234569,
+      "end_source_s": 1094.0302279012285,
+      "start_session_s": 144.81118923456893,
+      "end_session_s": 156.13998090122845,
+      "status": "planned"
+    },
+    {
+      "phase": "rest",
+      "round": 1,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1094.0302279012285,
+      "end_source_s": 1096.0302279012285,
+      "start_session_s": 156.13998090122845,
+      "end_session_s": 158.13998090122845,
+      "status": "planned"
+    },
+    {
+      "phase": "word_preview",
+      "round": 1,
+      "position": 8,
+      "word": "NO",
+      "template_id": "T12",
+      "start_source_s": 1096.0302279012285,
+      "end_source_s": 1098.0302279012285,
+      "start_session_s": 158.13998090122845,
+      "end_session_s": 160.13998090122845,
+      "status": "planned"
+    },
+    {
+      "phase": "word",
+      "round": 1,
+      "position": 8,
+      "word": "NO",
+      "template_id": "T12",
+      "start_source_s": 1098.0302279012285,
+      "end_source_s": 1108.7252695678897,
+      "start_session_s": 160.13998090122845,
+      "end_session_s": 170.8350225678896,
+      "status": "planned"
+    },
+    {
+      "phase": "rest",
+      "round": 1,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1108.7252695678897,
+      "end_source_s": 1110.7252695678897,
+      "start_session_s": 170.8350225678896,
+      "end_session_s": 172.8350225678896,
+      "status": "planned"
+    },
+    {
+      "phase": "round_countdown",
+      "round": 2,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1110.7252695678897,
+      "end_source_s": 1113.7252695678897,
+      "start_session_s": 172.8350225678896,
+      "end_session_s": 175.8350225678896,
+      "status": "planned"
+    },
+    {
+      "phase": "word_preview",
+      "round": 2,
+      "position": 1,
+      "word": "BATHROOM",
+      "template_id": "T04",
+      "start_source_s": 1113.7252695678897,
+      "end_source_s": 1115.7252695678897,
+      "start_session_s": 175.8350225678896,
+      "end_session_s": 177.8350225678896,
+      "status": "planned"
+    },
+    {
+      "phase": "word",
+      "round": 2,
+      "position": 1,
+      "word": "BATHROOM",
+      "template_id": "T04",
+      "start_source_s": 1115.7252695678897,
+      "end_source_s": 1124.0203112345507,
+      "start_session_s": 177.8350225678896,
+      "end_session_s": 186.13006423455067,
+      "status": "planned"
+    },
+    {
+      "phase": "rest",
+      "round": 2,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1124.0203112345507,
+      "end_source_s": 1126.0203112345507,
+      "start_session_s": 186.13006423455067,
+      "end_session_s": 188.13006423455067,
+      "status": "planned"
+    },
+    {
+      "phase": "word_preview",
+      "round": 2,
+      "position": 2,
+      "word": "NO",
+      "template_id": "T12",
+      "start_source_s": 1126.0203112345507,
+      "end_source_s": 1128.0203112345507,
+      "start_session_s": 188.13006423455067,
+      "end_session_s": 190.13006423455067,
+      "status": "planned"
+    },
+    {
+      "phase": "word",
+      "round": 2,
+      "position": 2,
+      "word": "NO",
+      "template_id": "T12",
+      "start_source_s": 1128.0203112345507,
+      "end_source_s": 1138.7153529012119,
+      "start_session_s": 190.13006423455067,
+      "end_session_s": 200.82510590121183,
+      "status": "planned"
+    },
+    {
+      "phase": "rest",
+      "round": 2,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1138.7153529012119,
+      "end_source_s": 1140.7153529012119,
+      "start_session_s": 200.82510590121183,
+      "end_session_s": 202.82510590121183,
+      "status": "planned"
+    },
+    {
+      "phase": "word_preview",
+      "round": 2,
+      "position": 3,
+      "word": "HELP",
+      "template_id": "T01",
+      "start_source_s": 1140.7153529012119,
+      "end_source_s": 1142.7153529012119,
+      "start_session_s": 202.82510590121183,
+      "end_session_s": 204.82510590121183,
+      "status": "planned"
+    },
+    {
+      "phase": "word",
+      "round": 2,
+      "position": 3,
+      "word": "HELP",
+      "template_id": "T01",
+      "start_source_s": 1142.7153529012119,
+      "end_source_s": 1151.010394567873,
+      "start_session_s": 204.82510590121183,
+      "end_session_s": 213.1201475678729,
+      "status": "planned"
+    },
+    {
+      "phase": "rest",
+      "round": 2,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1151.010394567873,
+      "end_source_s": 1153.010394567873,
+      "start_session_s": 213.1201475678729,
+      "end_session_s": 215.1201475678729,
+      "status": "planned"
+    },
+    {
+      "phase": "word_preview",
+      "round": 2,
+      "position": 4,
+      "word": "YES",
+      "template_id": "T06",
+      "start_source_s": 1153.010394567873,
+      "end_source_s": 1155.010394567873,
+      "start_session_s": 215.1201475678729,
+      "end_session_s": 217.1201475678729,
+      "status": "planned"
+    },
+    {
+      "phase": "word",
+      "round": 2,
+      "position": 4,
+      "word": "YES",
+      "template_id": "T06",
+      "start_source_s": 1155.010394567873,
+      "end_source_s": 1163.2716862345358,
+      "start_session_s": 217.1201475678729,
+      "end_session_s": 225.38143923453572,
+      "status": "planned"
+    },
+    {
+      "phase": "rest",
+      "round": 2,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1163.2716862345358,
+      "end_source_s": 1165.2716862345358,
+      "start_session_s": 225.38143923453572,
+      "end_session_s": 227.38143923453572,
+      "status": "planned"
+    },
+    {
+      "phase": "word_preview",
+      "round": 2,
+      "position": 5,
+      "word": "MORE",
+      "template_id": "T05",
+      "start_source_s": 1165.2716862345358,
+      "end_source_s": 1167.2716862345358,
+      "start_session_s": 227.38143923453572,
+      "end_session_s": 229.38143923453572,
+      "status": "planned"
+    },
+    {
+      "phase": "word",
+      "round": 2,
+      "position": 5,
+      "word": "MORE",
+      "template_id": "T05",
+      "start_source_s": 1167.2716862345358,
+      "end_source_s": 1176.7667279011969,
+      "start_session_s": 229.38143923453572,
+      "end_session_s": 238.87648090119683,
+      "status": "planned"
+    },
+    {
+      "phase": "rest",
+      "round": 2,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1176.7667279011969,
+      "end_source_s": 1178.7667279011969,
+      "start_session_s": 238.87648090119683,
+      "end_session_s": 240.87648090119683,
+      "status": "planned"
+    },
+    {
+      "phase": "word_preview",
+      "round": 2,
+      "position": 6,
+      "word": "PAIN",
+      "template_id": "T11",
+      "start_source_s": 1178.7667279011969,
+      "end_source_s": 1180.7667279011969,
+      "start_session_s": 240.87648090119683,
+      "end_session_s": 242.87648090119683,
+      "status": "planned"
+    },
+    {
+      "phase": "word",
+      "round": 2,
+      "position": 6,
+      "word": "PAIN",
+      "template_id": "T11",
+      "start_source_s": 1180.7667279011969,
+      "end_source_s": 1190.861769567858,
+      "start_session_s": 242.87648090119683,
+      "end_session_s": 252.97152256785785,
+      "status": "planned"
+    },
+    {
+      "phase": "rest",
+      "round": 2,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1190.861769567858,
+      "end_source_s": 1192.861769567858,
+      "start_session_s": 252.97152256785785,
+      "end_session_s": 254.97152256785785,
+      "status": "planned"
+    },
+    {
+      "phase": "word_preview",
+      "round": 2,
+      "position": 7,
+      "word": "WATER",
+      "template_id": "T10",
+      "start_source_s": 1192.861769567858,
+      "end_source_s": 1194.861769567858,
+      "start_session_s": 254.97152256785785,
+      "end_session_s": 256.97152256785785,
+      "status": "planned"
+    },
+    {
+      "phase": "word",
+      "round": 2,
+      "position": 7,
+      "word": "WATER",
+      "template_id": "T10",
+      "start_source_s": 1194.861769567858,
+      "end_source_s": 1206.1905612345174,
+      "start_session_s": 256.97152256785785,
+      "end_session_s": 268.3003142345174,
+      "status": "planned"
+    },
+    {
+      "phase": "rest",
+      "round": 2,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1206.1905612345174,
+      "end_source_s": 1208.1905612345174,
+      "start_session_s": 268.3003142345174,
+      "end_session_s": 270.3003142345174,
+      "status": "planned"
+    },
+    {
+      "phase": "word_preview",
+      "round": 2,
+      "position": 8,
+      "word": "STOP",
+      "template_id": "T07",
+      "start_source_s": 1208.1905612345174,
+      "end_source_s": 1210.1905612345174,
+      "start_session_s": 270.3003142345174,
+      "end_session_s": 272.3003142345174,
+      "status": "planned"
+    },
+    {
+      "phase": "word",
+      "round": 2,
+      "position": 8,
+      "word": "STOP",
+      "template_id": "T07",
+      "start_source_s": 1210.1905612345174,
+      "end_source_s": 1218.1687279011794,
+      "start_session_s": 272.3003142345174,
+      "end_session_s": 280.27848090117936,
+      "status": "planned"
+    },
+    {
+      "phase": "rest",
+      "round": 2,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1218.1687279011794,
+      "end_source_s": 1220.1687279011794,
+      "start_session_s": 280.27848090117936,
+      "end_session_s": 282.27848090117936,
+      "status": "planned"
+    },
+    {
+      "phase": "round_countdown",
+      "round": 3,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1220.1687279011794,
+      "end_source_s": 1223.1687279011794,
+      "start_session_s": 282.27848090117936,
+      "end_session_s": 285.27848090117936,
+      "status": "planned"
+    },
+    {
+      "phase": "word_preview",
+      "round": 3,
+      "position": 1,
+      "word": "MORE",
+      "template_id": "T05",
+      "start_source_s": 1223.1687279011794,
+      "end_source_s": 1225.1687279011794,
+      "start_session_s": 285.27848090117936,
+      "end_session_s": 287.27848090117936,
+      "status": "planned"
+    },
+    {
+      "phase": "word",
+      "round": 3,
+      "position": 1,
+      "word": "MORE",
+      "template_id": "T05",
+      "start_source_s": 1225.1687279011794,
+      "end_source_s": 1234.6637695678405,
+      "start_session_s": 287.27848090117936,
+      "end_session_s": 296.7735225678405,
+      "status": "planned"
+    },
+    {
+      "phase": "rest",
+      "round": 3,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1234.6637695678405,
+      "end_source_s": 1236.6637695678405,
+      "start_session_s": 296.7735225678405,
+      "end_session_s": 298.7735225678405,
+      "status": "planned"
+    },
+    {
+      "phase": "word_preview",
+      "round": 3,
+      "position": 2,
+      "word": "NO",
+      "template_id": "T12",
+      "start_source_s": 1236.6637695678405,
+      "end_source_s": 1238.6637695678405,
+      "start_session_s": 298.7735225678405,
+      "end_session_s": 300.7735225678405,
+      "status": "planned"
+    },
+    {
+      "phase": "word",
+      "round": 3,
+      "position": 2,
+      "word": "NO",
+      "template_id": "T12",
+      "start_source_s": 1238.6637695678405,
+      "end_source_s": 1249.3588112345017,
+      "start_session_s": 300.7735225678405,
+      "end_session_s": 311.4685642345016,
+      "status": "planned"
+    },
+    {
+      "phase": "rest",
+      "round": 3,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1249.3588112345017,
+      "end_source_s": 1251.3588112345017,
+      "start_session_s": 311.4685642345016,
+      "end_session_s": 313.4685642345016,
+      "status": "planned"
+    },
+    {
+      "phase": "word_preview",
+      "round": 3,
+      "position": 3,
+      "word": "BATHROOM",
+      "template_id": "T04",
+      "start_source_s": 1251.3588112345017,
+      "end_source_s": 1253.3588112345017,
+      "start_session_s": 313.4685642345016,
+      "end_session_s": 315.4685642345016,
+      "status": "planned"
+    },
+    {
+      "phase": "word",
+      "round": 3,
+      "position": 3,
+      "word": "BATHROOM",
+      "template_id": "T04",
+      "start_source_s": 1253.3588112345017,
+      "end_source_s": 1261.6538529011627,
+      "start_session_s": 315.4685642345016,
+      "end_session_s": 323.7636059011627,
+      "status": "planned"
+    },
+    {
+      "phase": "rest",
+      "round": 3,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1261.6538529011627,
+      "end_source_s": 1263.6538529011627,
+      "start_session_s": 323.7636059011627,
+      "end_session_s": 325.7636059011627,
+      "status": "planned"
+    },
+    {
+      "phase": "word_preview",
+      "round": 3,
+      "position": 4,
+      "word": "YES",
+      "template_id": "T06",
+      "start_source_s": 1263.6538529011627,
+      "end_source_s": 1265.6538529011627,
+      "start_session_s": 325.7636059011627,
+      "end_session_s": 327.7636059011627,
+      "status": "planned"
+    },
+    {
+      "phase": "word",
+      "round": 3,
+      "position": 4,
+      "word": "YES",
+      "template_id": "T06",
+      "start_source_s": 1265.6538529011627,
+      "end_source_s": 1273.9151445678256,
+      "start_session_s": 327.7636059011627,
+      "end_session_s": 336.0248975678255,
+      "status": "planned"
+    },
+    {
+      "phase": "rest",
+      "round": 3,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1273.9151445678256,
+      "end_source_s": 1275.9151445678256,
+      "start_session_s": 336.0248975678255,
+      "end_session_s": 338.0248975678255,
+      "status": "planned"
+    },
+    {
+      "phase": "word_preview",
+      "round": 3,
+      "position": 5,
+      "word": "PAIN",
+      "template_id": "T11",
+      "start_source_s": 1275.9151445678256,
+      "end_source_s": 1277.9151445678256,
+      "start_session_s": 338.0248975678255,
+      "end_session_s": 340.0248975678255,
+      "status": "planned"
+    },
+    {
+      "phase": "word",
+      "round": 3,
+      "position": 5,
+      "word": "PAIN",
+      "template_id": "T11",
+      "start_source_s": 1277.9151445678256,
+      "end_source_s": 1288.0101862344866,
+      "start_session_s": 340.0248975678255,
+      "end_session_s": 350.11993923448654,
+      "status": "planned"
+    },
+    {
+      "phase": "rest",
+      "round": 3,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1288.0101862344866,
+      "end_source_s": 1290.0101862344866,
+      "start_session_s": 350.11993923448654,
+      "end_session_s": 352.11993923448654,
+      "status": "planned"
+    },
+    {
+      "phase": "word_preview",
+      "round": 3,
+      "position": 6,
+      "word": "HELP",
+      "template_id": "T01",
+      "start_source_s": 1290.0101862344866,
+      "end_source_s": 1292.0101862344866,
+      "start_session_s": 352.11993923448654,
+      "end_session_s": 354.11993923448654,
+      "status": "planned"
+    },
+    {
+      "phase": "word",
+      "round": 3,
+      "position": 6,
+      "word": "HELP",
+      "template_id": "T01",
+      "start_source_s": 1292.0101862344866,
+      "end_source_s": 1300.3052279011476,
+      "start_session_s": 354.11993923448654,
+      "end_session_s": 362.4149809011476,
+      "status": "planned"
+    },
+    {
+      "phase": "rest",
+      "round": 3,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1300.3052279011476,
+      "end_source_s": 1302.3052279011476,
+      "start_session_s": 362.4149809011476,
+      "end_session_s": 364.4149809011476,
+      "status": "planned"
+    },
+    {
+      "phase": "word_preview",
+      "round": 3,
+      "position": 7,
+      "word": "WATER",
+      "template_id": "T10",
+      "start_source_s": 1302.3052279011476,
+      "end_source_s": 1304.3052279011476,
+      "start_session_s": 364.4149809011476,
+      "end_session_s": 366.4149809011476,
+      "status": "planned"
+    },
+    {
+      "phase": "word",
+      "round": 3,
+      "position": 7,
+      "word": "WATER",
+      "template_id": "T10",
+      "start_source_s": 1304.3052279011476,
+      "end_source_s": 1315.6340195678072,
+      "start_session_s": 366.4149809011476,
+      "end_session_s": 377.7437725678071,
+      "status": "planned"
+    },
+    {
+      "phase": "rest",
+      "round": 3,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1315.6340195678072,
+      "end_source_s": 1317.6340195678072,
+      "start_session_s": 377.7437725678071,
+      "end_session_s": 379.7437725678071,
+      "status": "planned"
+    },
+    {
+      "phase": "word_preview",
+      "round": 3,
+      "position": 8,
+      "word": "STOP",
+      "template_id": "T07",
+      "start_source_s": 1317.6340195678072,
+      "end_source_s": 1319.6340195678072,
+      "start_session_s": 379.7437725678071,
+      "end_session_s": 381.7437725678071,
+      "status": "planned"
+    },
+    {
+      "phase": "word",
+      "round": 3,
+      "position": 8,
+      "word": "STOP",
+      "template_id": "T07",
+      "start_source_s": 1319.6340195678072,
+      "end_source_s": 1327.6121862344692,
+      "start_session_s": 381.7437725678071,
+      "end_session_s": 389.7219392344691,
+      "status": "planned"
+    },
+    {
+      "phase": "rest",
+      "round": 3,
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 1327.6121862344692,
+      "end_source_s": 1329.6121862344692,
+      "start_session_s": 389.7219392344691,
+      "end_session_s": 391.7219392344691,
+      "status": "planned"
+    }
+  ],
+  "baseline": {
+    "amplitude": 848.0676503723425,
+    "t_insp": 1.8337499999983322,
+    "rate_bpm": 17.64014112114501,
+    "breath_duration": 3.40133333333024,
+    "n_breaths": 16,
+    "source": "inspiration_only",
+    "inactive_gap_s": 1.5106666666652928,
+    "signal_semantics": "inspiration_only",
+    "expiration_measured": false,
+    "rate_definition": "inspiration_onset_frequency",
+    "inactive_meaning": "expiration_or_hold_not_distinguished"
+  },
+  "calibration_detection": {
+    "n_breaths": 16,
+    "n_inspirations": 16,
+    "amplitude": 848.0676503723425,
+    "amplitude_sd": 891.3810988162976,
+    "t_insp": 1.8337499999983322,
+    "t_insp_sd": 1.6403119939496589,
+    "inactive_gap_s": 1.5106666666652928,
+    "inactive_gap_sd": 0.3364811369978258,
+    "breath_duration": 3.40133333333024,
+    "breath_duration_sd": 1.5652981256673648,
+    "rate_bpm": 17.64014112114501,
+    "breaths": [
+      {
+        "onset": 948.0310049999936,
+        "end": 949.0110049999927,
+        "inspiration_s": 0.9799999999991087,
+        "amplitude": 94.34734691744548
+      },
+      {
+        "onset": 950.3810049999914,
+        "end": 955.9610049999864,
+        "inspiration_s": 5.579999999994925,
+        "amplitude": 277.41067486199233
+      },
+      {
+        "onset": 957.0210049999854,
+        "end": 958.3710049999842,
+        "inspiration_s": 1.3499999999987722,
+        "amplitude": 833.9322103092325
+      },
+      {
+        "onset": 959.8210049999828,
+        "end": 961.1310049999817,
+        "inspiration_s": 1.3099999999988086,
+        "amplitude": 414.5001563388904
+      },
+      {
+        "onset": 962.4110049999805,
+        "end": 963.7310049999793,
+        "inspiration_s": 1.3199999999987995,
+        "amplitude": 325.35707216817923
+      },
+      {
+        "onset": 965.171004999978,
+        "end": 966.4110049999769,
+        "inspiration_s": 1.2399999999988722,
+        "amplitude": 1186.0563282187413
+      },
+      {
+        "onset": 967.9110049999755,
+        "end": 969.1110049999744,
+        "inspiration_s": 1.1999999999989086,
+        "amplitude": 202.22284100366147
+      },
+      {
+        "onset": 970.7510049999729,
+        "end": 973.0610049999708,
+        "inspiration_s": 2.309999999997899,
+        "amplitude": 396.35860331677947
+      },
+      {
+        "onset": 974.4310049999696,
+        "end": 975.7610049999683,
+        "inspiration_s": 1.3299999999987904,
+        "amplitude": 824.0837956054285
+      },
+      {
+        "onset": 977.241004999967,
+        "end": 983.781004999961,
+        "inspiration_s": 6.539999999994052,
+        "amplitude": 3076.406114672808
+      },
+      {
+        "onset": 985.1310049999598,
+        "end": 986.011004999959,
+        "inspiration_s": 0.8799999999991996,
+        "amplitude": 515.2571757609888
+      },
+      {
+        "onset": 987.6610049999575,
+        "end": 988.4110049999568,
+        "inspiration_s": 0.7499999999993179,
+        "amplitude": 130.93500750342258
+      },
+      {
+        "onset": 991.0310049999545,
+        "end": 992.4310049999532,
+        "inspiration_s": 1.3999999999987267,
+        "amplitude": 2974.5881902366373
+      },
+      {
+        "onset": 993.681004999952,
+        "end": 994.831004999951,
+        "inspiration_s": 1.149999999998954,
+        "amplitude": 655.7861095370531
+      },
+      {
+        "onset": 996.5210049999495,
+        "end": 997.5410049999485,
+        "inspiration_s": 1.0199999999990723,
+        "amplitude": 345.29643827873684
+      },
+      {
+        "onset": 999.0510049999472,
+        "end": 1000.0310049999463,
+        "inspiration_s": 0.9799999999991087,
+        "amplitude": 1316.5443412274824
+      }
+    ],
+    "signal_semantics": "inspiration_only",
+    "expiration_measured": false,
+    "inactive_meaning": "expiration_or_hold_not_distinguished",
+    "detection_threshold": 69.73592186084305,
+    "detection_baseline": 1.1860118614625517
+  },
+  "templates": {
+    "YES": {
+      "template_id": "T06",
+      "description": "Three inspiration pulses; baseline intervals are expiration or hold, not distinguished.",
+      "duration_s": 8.2613,
+      "breaths": [
+        {
+          "index": 1,
+          "depth": "D",
+          "length": "short",
+          "shape": "smooth",
+          "amplitude": 1484.1184,
+          "inspiration_s": 0.9169,
+          "inactive_s": 1.2,
+          "start": 0.0
+        },
+        {
+          "index": 2,
+          "depth": "S",
+          "length": "short",
+          "shape": "smooth",
+          "amplitude": 636.0507,
+          "inspiration_s": 0.9169,
+          "inactive_s": 2.4,
+          "start": 2.1169
+        },
+        {
+          "index": 3,
+          "depth": "S",
+          "length": "short",
+          "shape": "smooth",
+          "amplitude": 636.0507,
+          "inspiration_s": 0.9169,
+          "inactive_s": 1.5107,
+          "start": 5.4337
+        }
+      ],
+      "baseline": {
+        "amplitude": 848.0676503723425,
+        "t_insp": 1.8337499999983322,
+        "rate_bpm": 17.64014112114501,
+        "breath_duration": 3.40133333333024,
+        "n_breaths": 16,
+        "source": "inspiration_only",
+        "inactive_gap_s": 1.5106666666652928,
+        "signal_semantics": "inspiration_only",
+        "expiration_measured": false,
+        "rate_definition": "inspiration_onset_frequency",
+        "inactive_meaning": "expiration_or_hold_not_distinguished"
+      }
+    },
+    "NO": {
+      "template_id": "T12",
+      "description": "Three inspiration pulses; baseline intervals are expiration or hold, not distinguished.",
+      "duration_s": 10.695,
+      "breaths": [
+        {
+          "index": 1,
+          "depth": "D",
+          "length": "long",
+          "shape": "smooth",
+          "amplitude": 1484.1184,
+          "inspiration_s": 2.7506,
+          "inactive_s": 2.4,
+          "start": 0.0
+        },
+        {
+          "index": 2,
+          "depth": "S",
+          "length": "short",
+          "shape": "smooth",
+          "amplitude": 636.0507,
+          "inspiration_s": 0.9169,
+          "inactive_s": 1.8,
+          "start": 5.1506
+        },
+        {
+          "index": 3,
+          "depth": "D",
+          "length": "short",
+          "shape": "smooth",
+          "amplitude": 1484.1184,
+          "inspiration_s": 0.9169,
+          "inactive_s": 1.5107,
+          "start": 7.8675
+        }
+      ],
+      "baseline": {
+        "amplitude": 848.0676503723425,
+        "t_insp": 1.8337499999983322,
+        "rate_bpm": 17.64014112114501,
+        "breath_duration": 3.40133333333024,
+        "n_breaths": 16,
+        "source": "inspiration_only",
+        "inactive_gap_s": 1.5106666666652928,
+        "signal_semantics": "inspiration_only",
+        "expiration_measured": false,
+        "rate_definition": "inspiration_onset_frequency",
+        "inactive_meaning": "expiration_or_hold_not_distinguished"
+      }
+    },
+    "HELP": {
+      "template_id": "T01",
+      "description": "Three inspiration pulses; baseline intervals are expiration or hold, not distinguished.",
+      "duration_s": 8.295,
+      "breaths": [
+        {
+          "index": 1,
+          "depth": "S",
+          "length": "short",
+          "shape": "smooth",
+          "amplitude": 636.0507,
+          "inspiration_s": 0.9169,
+          "inactive_s": 0.6,
+          "start": 0.0
+        },
+        {
+          "index": 2,
+          "depth": "D",
+          "length": "long",
+          "shape": "smooth",
+          "amplitude": 1484.1184,
+          "inspiration_s": 2.7506,
+          "inactive_s": 1.2,
+          "start": 1.5169
+        },
+        {
+          "index": 3,
+          "depth": "S",
+          "length": "short",
+          "shape": "smooth",
+          "amplitude": 636.0507,
+          "inspiration_s": 0.9169,
+          "inactive_s": 1.5107,
+          "start": 5.4675
+        }
+      ],
+      "baseline": {
+        "amplitude": 848.0676503723425,
+        "t_insp": 1.8337499999983322,
+        "rate_bpm": 17.64014112114501,
+        "breath_duration": 3.40133333333024,
+        "n_breaths": 16,
+        "source": "inspiration_only",
+        "inactive_gap_s": 1.5106666666652928,
+        "signal_semantics": "inspiration_only",
+        "expiration_measured": false,
+        "rate_definition": "inspiration_onset_frequency",
+        "inactive_meaning": "expiration_or_hold_not_distinguished"
+      }
+    },
+    "WATER": {
+      "template_id": "T10",
+      "description": "Three inspiration pulses; baseline intervals are expiration or hold, not distinguished.",
+      "duration_s": 11.3288,
+      "breaths": [
+        {
+          "index": 1,
+          "depth": "S",
+          "length": "long",
+          "shape": "smooth",
+          "amplitude": 636.0507,
+          "inspiration_s": 2.7506,
+          "inactive_s": 2.4,
+          "start": 0.0
+        },
+        {
+          "index": 2,
+          "depth": "S",
+          "length": "long",
+          "shape": "smooth",
+          "amplitude": 636.0507,
+          "inspiration_s": 2.7506,
+          "inactive_s": 0.6,
+          "start": 5.1506
+        },
+        {
+          "index": 3,
+          "depth": "D",
+          "length": "short",
+          "shape": "smooth",
+          "amplitude": 1484.1184,
+          "inspiration_s": 0.9169,
+          "inactive_s": 1.5107,
+          "start": 8.5012
+        }
+      ],
+      "baseline": {
+        "amplitude": 848.0676503723425,
+        "t_insp": 1.8337499999983322,
+        "rate_bpm": 17.64014112114501,
+        "breath_duration": 3.40133333333024,
+        "n_breaths": 16,
+        "source": "inspiration_only",
+        "inactive_gap_s": 1.5106666666652928,
+        "signal_semantics": "inspiration_only",
+        "expiration_measured": false,
+        "rate_definition": "inspiration_onset_frequency",
+        "inactive_meaning": "expiration_or_hold_not_distinguished"
+      }
+    },
+    "STOP": {
+      "template_id": "T07",
+      "description": "Three inspiration pulses; baseline intervals are expiration or hold, not distinguished.",
+      "duration_s": 7.9782,
+      "breaths": [
+        {
+          "index": 1,
+          "depth": "S",
+          "length": "short",
+          "shape": "smooth",
+          "amplitude": 636.0507,
+          "inspiration_s": 0.9169,
+          "inactive_s": 1.8,
+          "start": 0.0
+        },
+        {
+          "index": 2,
+          "depth": "S",
+          "length": "short",
+          "shape": "smooth",
+          "amplitude": 636.0507,
+          "inspiration_s": 0.9169,
+          "inactive_s": 0.6,
+          "start": 2.7169
+        },
+        {
+          "index": 3,
+          "depth": "D",
+          "length": "normal",
+          "shape": "smooth",
+          "amplitude": 1484.1184,
+          "inspiration_s": 1.8337,
+          "inactive_s": 1.5107,
+          "start": 4.2337
+        }
+      ],
+      "baseline": {
+        "amplitude": 848.0676503723425,
+        "t_insp": 1.8337499999983322,
+        "rate_bpm": 17.64014112114501,
+        "breath_duration": 3.40133333333024,
+        "n_breaths": 16,
+        "source": "inspiration_only",
+        "inactive_gap_s": 1.5106666666652928,
+        "signal_semantics": "inspiration_only",
+        "expiration_measured": false,
+        "rate_definition": "inspiration_onset_frequency",
+        "inactive_meaning": "expiration_or_hold_not_distinguished"
+      }
+    },
+    "PAIN": {
+      "template_id": "T11",
+      "description": "Three inspiration pulses; baseline intervals are expiration or hold, not distinguished.",
+      "duration_s": 10.095,
+      "breaths": [
+        {
+          "index": 1,
+          "depth": "M",
+          "length": "short",
+          "shape": "smooth",
+          "amplitude": 1060.0846,
+          "inspiration_s": 0.9169,
+          "inactive_s": 2.4,
+          "start": 0.0
+        },
+        {
+          "index": 2,
+          "depth": "D",
+          "length": "long",
+          "shape": "smooth",
+          "amplitude": 1484.1184,
+          "inspiration_s": 2.7506,
+          "inactive_s": 1.2,
+          "start": 3.3169
+        },
+        {
+          "index": 3,
+          "depth": "M",
+          "length": "short",
+          "shape": "smooth",
+          "amplitude": 1060.0846,
+          "inspiration_s": 0.9169,
+          "inactive_s": 1.5107,
+          "start": 7.2675
+        }
+      ],
+      "baseline": {
+        "amplitude": 848.0676503723425,
+        "t_insp": 1.8337499999983322,
+        "rate_bpm": 17.64014112114501,
+        "breath_duration": 3.40133333333024,
+        "n_breaths": 16,
+        "source": "inspiration_only",
+        "inactive_gap_s": 1.5106666666652928,
+        "signal_semantics": "inspiration_only",
+        "expiration_measured": false,
+        "rate_definition": "inspiration_onset_frequency",
+        "inactive_meaning": "expiration_or_hold_not_distinguished"
+      }
+    },
+    "MORE": {
+      "template_id": "T05",
+      "description": "Three inspiration pulses; baseline intervals are expiration or hold, not distinguished.",
+      "duration_s": 9.495,
+      "breaths": [
+        {
+          "index": 1,
+          "depth": "M",
+          "length": "normal",
+          "shape": "smooth",
+          "amplitude": 1060.0846,
+          "inspiration_s": 1.8337,
+          "inactive_s": 1.2,
+          "start": 0.0
+        },
+        {
+          "index": 2,
+          "depth": "M",
+          "length": "normal",
+          "shape": "smooth",
+          "amplitude": 1060.0846,
+          "inspiration_s": 1.8337,
+          "inactive_s": 1.8,
+          "start": 3.0337
+        },
+        {
+          "index": 3,
+          "depth": "S",
+          "length": "short",
+          "shape": "smooth",
+          "amplitude": 636.0507,
+          "inspiration_s": 0.9169,
+          "inactive_s": 1.5107,
+          "start": 6.6675
+        }
+      ],
+      "baseline": {
+        "amplitude": 848.0676503723425,
+        "t_insp": 1.8337499999983322,
+        "rate_bpm": 17.64014112114501,
+        "breath_duration": 3.40133333333024,
+        "n_breaths": 16,
+        "source": "inspiration_only",
+        "inactive_gap_s": 1.5106666666652928,
+        "signal_semantics": "inspiration_only",
+        "expiration_measured": false,
+        "rate_definition": "inspiration_onset_frequency",
+        "inactive_meaning": "expiration_or_hold_not_distinguished"
+      }
+    },
+    "BATHROOM": {
+      "template_id": "T04",
+      "description": "Three inspiration pulses; baseline intervals are expiration or hold, not distinguished.",
+      "duration_s": 8.295,
+      "breaths": [
+        {
+          "index": 1,
+          "depth": "S",
+          "length": "long",
+          "shape": "smooth",
+          "amplitude": 636.0507,
+          "inspiration_s": 2.7506,
+          "inactive_s": 1.2,
+          "start": 0.0
+        },
+        {
+          "index": 2,
+          "depth": "M",
+          "length": "short",
+          "shape": "smooth",
+          "amplitude": 1060.0846,
+          "inspiration_s": 0.9169,
+          "inactive_s": 0.6,
+          "start": 3.9506
+        },
+        {
+          "index": 3,
+          "depth": "D",
+          "length": "short",
+          "shape": "smooth",
+          "amplitude": 1484.1184,
+          "inspiration_s": 0.9169,
+          "inactive_s": 1.5107,
+          "start": 5.4675
+        }
+      ],
+      "baseline": {
+        "amplitude": 848.0676503723425,
+        "t_insp": 1.8337499999983322,
+        "rate_bpm": 17.64014112114501,
+        "breath_duration": 3.40133333333024,
+        "n_breaths": 16,
+        "source": "inspiration_only",
+        "inactive_gap_s": 1.5106666666652928,
+        "signal_semantics": "inspiration_only",
+        "expiration_measured": false,
+        "rate_definition": "inspiration_onset_frequency",
+        "inactive_meaning": "expiration_or_hold_not_distinguished"
+      }
+    }
+  }
+}

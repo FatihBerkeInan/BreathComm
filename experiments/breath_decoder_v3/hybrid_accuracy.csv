@@ -1,0 +1,22 @@
+breath_sensor,subject,sum,size
+Belt,P002,20,24
+Belt,P003,3,24
+Belt,P004,12,24
+Belt,P005,11,24
+Belt,P006__final_,22,24
+Belt,P007,23,24
+Belt,P008__fin_,22,24
+Belt + EMG,P002,21,24
+Belt + EMG,P003,4,24
+Belt + EMG,P004,12,24
+Belt + EMG,P005,8,24
+Belt + EMG,P006__final_,21,24
+Belt + EMG,P007,24,24
+Belt + EMG,P008__fin_,20,24
+EMG,P002,18,24
+EMG,P003,2,24
+EMG,P004,11,24
+EMG,P005,7,24
+EMG,P006__final_,19,24
+EMG,P007,24,24
+EMG,P008__fin_,19,24

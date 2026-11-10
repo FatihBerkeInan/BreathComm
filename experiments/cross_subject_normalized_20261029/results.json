@@ -1,0 +1,76 @@
+{
+  "subjects_confirmed_different_by_user": true,
+  "calibration": {
+    "Subject1": {
+      "offset": 288.50241377407804,
+      "scale": 128.23236968796311,
+      "samples": 69600
+    },
+    "session_20261027_102422_191698": {
+      "offset": 3348.96772054293,
+      "scale": 280.6373777279082,
+      "samples": 69600
+    }
+  },
+  "results": [
+    {
+      "method": "original",
+      "training": "Subject1",
+      "testing": "session_20261027_102422_191698",
+      "selected_model": "ridge_10",
+      "correct": 8,
+      "n": 24,
+      "accuracy_percent": 33.333333333333336,
+      "by_round": {
+        "1": 3,
+        "2": 3,
+        "3": 2
+      }
+    },
+    {
+      "method": "original",
+      "training": "session_20261027_102422_191698",
+      "testing": "Subject1",
+      "selected_model": "centroid",
+      "correct": 14,
+      "n": 24,
+      "accuracy_percent": 58.333333333333336,
+      "by_round": {
+        "1": 4,
+        "2": 6,
+        "3": 4
+      }
+    },
+    {
+      "method": "calibration_normalized",
+      "training": "Subject1",
+      "testing": "session_20261027_102422_191698",
+      "selected_model": "ridge_10",
+      "correct": 15,
+      "n": 24,
+      "accuracy_percent": 62.5,
+      "by_round": {
+        "1": 7,
+        "2": 4,
+        "3": 4
+      }
+    },
+    {
+      "method": "calibration_normalized",
+      "training": "session_20261027_102422_191698",
+      "testing": "Subject1",
+      "selected_model": "centroid",
+      "correct": 14,
+      "n": 24,
+      "accuracy_percent": 58.333333333333336,
+      "by_round": {
+        "1": 5,
+        "2": 6,
+        "3": 3
+      }
+    }
+  ],
+  "method": "Same 68 original belt features; last four amplitude statistics divided by own 5th-95th percentile belt range from normal-breathing calibration, smoothed at 5 Hz, first 2 seconds excluded. First 64 per-word standardized shape features and DTW unchanged.",
+  "validation": "Source-only model selection by training-subject leave-one-round-out. Source-only fitted feature scaler. Target subject normal-breathing calibration used only for unlabeled gain normalization. No target word samples/labels used for fitting or selection. Known word windows.",
+  "baseline_reproduced": true
+}

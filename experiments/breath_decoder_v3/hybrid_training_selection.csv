@@ -1,0 +1,64 @@
+subject,breath_sensor,test_round,breath_weight,inner_correct
+P002,EMG,1,0.1,14
+P002,EMG,2,0.0,10
+P002,EMG,3,0.1,10
+P002,Belt,1,0.1,14
+P002,Belt,2,0.75,13
+P002,Belt,3,0.5,12
+P002,Belt + EMG,1,0.1,14
+P002,Belt + EMG,2,0.5,14
+P002,Belt + EMG,3,0.5,13
+P003,EMG,1,0.0,8
+P003,EMG,2,0.0,3
+P003,EMG,3,1.0,4
+P003,Belt,1,0.0,8
+P003,Belt,2,1.0,6
+P003,Belt,3,1.0,4
+P003,Belt + EMG,1,0.0,8
+P003,Belt + EMG,2,0.75,5
+P003,Belt + EMG,3,1.0,4
+P004,EMG,1,1.0,5
+P004,EMG,2,0.0,9
+P004,EMG,3,0.5,9
+P004,Belt,1,1.0,5
+P004,Belt,2,0.0,9
+P004,Belt,3,1.0,9
+P004,Belt + EMG,1,0.75,6
+P004,Belt + EMG,2,0.0,9
+P004,Belt + EMG,3,0.25,10
+P005,EMG,1,0.75,8
+P005,EMG,2,0.25,6
+P005,EMG,3,0.25,5
+P005,Belt,1,0.75,9
+P005,Belt,2,0.75,7
+P005,Belt,3,1.0,8
+P005,Belt + EMG,1,1.0,9
+P005,Belt + EMG,2,0.25,6
+P005,Belt + EMG,3,0.5,7
+P006__final_,EMG,1,0.1,12
+P006__final_,EMG,2,0.1,10
+P006__final_,EMG,3,0.0,11
+P006__final_,Belt,1,0.5,16
+P006__final_,Belt,2,0.75,11
+P006__final_,Belt,3,0.75,14
+P006__final_,Belt + EMG,1,0.5,15
+P006__final_,Belt + EMG,2,0.25,11
+P006__final_,Belt + EMG,3,0.5,14
+P007,EMG,1,0.0,15
+P007,EMG,2,0.0,15
+P007,EMG,3,0.0,15
+P007,Belt,1,0.0,15
+P007,Belt,2,0.5,16
+P007,Belt,3,0.0,15
+P007,Belt + EMG,1,0.0,15
+P007,Belt + EMG,2,0.0,15
+P007,Belt + EMG,3,0.0,15
+P008__fin_,EMG,1,0.25,10
+P008__fin_,EMG,2,0.0,12
+P008__fin_,EMG,3,0.1,15
+P008__fin_,Belt,1,0.75,13
+P008__fin_,Belt,2,0.75,13
+P008__fin_,Belt,3,0.25,15
+P008__fin_,Belt + EMG,1,0.75,14
+P008__fin_,Belt + EMG,2,0.75,14
+P008__fin_,Belt + EMG,3,0.1,15

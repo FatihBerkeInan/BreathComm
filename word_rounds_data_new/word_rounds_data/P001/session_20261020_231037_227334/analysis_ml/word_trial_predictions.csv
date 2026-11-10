@@ -1,0 +1,73 @@
+inputs,round,position,actual,predicted,correct
+Respiratory belt,1,1,WATER,MORE,False
+Respiratory belt,1,2,NO,HELP,False
+Respiratory belt,1,3,STOP,NO,False
+Respiratory belt,1,4,BATHROOM,BATHROOM,True
+Respiratory belt,1,5,PAIN,PAIN,True
+Respiratory belt,1,6,YES,YES,True
+Respiratory belt,1,7,HELP,WATER,False
+Respiratory belt,1,8,MORE,PAIN,False
+Respiratory belt,2,1,BATHROOM,BATHROOM,True
+Respiratory belt,2,2,WATER,MORE,False
+Respiratory belt,2,3,YES,YES,True
+Respiratory belt,2,4,MORE,WATER,False
+Respiratory belt,2,5,PAIN,PAIN,True
+Respiratory belt,2,6,STOP,STOP,True
+Respiratory belt,2,7,NO,HELP,False
+Respiratory belt,2,8,HELP,YES,False
+Respiratory belt,3,1,BATHROOM,BATHROOM,True
+Respiratory belt,3,2,YES,YES,True
+Respiratory belt,3,3,PAIN,WATER,False
+Respiratory belt,3,4,STOP,STOP,True
+Respiratory belt,3,5,WATER,NO,False
+Respiratory belt,3,6,MORE,WATER,False
+Respiratory belt,3,7,HELP,NO,False
+Respiratory belt,3,8,NO,NO,True
+EMG,1,1,WATER,MORE,False
+EMG,1,2,NO,MORE,False
+EMG,1,3,STOP,PAIN,False
+EMG,1,4,BATHROOM,BATHROOM,True
+EMG,1,5,PAIN,YES,False
+EMG,1,6,YES,BATHROOM,False
+EMG,1,7,HELP,PAIN,False
+EMG,1,8,MORE,HELP,False
+EMG,2,1,BATHROOM,YES,False
+EMG,2,2,WATER,YES,False
+EMG,2,3,YES,PAIN,False
+EMG,2,4,MORE,STOP,False
+EMG,2,5,PAIN,PAIN,True
+EMG,2,6,STOP,PAIN,False
+EMG,2,7,NO,PAIN,False
+EMG,2,8,HELP,MORE,False
+EMG,3,1,BATHROOM,HELP,False
+EMG,3,2,YES,PAIN,False
+EMG,3,3,PAIN,YES,False
+EMG,3,4,STOP,MORE,False
+EMG,3,5,WATER,PAIN,False
+EMG,3,6,MORE,WATER,False
+EMG,3,7,HELP,MORE,False
+EMG,3,8,NO,MORE,False
+Belt + EMG,1,1,WATER,MORE,False
+Belt + EMG,1,2,NO,MORE,False
+Belt + EMG,1,3,STOP,BATHROOM,False
+Belt + EMG,1,4,BATHROOM,BATHROOM,True
+Belt + EMG,1,5,PAIN,STOP,False
+Belt + EMG,1,6,YES,YES,True
+Belt + EMG,1,7,HELP,PAIN,False
+Belt + EMG,1,8,MORE,BATHROOM,False
+Belt + EMG,2,1,BATHROOM,STOP,False
+Belt + EMG,2,2,WATER,YES,False
+Belt + EMG,2,3,YES,YES,True
+Belt + EMG,2,4,MORE,PAIN,False
+Belt + EMG,2,5,PAIN,PAIN,True
+Belt + EMG,2,6,STOP,PAIN,False
+Belt + EMG,2,7,NO,PAIN,False
+Belt + EMG,2,8,HELP,YES,False
+Belt + EMG,3,1,BATHROOM,HELP,False
+Belt + EMG,3,2,YES,HELP,False
+Belt + EMG,3,3,PAIN,YES,False
+Belt + EMG,3,4,STOP,STOP,True
+Belt + EMG,3,5,WATER,MORE,False
+Belt + EMG,3,6,MORE,WATER,False
+Belt + EMG,3,7,HELP,MORE,False
+Belt + EMG,3,8,NO,HELP,False

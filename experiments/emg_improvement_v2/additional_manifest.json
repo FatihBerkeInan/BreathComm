@@ -1,0 +1,870 @@
+[
+  {
+    "feature": "emg/ecgsub_rms250/shape16",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/shape16",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/shape16",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/shape16",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/shape16",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/shape16",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/shape32",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/shape32",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/shape32",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/shape32",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/shape32",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/shape32",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/events",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/events",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/events",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/events",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/events",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/events",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/events",
+    "model": "trees"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/shape_events",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/shape_events",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/shape_events",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/shape_events",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/shape_events",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/shape_events",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/shape_events",
+    "model": "trees"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/summary",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/summary",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/summary",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/summary",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/summary",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/summary",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg/ecgsub_rms250/summary",
+    "model": "trees"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/shape16",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/shape16",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/shape16",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/shape16",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/shape16",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/shape16",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/shape32",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/shape32",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/shape32",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/shape32",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/shape32",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/shape32",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/events",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/events",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/events",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/events",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/events",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/events",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/events",
+    "model": "trees"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/shape_events",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/shape_events",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/shape_events",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/shape_events",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/shape_events",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/shape_events",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/shape_events",
+    "model": "trees"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/summary",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/summary",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/summary",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/summary",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/summary",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/summary",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg/ecgsub_arv250/summary",
+    "model": "trees"
+  },
+  {
+    "feature": "emg/median_abs_13/shape16",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg/median_abs_13/shape16",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg/median_abs_13/shape16",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg/median_abs_13/shape16",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg/median_abs_13/shape16",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg/median_abs_13/shape16",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg/median_abs_13/shape32",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg/median_abs_13/shape32",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg/median_abs_13/shape32",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg/median_abs_13/shape32",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg/median_abs_13/shape32",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg/median_abs_13/shape32",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg/median_abs_13/events",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg/median_abs_13/events",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg/median_abs_13/events",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg/median_abs_13/events",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg/median_abs_13/events",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg/median_abs_13/events",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg/median_abs_13/events",
+    "model": "trees"
+  },
+  {
+    "feature": "emg/median_abs_13/shape_events",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg/median_abs_13/shape_events",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg/median_abs_13/shape_events",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg/median_abs_13/shape_events",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg/median_abs_13/shape_events",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg/median_abs_13/shape_events",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg/median_abs_13/shape_events",
+    "model": "trees"
+  },
+  {
+    "feature": "emg/median_abs_13/summary",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg/median_abs_13/summary",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg/median_abs_13/summary",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg/median_abs_13/summary",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg/median_abs_13/summary",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg/median_abs_13/summary",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg/median_abs_13/summary",
+    "model": "trees"
+  },
+  {
+    "feature": "emg/median_abs_25/shape16",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg/median_abs_25/shape16",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg/median_abs_25/shape16",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg/median_abs_25/shape16",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg/median_abs_25/shape16",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg/median_abs_25/shape16",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg/median_abs_25/shape32",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg/median_abs_25/shape32",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg/median_abs_25/shape32",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg/median_abs_25/shape32",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg/median_abs_25/shape32",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg/median_abs_25/shape32",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg/median_abs_25/events",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg/median_abs_25/events",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg/median_abs_25/events",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg/median_abs_25/events",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg/median_abs_25/events",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg/median_abs_25/events",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg/median_abs_25/events",
+    "model": "trees"
+  },
+  {
+    "feature": "emg/median_abs_25/shape_events",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg/median_abs_25/shape_events",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg/median_abs_25/shape_events",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg/median_abs_25/shape_events",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg/median_abs_25/shape_events",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg/median_abs_25/shape_events",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg/median_abs_25/shape_events",
+    "model": "trees"
+  },
+  {
+    "feature": "emg/median_abs_25/summary",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg/median_abs_25/summary",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg/median_abs_25/summary",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg/median_abs_25/summary",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg/median_abs_25/summary",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg/median_abs_25/summary",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg/median_abs_25/summary",
+    "model": "trees"
+  },
+  {
+    "feature": "emg/median_abs_51/shape16",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg/median_abs_51/shape16",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg/median_abs_51/shape16",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg/median_abs_51/shape16",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg/median_abs_51/shape16",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg/median_abs_51/shape16",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg/median_abs_51/shape32",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg/median_abs_51/shape32",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg/median_abs_51/shape32",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg/median_abs_51/shape32",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg/median_abs_51/shape32",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg/median_abs_51/shape32",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg/median_abs_51/events",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg/median_abs_51/events",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg/median_abs_51/events",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg/median_abs_51/events",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg/median_abs_51/events",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg/median_abs_51/events",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg/median_abs_51/events",
+    "model": "trees"
+  },
+  {
+    "feature": "emg/median_abs_51/shape_events",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg/median_abs_51/shape_events",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg/median_abs_51/shape_events",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg/median_abs_51/shape_events",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg/median_abs_51/shape_events",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg/median_abs_51/shape_events",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg/median_abs_51/shape_events",
+    "model": "trees"
+  },
+  {
+    "feature": "emg/median_abs_51/summary",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg/median_abs_51/summary",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg/median_abs_51/summary",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg/median_abs_51/summary",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg/median_abs_51/summary",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg/median_abs_51/summary",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg/median_abs_51/summary",
+    "model": "trees"
+  },
+  {
+    "feature": "belt_rawlow/shape16",
+    "model": "centroid"
+  },
+  {
+    "feature": "belt_rawlow/shape16",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "belt_rawlow/shape16",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "belt_rawlow/shape16",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "belt_rawlow/shape16",
+    "model": "svm_1"
+  },
+  {
+    "feature": "belt_rawlow/shape16",
+    "model": "svm_10"
+  },
+  {
+    "feature": "belt_rawlow/shape32",
+    "model": "centroid"
+  },
+  {
+    "feature": "belt_rawlow/shape32",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "belt_rawlow/shape32",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "belt_rawlow/shape32",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "belt_rawlow/shape32",
+    "model": "svm_1"
+  },
+  {
+    "feature": "belt_rawlow/shape32",
+    "model": "svm_10"
+  },
+  {
+    "feature": "belt_rawlow/events",
+    "model": "centroid"
+  },
+  {
+    "feature": "belt_rawlow/events",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "belt_rawlow/events",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "belt_rawlow/events",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "belt_rawlow/events",
+    "model": "svm_1"
+  },
+  {
+    "feature": "belt_rawlow/events",
+    "model": "svm_10"
+  },
+  {
+    "feature": "belt_rawlow/events",
+    "model": "trees"
+  },
+  {
+    "feature": "belt_rawlow/shape_events",
+    "model": "centroid"
+  },
+  {
+    "feature": "belt_rawlow/shape_events",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "belt_rawlow/shape_events",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "belt_rawlow/shape_events",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "belt_rawlow/shape_events",
+    "model": "svm_1"
+  },
+  {
+    "feature": "belt_rawlow/shape_events",
+    "model": "svm_10"
+  },
+  {
+    "feature": "belt_rawlow/shape_events",
+    "model": "trees"
+  },
+  {
+    "feature": "emg_motion/shape16",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg_motion/shape16",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg_motion/shape16",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg_motion/shape16",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg_motion/shape16",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg_motion/shape16",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg_motion/shape32",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg_motion/shape32",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg_motion/shape32",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg_motion/shape32",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg_motion/shape32",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg_motion/shape32",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg_motion/events",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg_motion/events",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg_motion/events",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg_motion/events",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg_motion/events",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg_motion/events",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg_motion/events",
+    "model": "trees"
+  },
+  {
+    "feature": "emg_motion/shape_events",
+    "model": "centroid"
+  },
+  {
+    "feature": "emg_motion/shape_events",
+    "model": "ridge_1"
+  },
+  {
+    "feature": "emg_motion/shape_events",
+    "model": "ridge_10"
+  },
+  {
+    "feature": "emg_motion/shape_events",
+    "model": "ridge_100"
+  },
+  {
+    "feature": "emg_motion/shape_events",
+    "model": "svm_1"
+  },
+  {
+    "feature": "emg_motion/shape_events",
+    "model": "svm_10"
+  },
+  {
+    "feature": "emg_motion/shape_events",
+    "model": "trees"
+  }
+]

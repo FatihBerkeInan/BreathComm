@@ -1,0 +1,191 @@
+[
+  {
+    "subject": "P007",
+    "held_round": 1,
+    "training_rounds": [
+      2,
+      3
+    ],
+    "selected": "legacy_32_to_96",
+    "conservative": "legacy_32_to_96",
+    "waveform_selected": "legacy_32_to_96",
+    "inner_correct": {
+      "legacy_32_to_96": 15,
+      "direct_32": 15,
+      "direct_48": 15,
+      "direct_64": 15,
+      "direct_96": 15,
+      "direct_128": 15,
+      "direct_192": 15,
+      "direct_240": 15,
+      "native_20hz": 15
+    },
+    "inner_wave_correct": {
+      "legacy_32_to_96": 15,
+      "direct_32": 14,
+      "direct_48": 14,
+      "direct_64": 15,
+      "direct_96": 15,
+      "direct_128": 15,
+      "direct_192": 15,
+      "direct_240": 15,
+      "native_20hz": 15
+    },
+    "weights": {
+      "legacy_32_to_96": 0.0,
+      "direct_32": 0.25,
+      "direct_48": 0.25,
+      "direct_64": 0.0,
+      "direct_96": 0.0,
+      "direct_128": 0.0,
+      "direct_192": 0.0,
+      "direct_240": 0.0,
+      "native_20hz": 0.0
+    },
+    "baseline_config": {
+      "breath_specs": {
+        "C": {
+          "kind": "logistic_regularized",
+          "gap_weight": 2.0
+        },
+        "D": {
+          "kind": "trees",
+          "gap_weight": 2.0
+        }
+      },
+      "belt_breath_weight": 0.0,
+      "combined_breath_weight": 0.0,
+      "emg_elastic_weight": 0.75,
+      "adaptive_combined_recipe": [
+        "belt_hybrid",
+        0.0
+      ]
+    }
+  },
+  {
+    "subject": "P007",
+    "held_round": 2,
+    "training_rounds": [
+      1,
+      3
+    ],
+    "selected": "legacy_32_to_96",
+    "conservative": "legacy_32_to_96",
+    "waveform_selected": "legacy_32_to_96",
+    "inner_correct": {
+      "legacy_32_to_96": 16,
+      "direct_32": 16,
+      "direct_48": 16,
+      "direct_64": 15,
+      "direct_96": 15,
+      "direct_128": 15,
+      "direct_192": 15,
+      "direct_240": 15,
+      "native_20hz": 15
+    },
+    "inner_wave_correct": {
+      "legacy_32_to_96": 15,
+      "direct_32": 15,
+      "direct_48": 15,
+      "direct_64": 15,
+      "direct_96": 15,
+      "direct_128": 15,
+      "direct_192": 15,
+      "direct_240": 15,
+      "native_20hz": 15
+    },
+    "weights": {
+      "legacy_32_to_96": 0.5,
+      "direct_32": 0.25,
+      "direct_48": 0.5,
+      "direct_64": 0.0,
+      "direct_96": 0.0,
+      "direct_128": 0.0,
+      "direct_192": 0.0,
+      "direct_240": 0.0,
+      "native_20hz": 0.0
+    },
+    "baseline_config": {
+      "breath_specs": {
+        "C": {
+          "kind": "logistic_regularized",
+          "gap_weight": 2.0
+        },
+        "D": {
+          "kind": "logistic_regularized",
+          "gap_weight": 2.0
+        }
+      },
+      "belt_breath_weight": 0.5,
+      "combined_breath_weight": 0.0,
+      "emg_elastic_weight": 0.0,
+      "adaptive_combined_recipe": [
+        "belt_hybrid",
+        0.0
+      ]
+    }
+  },
+  {
+    "subject": "P007",
+    "held_round": 3,
+    "training_rounds": [
+      1,
+      2
+    ],
+    "selected": "legacy_32_to_96",
+    "conservative": "legacy_32_to_96",
+    "waveform_selected": "legacy_32_to_96",
+    "inner_correct": {
+      "legacy_32_to_96": 15,
+      "direct_32": 14,
+      "direct_48": 14,
+      "direct_64": 15,
+      "direct_96": 15,
+      "direct_128": 15,
+      "direct_192": 15,
+      "direct_240": 15,
+      "native_20hz": 15
+    },
+    "inner_wave_correct": {
+      "legacy_32_to_96": 15,
+      "direct_32": 12,
+      "direct_48": 12,
+      "direct_64": 12,
+      "direct_96": 12,
+      "direct_128": 12,
+      "direct_192": 12,
+      "direct_240": 12,
+      "native_20hz": 12
+    },
+    "weights": {
+      "legacy_32_to_96": 0.0,
+      "direct_32": 0.1,
+      "direct_48": 0.25,
+      "direct_64": 0.5,
+      "direct_96": 0.5,
+      "direct_128": 0.5,
+      "direct_192": 0.5,
+      "direct_240": 0.5,
+      "native_20hz": 0.5
+    },
+    "baseline_config": {
+      "breath_specs": {
+        "C": {
+          "kind": "trees",
+          "gap_weight": 2.0
+        },
+        "D": {
+          "kind": "trees",
+          "gap_weight": 2.0
+        }
+      },
+      "belt_breath_weight": 0.0,
+      "combined_breath_weight": 0.0,
+      "emg_elastic_weight": 0.75,
+      "adaptive_combined_recipe": [
+        "belt_hybrid",
+        0.0
+      ]
+    }
+  }
+]

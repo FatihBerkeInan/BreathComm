@@ -1,0 +1,3 @@
+Word recognition {"inputs": "Respiratory belt", "correct": 10, "n": 24, "accuracy_percent": 41.66666666666667, "chance_percent": 12.5, "permutation_p": 0.0013997200559888023, "mean_null_accuracy_percent": 12.419166666666666}
+Word recognition {"inputs": "EMG", "correct": 4, "n": 24, "accuracy_percent": 16.666666666666664, "chance_percent": 12.5, "permutation_p": 0.35232953409318135, "mean_null_accuracy_percent": 12.584166666666667}
+Word recognition {"inputs": "Belt + EMG", "correct": 5, "n": 24, "accuracy_percent": 20.833333333333336, "chance_percent": 12.5, "permutation_p": 0.19976004799040192, "mean_null_accuracy_percent": 12.446666666666667}

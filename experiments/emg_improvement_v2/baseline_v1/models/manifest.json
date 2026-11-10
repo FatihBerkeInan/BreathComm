@@ -1,0 +1,128 @@
+[
+  {
+    "subject": "P002",
+    "inputs": "Respiratory belt",
+    "candidate": "1nn",
+    "filename": "P002_modality0.joblib"
+  },
+  {
+    "subject": "P002",
+    "inputs": "EMG",
+    "candidate": "ridge_10",
+    "filename": "P002_modality1.joblib"
+  },
+  {
+    "subject": "P002",
+    "inputs": "Belt + EMG",
+    "candidate": "ridge_10",
+    "filename": "P002_modality2.joblib"
+  },
+  {
+    "subject": "P003",
+    "inputs": "Respiratory belt",
+    "candidate": "1nn",
+    "filename": "P003_modality0.joblib"
+  },
+  {
+    "subject": "P003",
+    "inputs": "EMG",
+    "candidate": "ridge_10",
+    "filename": "P003_modality1.joblib"
+  },
+  {
+    "subject": "P003",
+    "inputs": "Belt + EMG",
+    "candidate": "dtw",
+    "filename": "P003_modality2.joblib"
+  },
+  {
+    "subject": "P004",
+    "inputs": "Respiratory belt",
+    "candidate": "ridge_10",
+    "filename": "P004_modality0.joblib"
+  },
+  {
+    "subject": "P004",
+    "inputs": "EMG",
+    "candidate": "dtw",
+    "filename": "P004_modality1.joblib"
+  },
+  {
+    "subject": "P004",
+    "inputs": "Belt + EMG",
+    "candidate": "centroid",
+    "filename": "P004_modality2.joblib"
+  },
+  {
+    "subject": "P005",
+    "inputs": "Respiratory belt",
+    "candidate": "ridge_10",
+    "filename": "P005_modality0.joblib"
+  },
+  {
+    "subject": "P005",
+    "inputs": "EMG",
+    "candidate": "centroid",
+    "filename": "P005_modality1.joblib"
+  },
+  {
+    "subject": "P005",
+    "inputs": "Belt + EMG",
+    "candidate": "1nn",
+    "filename": "P005_modality2.joblib"
+  },
+  {
+    "subject": "P006__final_",
+    "inputs": "Respiratory belt",
+    "candidate": "ridge_10",
+    "filename": "P006__final__modality0.joblib"
+  },
+  {
+    "subject": "P006__final_",
+    "inputs": "EMG",
+    "candidate": "dtw",
+    "filename": "P006__final__modality1.joblib"
+  },
+  {
+    "subject": "P006__final_",
+    "inputs": "Belt + EMG",
+    "candidate": "ridge_10",
+    "filename": "P006__final__modality2.joblib"
+  },
+  {
+    "subject": "P007",
+    "inputs": "Respiratory belt",
+    "candidate": "centroid",
+    "filename": "P007_modality0.joblib"
+  },
+  {
+    "subject": "P007",
+    "inputs": "EMG",
+    "candidate": "dtw",
+    "filename": "P007_modality1.joblib"
+  },
+  {
+    "subject": "P007",
+    "inputs": "Belt + EMG",
+    "candidate": "ridge_1000",
+    "filename": "P007_modality2.joblib"
+  },
+  {
+    "subject": "P008__fin_",
+    "inputs": "Respiratory belt",
+    "candidate": "ridge_1000",
+    "filename": "P008__fin__modality0.joblib"
+  },
+  {
+    "subject": "P008__fin_",
+    "inputs": "EMG",
+    "candidate": "ridge_10",
+    "filename": "P008__fin__modality1.joblib"
+  },
+  {
+    "subject": "P008__fin_",
+    "inputs": "Belt + EMG",
+    "candidate": "centroid",
+    "filename": "P008__fin__modality2.joblib"
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "subject": "P002",
+    "filename": "P002.joblib",
+    "emg_weight": 0.5,
+    "radius": 0,
+    "selection_training_cv_correct": 21,
+    "selection_training_cv_n": 24,
+    "note": "Fitted on all 24 trials for future inference; CV above is training-only selection, not a fresh test"
+  },
+  {
+    "subject": "P003",
+    "filename": "P003.joblib",
+    "emg_weight": 0.1,
+    "radius": 1,
+    "selection_training_cv_correct": 6,
+    "selection_training_cv_n": 24,
+    "note": "Fitted on all 24 trials for future inference; CV above is training-only selection, not a fresh test"
+  },
+  {
+    "subject": "P004",
+    "filename": "P004.joblib",
+    "emg_weight": 0.1,
+    "radius": 0,
+    "selection_training_cv_correct": 15,
+    "selection_training_cv_n": 24,
+    "note": "Fitted on all 24 trials for future inference; CV above is training-only selection, not a fresh test"
+  },
+  {
+    "subject": "P005",
+    "filename": "P005.joblib",
+    "emg_weight": 0.0,
+    "radius": 0,
+    "selection_training_cv_correct": 8,
+    "selection_training_cv_n": 24,
+    "note": "Fitted on all 24 trials for future inference; CV above is training-only selection, not a fresh test"
+  },
+  {
+    "subject": "P006__final_",
+    "filename": "P006__final_.joblib",
+    "emg_weight": 0.0,
+    "radius": 0,
+    "selection_training_cv_correct": 18,
+    "selection_training_cv_n": 24,
+    "note": "Fitted on all 24 trials for future inference; CV above is training-only selection, not a fresh test"
+  },
+  {
+    "subject": "P007",
+    "filename": "P007.joblib",
+    "emg_weight": 0.0,
+    "radius": 0,
+    "selection_training_cv_correct": 24,
+    "selection_training_cv_n": 24,
+    "note": "Fitted on all 24 trials for future inference; CV above is training-only selection, not a fresh test"
+  },
+  {
+    "subject": "P008__fin_",
+    "filename": "P008__fin_.joblib",
+    "emg_weight": 0.1,
+    "radius": 0,
+    "selection_training_cv_correct": 19,
+    "selection_training_cv_n": 24,
+    "note": "Fitted on all 24 trials for future inference; CV above is training-only selection, not a fresh test"
+  }
+]

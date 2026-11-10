@@ -1,0 +1,13 @@
+inputs,test_round,features,model,inner_correct,inner_n,correct,n
+Respiratory belt,1,Respiratory belt|shape,ridge.1,8,16,4,8
+EMG,1,EMG|original,ridge.1,5,16,1,8
+Belt + EMG,1,Belt + EMG|original,centroid,6,16,2,8
+Any inputs,1,Respiratory belt|shape,ridge.1,8,16,4,8
+Respiratory belt,2,Respiratory belt|shape,centroid,9,16,4,8
+EMG,2,EMG|summary,centroid,4,16,2,8
+Belt + EMG,2,Belt + EMG|shape,ridge.1,4,16,2,8
+Any inputs,2,Respiratory belt|shape,centroid,9,16,4,8
+Respiratory belt,3,Respiratory belt|reconstructed_spiro,centroid,8,16,4,8
+EMG,3,EMG|summary,ridge.1,4,16,0,8
+Belt + EMG,3,Belt + EMG|summary,centroid,4,16,1,8
+Any inputs,3,Respiratory belt|reconstructed_spiro,centroid,8,16,4,8

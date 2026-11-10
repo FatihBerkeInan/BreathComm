@@ -1,0 +1,81 @@
+{
+  "trial_number": 76,
+  "target_word": "PAIN",
+  "template_id": "T06",
+  "repetition_number": 10,
+  "trial_start": 57338.83321640128,
+  "countdown_start": 57338.83321640128,
+  "target_start": 57341.83321640128,
+  "target_end": 57351.133216401286,
+  "trial_end": 57352.133216401286,
+  "wall_start": "2026-09-30T14:43:29.433",
+  "wall_end": "2026-09-30T14:43:42.758",
+  "fs_nominal": 500.0,
+  "fs_measured": 500.0,
+  "n_samples": 6650,
+  "match_score": 0.352,
+  "feedback_shown": true,
+  "match_indicator_shown": false,
+  "template": {
+    "template_id": "T06",
+    "description": "quick deep sniff, long pause -> small short -> small short",
+    "duration_s": 9.3,
+    "breaths": [
+      {
+        "index": 1,
+        "depth": "D",
+        "length": "short",
+        "shape": "sharp",
+        "amplitude": 0.65,
+        "t_insp": 0.9,
+        "t_hold": 0.0,
+        "t_exp": 1.2,
+        "pause_after": 1.8,
+        "start": 0.0
+      },
+      {
+        "index": 2,
+        "depth": "S",
+        "length": "short",
+        "shape": "smooth",
+        "amplitude": 0.35,
+        "t_insp": 0.9,
+        "t_hold": 0.0,
+        "t_exp": 1.2,
+        "pause_after": 0.8,
+        "start": 3.9
+      },
+      {
+        "index": 3,
+        "depth": "S",
+        "length": "short",
+        "shape": "smooth",
+        "amplitude": 0.35,
+        "t_insp": 0.9,
+        "t_hold": 0.0,
+        "t_exp": 1.2,
+        "pause_after": 0.0,
+        "start": 6.8
+      }
+    ],
+    "baseline": {
+      "amplitude": 0.5,
+      "t_insp": 1.5,
+      "t_exp": 2.0,
+      "rate_bpm": 15.0,
+      "breath_duration": 4.0,
+      "n_breaths": 0,
+      "source": "default"
+    }
+  },
+  "participant_template_mapping": {
+    "YES": "T11",
+    "NO": "T05",
+    "HELP": "T12",
+    "WATER": "T10",
+    "STOP": "T02",
+    "PAIN": "T06",
+    "MORE": "T01",
+    "BATHROOM": "T08"
+  }
+}

@@ -1,0 +1,97 @@
+method,round,position,actual,predicted,correct
+"Waveform features (68), Ridge",1,1,WATER,MORE,False
+"Waveform features (68), Ridge",1,2,NO,HELP,False
+"Waveform features (68), Ridge",1,3,STOP,NO,False
+"Waveform features (68), Ridge",1,4,BATHROOM,BATHROOM,True
+"Waveform features (68), Ridge",1,5,PAIN,PAIN,True
+"Waveform features (68), Ridge",1,6,YES,YES,True
+"Waveform features (68), Ridge",1,7,HELP,WATER,False
+"Waveform features (68), Ridge",1,8,MORE,PAIN,False
+"All respiratory features, Ridge",1,1,WATER,MORE,False
+"All respiratory features, Ridge",1,2,NO,HELP,False
+"All respiratory features, Ridge",1,3,STOP,HELP,False
+"All respiratory features, Ridge",1,4,BATHROOM,YES,False
+"All respiratory features, Ridge",1,5,PAIN,STOP,False
+"All respiratory features, Ridge",1,6,YES,WATER,False
+"All respiratory features, Ridge",1,7,HELP,WATER,False
+"All respiratory features, Ridge",1,8,MORE,NO,False
+"RFECV respiratory features, Ridge",1,1,WATER,MORE,False
+"RFECV respiratory features, Ridge",1,2,NO,MORE,False
+"RFECV respiratory features, Ridge",1,3,STOP,YES,False
+"RFECV respiratory features, Ridge",1,4,BATHROOM,YES,False
+"RFECV respiratory features, Ridge",1,5,PAIN,PAIN,True
+"RFECV respiratory features, Ridge",1,6,YES,WATER,False
+"RFECV respiratory features, Ridge",1,7,HELP,WATER,False
+"RFECV respiratory features, Ridge",1,8,MORE,BATHROOM,False
+"All respiratory features, Extra Trees",1,1,WATER,MORE,False
+"All respiratory features, Extra Trees",1,2,NO,YES,False
+"All respiratory features, Extra Trees",1,3,STOP,YES,False
+"All respiratory features, Extra Trees",1,4,BATHROOM,HELP,False
+"All respiratory features, Extra Trees",1,5,PAIN,PAIN,True
+"All respiratory features, Extra Trees",1,6,YES,WATER,False
+"All respiratory features, Extra Trees",1,7,HELP,WATER,False
+"All respiratory features, Extra Trees",1,8,MORE,MORE,True
+"Waveform features (68), Ridge",2,1,BATHROOM,BATHROOM,True
+"Waveform features (68), Ridge",2,2,WATER,HELP,False
+"Waveform features (68), Ridge",2,3,YES,YES,True
+"Waveform features (68), Ridge",2,4,MORE,PAIN,False
+"Waveform features (68), Ridge",2,5,PAIN,PAIN,True
+"Waveform features (68), Ridge",2,6,STOP,STOP,True
+"Waveform features (68), Ridge",2,7,NO,HELP,False
+"Waveform features (68), Ridge",2,8,HELP,YES,False
+"All respiratory features, Ridge",2,1,BATHROOM,PAIN,False
+"All respiratory features, Ridge",2,2,WATER,HELP,False
+"All respiratory features, Ridge",2,3,YES,STOP,False
+"All respiratory features, Ridge",2,4,MORE,PAIN,False
+"All respiratory features, Ridge",2,5,PAIN,PAIN,True
+"All respiratory features, Ridge",2,6,STOP,PAIN,False
+"All respiratory features, Ridge",2,7,NO,BATHROOM,False
+"All respiratory features, Ridge",2,8,HELP,YES,False
+"RFECV respiratory features, Ridge",2,1,BATHROOM,PAIN,False
+"RFECV respiratory features, Ridge",2,2,WATER,HELP,False
+"RFECV respiratory features, Ridge",2,3,YES,HELP,False
+"RFECV respiratory features, Ridge",2,4,MORE,PAIN,False
+"RFECV respiratory features, Ridge",2,5,PAIN,PAIN,True
+"RFECV respiratory features, Ridge",2,6,STOP,MORE,False
+"RFECV respiratory features, Ridge",2,7,NO,MORE,False
+"RFECV respiratory features, Ridge",2,8,HELP,YES,False
+"All respiratory features, Extra Trees",2,1,BATHROOM,BATHROOM,True
+"All respiratory features, Extra Trees",2,2,WATER,NO,False
+"All respiratory features, Extra Trees",2,3,YES,HELP,False
+"All respiratory features, Extra Trees",2,4,MORE,MORE,True
+"All respiratory features, Extra Trees",2,5,PAIN,PAIN,True
+"All respiratory features, Extra Trees",2,6,STOP,PAIN,False
+"All respiratory features, Extra Trees",2,7,NO,MORE,False
+"All respiratory features, Extra Trees",2,8,HELP,YES,False
+"Waveform features (68), Ridge",3,1,BATHROOM,BATHROOM,True
+"Waveform features (68), Ridge",3,2,YES,HELP,False
+"Waveform features (68), Ridge",3,3,PAIN,STOP,False
+"Waveform features (68), Ridge",3,4,STOP,STOP,True
+"Waveform features (68), Ridge",3,5,WATER,NO,False
+"Waveform features (68), Ridge",3,6,MORE,STOP,False
+"Waveform features (68), Ridge",3,7,HELP,NO,False
+"Waveform features (68), Ridge",3,8,NO,NO,True
+"All respiratory features, Ridge",3,1,BATHROOM,NO,False
+"All respiratory features, Ridge",3,2,YES,HELP,False
+"All respiratory features, Ridge",3,3,PAIN,MORE,False
+"All respiratory features, Ridge",3,4,STOP,YES,False
+"All respiratory features, Ridge",3,5,WATER,YES,False
+"All respiratory features, Ridge",3,6,MORE,WATER,False
+"All respiratory features, Ridge",3,7,HELP,STOP,False
+"All respiratory features, Ridge",3,8,NO,WATER,False
+"RFECV respiratory features, Ridge",3,1,BATHROOM,NO,False
+"RFECV respiratory features, Ridge",3,2,YES,HELP,False
+"RFECV respiratory features, Ridge",3,3,PAIN,MORE,False
+"RFECV respiratory features, Ridge",3,4,STOP,YES,False
+"RFECV respiratory features, Ridge",3,5,WATER,YES,False
+"RFECV respiratory features, Ridge",3,6,MORE,WATER,False
+"RFECV respiratory features, Ridge",3,7,HELP,STOP,False
+"RFECV respiratory features, Ridge",3,8,NO,WATER,False
+"All respiratory features, Extra Trees",3,1,BATHROOM,STOP,False
+"All respiratory features, Extra Trees",3,2,YES,HELP,False
+"All respiratory features, Extra Trees",3,3,PAIN,STOP,False
+"All respiratory features, Extra Trees",3,4,STOP,STOP,True
+"All respiratory features, Extra Trees",3,5,WATER,YES,False
+"All respiratory features, Extra Trees",3,6,MORE,STOP,False
+"All respiratory features, Extra Trees",3,7,HELP,STOP,False
+"All respiratory features, Extra Trees",3,8,NO,WATER,False

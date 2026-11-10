@@ -1,0 +1,17 @@
+{
+  "participant_id": "P008",
+  "created": "2026-11-03T08:48:48",
+  "mapping": {
+    "YES": "T12",
+    "NO": "T09",
+    "HELP": "T04",
+    "WATER": "T06",
+    "STOP": "T05",
+    "PAIN": "T02",
+    "MORE": "T01",
+    "BATHROOM": "T10"
+  },
+  "mapping_seed": 270365566,
+  "baseline": null,
+  "calibrations": []
+}

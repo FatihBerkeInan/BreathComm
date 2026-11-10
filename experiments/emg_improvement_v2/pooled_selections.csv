@@ -1,0 +1,10 @@
+family,test_round,candidate,feature,model,subject_normalize
+EMG,1,279,emg/rms80_250_notch_baseline/shape32,svm_10,False
+EMG,2,244,emg/arv40_250_notch/shape32,lda,False
+EMG,3,135,emg/rms80_250_notch/shape32,svm_10,False
+Belt,1,36,belt/shape_events,ridge_10,False
+Belt,2,23,v1_belt,trees,True
+Belt,3,41,belt/shape_events,trees,False
+Combined,1,313,combined/v1_emg,ridge_100,False
+Combined,2,340,combined/emg/gated_rms20_250/shape_events,lda,False
+Combined,3,341,combined/emg/gated_rms20_250/shape_events,trees,False

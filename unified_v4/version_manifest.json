@@ -1,0 +1,90 @@
+{
+  "version": "Unified V4 research candidate",
+  "default_strategy": "adaptive",
+  "modes": [
+    "belt",
+    "emg",
+    "combined"
+  ],
+  "n_subjects": 7,
+  "n_trials": 168,
+  "results": {
+    "adaptive_belt": {
+      "correct": 113,
+      "n": 168,
+      "accuracy_percent": 67.26190476190476
+    },
+    "adaptive_combined": {
+      "correct": 111,
+      "n": 168,
+      "accuracy_percent": 66.07142857142857
+    },
+    "adaptive_emg": {
+      "correct": 58,
+      "n": 168,
+      "accuracy_percent": 34.523809523809526
+    },
+    "stable_belt": {
+      "correct": 113,
+      "n": 168,
+      "accuracy_percent": 67.26190476190476
+    },
+    "stable_combined": {
+      "correct": 110,
+      "n": 168,
+      "accuracy_percent": 65.47619047619048
+    },
+    "stable_emg": {
+      "correct": 53,
+      "n": 168,
+      "accuracy_percent": 31.547619047619047
+    }
+  },
+  "input_hashes": [
+    {
+      "subject": "P002",
+      "recording": "C:\\Users\\fatih\\Desktop\\breathcomm_app\\word_rounds_data_new\\word_rounds_data\\P002\\session_20261102_204742_564984",
+      "sha256": "0cc4f65fc7312f9a5c8e5f81411ffc6743038408da21f312e93b7d489f73ceca"
+    },
+    {
+      "subject": "P003",
+      "recording": "C:\\Users\\fatih\\Desktop\\breathcomm_app\\word_rounds_data_new\\word_rounds_data\\P003\\session_20261102_220918_068186",
+      "sha256": "5d0682fd0109a516cc1fa2a7ddb20ac6344c0b55480bcff34ff5e2c30724c6ff"
+    },
+    {
+      "subject": "P004",
+      "recording": "C:\\Users\\fatih\\Desktop\\breathcomm_app\\word_rounds_data_new\\word_rounds_data\\P004\\session_20261102_221840_393170",
+      "sha256": "880ec911ce438eaba67094810549f668ad9985902080485f6913f3fc43f95ac5"
+    },
+    {
+      "subject": "P005",
+      "recording": "C:\\Users\\fatih\\Desktop\\breathcomm_app\\word_rounds_data_new\\word_rounds_data\\P005\\session_20261102_224134_340222",
+      "sha256": "c5b7332b7a599c80d8daa83209f468cd46fcdaf38ae9e4d18943e90da6d1d484"
+    },
+    {
+      "subject": "P006__final_",
+      "recording": "C:\\Users\\fatih\\Desktop\\breathcomm_app\\word_rounds_data_new\\word_rounds_data\\P006__final_\\session_20261102_232814_526566",
+      "sha256": "9ff9c797db5dcdb63de0b4fc659b07d72d6dd2e6e3ce8cea6b572fd59b635fe8"
+    },
+    {
+      "subject": "P007",
+      "recording": "C:\\Users\\fatih\\Desktop\\breathcomm_app\\word_rounds_data_new\\word_rounds_data\\P007\\session_20261102_235431_045040",
+      "sha256": "5a96dafee7d6bb283b58745e84f3a3ca677de8fbf879293a7dc63c870f76f85f"
+    },
+    {
+      "subject": "P008__fin_",
+      "recording": "C:\\Users\\fatih\\Desktop\\breathcomm_app\\word_rounds_data_new\\word_rounds_data\\P008__fin_\\session_20261103_090209_785534",
+      "sha256": "482946de2abe89c9325982cbf13eb93a5f67d51db2d10d0e6bb6ac225c538a67"
+    }
+  ],
+  "source_sha256": {
+    "breath.py": "c0b72adcb567f28ca0cb87dc59679efb01135bcfbdd442fb1a0d36e40d6c6654",
+    "evaluate.py": "416c387c1e6b057cdb23bba35576ad63e76b2e73a0d896836bdbc7ddaafdfeb7",
+    "predict_recording.py": "fddacefc670abe1269b96e8a021ac73d8c1e033ed155574df5f212a5f780e107",
+    "processing.py": "751e88535a97fc1a109b23f85c68ac640e57abd1bf5bdee6b9e5ffa86be5fab7",
+    "report.py": "3b8dc0623fe04fb5cdd2f2ca559ca44d9e82595d221c015dadc7ce8d0a0e6bdd",
+    "system.py": "25674126773ddad2dd74ffa4b2ae0693a917bb4096047742d12ebf827c024457",
+    "verify_package.py": "be00b69de7ec8ea09fa1ccf06a54c60e096f9ed756b9e3fa59b63e849e4b85c7"
+  },
+  "validation_status": "Retrospective within-person held-out-round development; fresh-recording confirmation required"
+}

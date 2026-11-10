@@ -1,0 +1,38 @@
+[
+  {
+    "kind": "logistic_regularized",
+    "gap_weight": 0.0
+  },
+  {
+    "kind": "logistic_regularized",
+    "gap_weight": 0.5
+  },
+  {
+    "kind": "logistic_regularized",
+    "gap_weight": 2.0
+  },
+  {
+    "kind": "logistic",
+    "gap_weight": 0.0
+  },
+  {
+    "kind": "logistic",
+    "gap_weight": 0.5
+  },
+  {
+    "kind": "logistic",
+    "gap_weight": 2.0
+  },
+  {
+    "kind": "trees",
+    "gap_weight": 0.0
+  },
+  {
+    "kind": "trees",
+    "gap_weight": 0.5
+  },
+  {
+    "kind": "trees",
+    "gap_weight": 2.0
+  }
+]

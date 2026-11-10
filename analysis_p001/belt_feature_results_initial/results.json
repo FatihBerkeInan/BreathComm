@@ -1,0 +1,75 @@
+{
+  "subject": "P001",
+  "session": "session_20261020_231037_227334",
+  "n_trials": 24,
+  "n_features": 170,
+  "final_fit_feature_count": 5,
+  "signal_info": {
+    "sampling_rate_hz": 1200.0300025875576,
+    "model_rate_hz": 20.0,
+    "calibration_belt_scale_adc": 3007.5991678561927,
+    "signal_columns": [
+      "source_time_s",
+      "resp_belt"
+    ]
+  },
+  "metrics": [
+    {
+      "method": "Waveform features (68), Ridge",
+      "correct": 10,
+      "n": 24,
+      "accuracy_percent": 41.66666666666667,
+      "balanced_accuracy_percent": 41.666666666666664
+    },
+    {
+      "method": "All respiratory features, Ridge",
+      "correct": 1,
+      "n": 24,
+      "accuracy_percent": 4.166666666666666,
+      "balanced_accuracy_percent": 4.166666666666666
+    },
+    {
+      "method": "RFECV respiratory features, Ridge",
+      "correct": 2,
+      "n": 24,
+      "accuracy_percent": 8.333333333333332,
+      "balanced_accuracy_percent": 8.333333333333332
+    },
+    {
+      "method": "All respiratory features, Extra Trees",
+      "correct": 6,
+      "n": 24,
+      "accuracy_percent": 25.0,
+      "balanced_accuracy_percent": 25.0
+    }
+  ],
+  "retained_features_by_outer_round": [
+    {
+      "test_round": 1,
+      "n_features": 15
+    },
+    {
+      "test_round": 2,
+      "n_features": 30
+    },
+    {
+      "test_round": 3,
+      "n_features": 25
+    }
+  ],
+  "final_features": [
+    "across_breaths_amplitude_cal_cv",
+    "pair2_rise_time_s_difference",
+    "autocorrelation_3_s",
+    "window_skew",
+    "breath2_peak_curvature_cal_per_s2"
+  ],
+  "validation": "Outer leave-one-round-out; RFECV uses inner leave-one-training-round-out. Scaling and elimination are refitted within every inner split. Final all-data fit has no new test score.",
+  "limitations": "Exploratory: only 24 known word windows from one previously inspected session, original templates. Event timings are belt activity proxies, not validated airflow inspiration or hold measures. No new permutation significance or independent-session accuracy claimed.",
+  "source_columns": [
+    "source_time_s",
+    "resp_belt"
+  ],
+  "emg_used": false,
+  "spirometer_used": false
+}

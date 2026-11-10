@@ -1,0 +1,37 @@
+[
+  {
+    "subject": "P002",
+    "breath_weight": 0.5,
+    "note": "Fitted on all 24 trials for future inference; held-out accuracy comes from hybrid_predictions.csv"
+  },
+  {
+    "subject": "P003",
+    "breath_weight": 1.0,
+    "note": "Fitted on all 24 trials for future inference; held-out accuracy comes from hybrid_predictions.csv"
+  },
+  {
+    "subject": "P004",
+    "breath_weight": 1.0,
+    "note": "Fitted on all 24 trials for future inference; held-out accuracy comes from hybrid_predictions.csv"
+  },
+  {
+    "subject": "P005",
+    "breath_weight": 0.75,
+    "note": "Fitted on all 24 trials for future inference; held-out accuracy comes from hybrid_predictions.csv"
+  },
+  {
+    "subject": "P006__final_",
+    "breath_weight": 0.75,
+    "note": "Fitted on all 24 trials for future inference; held-out accuracy comes from hybrid_predictions.csv"
+  },
+  {
+    "subject": "P007",
+    "breath_weight": 0.0,
+    "note": "Fitted on all 24 trials for future inference; held-out accuracy comes from hybrid_predictions.csv"
+  },
+  {
+    "subject": "P008__fin_",
+    "breath_weight": 0.75,
+    "note": "Fitted on all 24 trials for future inference; held-out accuracy comes from hybrid_predictions.csv"
+  }
+]

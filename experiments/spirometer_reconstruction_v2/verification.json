@@ -1,0 +1,20 @@
+{
+  "scrambled_spirometer_does_not_change_input_features": true,
+  "future_belt_changes_do_not_change_past_features": true,
+  "subjects": [
+    "P001_historical",
+    "P002",
+    "P004",
+    "P005",
+    "P006__final_",
+    "P007",
+    "P008__fin_"
+  ],
+  "P003_excluded_and_retained": true,
+  "source_files_unchanged": true,
+  "complete_round_holdouts": true,
+  "immediate_models_reloaded": 42,
+  "delayed_models_reloaded": 42,
+  "prediction_samples_replayed": 191421,
+  "historical_baseline_matches_archive": true
+}

@@ -1,0 +1,4 @@
+inputs,correct,n,accuracy_percent,chance_percent,permutation_p,mean_null_accuracy_percent,permutation_p_familywise
+Respiratory belt,7,24,29.166666666666668,12.5,0.05058988202359528,12.7325,0.10477904419116177
+EMG,0,24,0.0,12.5,1.0,12.555833333333332,1.0
+Belt + EMG,5,24,20.833333333333336,12.5,0.17136572685462909,12.465,0.4273145370925815

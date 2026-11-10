@@ -1,0 +1,27 @@
+{
+  "subjects": [
+    "P002",
+    "P004",
+    "P005",
+    "P006__final_",
+    "P007",
+    "P008__fin_"
+  ],
+  "trials_per_procedure": 144,
+  "direct_candidates": 15,
+  "reconstruction_algorithms": 4,
+  "reconstruction_added_delays_s": [
+    0,
+    0.25,
+    0.5
+  ],
+  "defaults_unchanged": true,
+  "source_sha256": {
+    "evaluate.py": "a9138089ac7c975288226c0cf8469e0a1b0ada005cb0841a396eb2c0f7e11e05",
+    "offline_guard.py": "31b2a56ff98b6a58368dea73dcf7792931c6f9fe653b8395a190e82c94f3a8d1",
+    "pipeline.py": "647d33d2b9cdc5982c9058b2e33a464f88be560ab578e86713473e0e3860b5b4",
+    "processing.py": "297c43c0aae70ea1148f609afac5ca6f677384fb922c41bdeebc3eceed2d87c3",
+    "report.py": "70034581e934c9a372cfb61feff8434092045ef2d8376fe3b332994c55c8d672",
+    "verify.py": "b5b38acc4fc0411b7ac665fd5d96bd604981cd43e98edac473af3bef322b002e"
+  }
+}

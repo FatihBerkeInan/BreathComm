@@ -1,0 +1,8 @@
+numpy==1.26.4
+scipy==1.12.0
+scikit-learn==1.5.1
+pandas
+joblib
+numba
+threadpoolctl
+nbformat

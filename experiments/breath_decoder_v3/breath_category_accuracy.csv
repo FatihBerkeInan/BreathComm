@@ -1,0 +1,4 @@
+sensor,detected_ordered_breaths,expected_breaths,depth_accuracy_on_detected,duration_accuracy_on_detected
+Belt,405,504,43.7037037037037,59.50617283950618
+Belt + EMG,405,504,46.41975308641975,61.23456790123457
+EMG,495,504,39.7979797979798,46.464646464646464

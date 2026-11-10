@@ -1,0 +1,74 @@
+[
+  {
+    "subject": "P008__fin_",
+    "mode": "belt",
+    "held_round": 1,
+    "training_rounds": [
+      2,
+      3
+    ],
+    "baseline": "hgb_original",
+    "selected": "fast_hgb",
+    "conservative": "fast_hgb",
+    "inner_mse": {
+      "ridge1": 894923.4897934617,
+      "ridge100": 889196.0085936729,
+      "ridge10000": 910496.2155502557,
+      "hgb_original": 686464.4704444574,
+      "rich_hgb": 692966.0149372033,
+      "rich_hurdle": 693379.8057761266,
+      "rich_sqrt": 709220.6454945185,
+      "rich_extra": 699824.2317118933,
+      "fast_hgb": 608041.1515506346,
+      "fast_ridge": 911587.6888897968
+    }
+  },
+  {
+    "subject": "P008__fin_",
+    "mode": "belt",
+    "held_round": 2,
+    "training_rounds": [
+      1,
+      3
+    ],
+    "baseline": "hgb_original",
+    "selected": "fast_hgb",
+    "conservative": "fast_hgb",
+    "inner_mse": {
+      "ridge1": 901360.4798458964,
+      "ridge100": 887842.501912683,
+      "ridge10000": 911343.7305622329,
+      "hgb_original": 807754.8009956607,
+      "rich_hgb": 834721.9538632114,
+      "rich_hurdle": 861613.3661004207,
+      "rich_sqrt": 904422.1756284507,
+      "rich_extra": 759887.7462811535,
+      "fast_hgb": 708055.8493130277,
+      "fast_ridge": 935260.7388345142
+    }
+  },
+  {
+    "subject": "P008__fin_",
+    "mode": "belt",
+    "held_round": 3,
+    "training_rounds": [
+      1,
+      2
+    ],
+    "baseline": "hgb_original",
+    "selected": "fast_hgb",
+    "conservative": "fast_hgb",
+    "inner_mse": {
+      "ridge1": 439950.183012522,
+      "ridge100": 443204.75562904065,
+      "ridge10000": 574610.6302312433,
+      "hgb_original": 413466.80475098605,
+      "rich_hgb": 442318.74639750633,
+      "rich_hurdle": 428243.4057981879,
+      "rich_sqrt": 477495.1399117864,
+      "rich_extra": 437749.5351080148,
+      "fast_hgb": 368166.6316265198,
+      "fast_ridge": 408901.2680079433
+    }
+  }
+]

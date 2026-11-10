@@ -1,0 +1,17 @@
+[
+  {
+    "mode": "belt",
+    "corrected": 40,
+    "regressed": 12
+  },
+  {
+    "mode": "combined",
+    "corrected": 42,
+    "regressed": 16
+  },
+  {
+    "mode": "emg",
+    "corrected": 15,
+    "regressed": 14
+  }
+]

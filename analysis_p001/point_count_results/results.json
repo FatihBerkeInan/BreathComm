@@ -1,0 +1,157 @@
+{
+  "subject": "P001",
+  "session": "session_20261020_231037_227334",
+  "points": [
+    8,
+    16,
+    24,
+    32,
+    48,
+    64,
+    96
+  ],
+  "n_trials": 24,
+  "sampling_rate_hz": 1200.0300025875576,
+  "features_per_count": "2 * points + 4 amplitude statistics",
+  "controlled_variables": "Same two belt channels, causal filtering, 20 Hz bin averaging, within-word shape normalization, four amplitude summaries, and known windows. DTW warp window scaled to maintain 6/32 time fraction.",
+  "validation": "Whole rounds held out. Point count and classifier selection use only inner training rounds. Ties prefer fewer points, then original classifier order. 32-point original procedure predictions reproduced exactly.",
+  "results": [
+    {
+      "points_per_channel": 8,
+      "total_features": 20,
+      "fixed_ridge_correct": 7,
+      "fixed_ridge_accuracy_percent": 29.166666666666668,
+      "fixed_ridge_round1_correct": 2,
+      "fixed_ridge_round2_correct": 3,
+      "fixed_ridge_round3_correct": 2,
+      "selected_classifier_correct": 6,
+      "selected_classifier_accuracy_percent": 25.0,
+      "selected_classifier_round1_correct": 2,
+      "selected_classifier_round2_correct": 3,
+      "selected_classifier_round3_correct": 1
+    },
+    {
+      "points_per_channel": 16,
+      "total_features": 36,
+      "fixed_ridge_correct": 8,
+      "fixed_ridge_accuracy_percent": 33.33333333333333,
+      "fixed_ridge_round1_correct": 2,
+      "fixed_ridge_round2_correct": 3,
+      "fixed_ridge_round3_correct": 3,
+      "selected_classifier_correct": 9,
+      "selected_classifier_accuracy_percent": 37.5,
+      "selected_classifier_round1_correct": 3,
+      "selected_classifier_round2_correct": 3,
+      "selected_classifier_round3_correct": 3
+    },
+    {
+      "points_per_channel": 24,
+      "total_features": 52,
+      "fixed_ridge_correct": 10,
+      "fixed_ridge_accuracy_percent": 41.66666666666667,
+      "fixed_ridge_round1_correct": 3,
+      "fixed_ridge_round2_correct": 4,
+      "fixed_ridge_round3_correct": 3,
+      "selected_classifier_correct": 10,
+      "selected_classifier_accuracy_percent": 41.66666666666667,
+      "selected_classifier_round1_correct": 3,
+      "selected_classifier_round2_correct": 4,
+      "selected_classifier_round3_correct": 3
+    },
+    {
+      "points_per_channel": 32,
+      "total_features": 68,
+      "fixed_ridge_correct": 10,
+      "fixed_ridge_accuracy_percent": 41.66666666666667,
+      "fixed_ridge_round1_correct": 3,
+      "fixed_ridge_round2_correct": 4,
+      "fixed_ridge_round3_correct": 3,
+      "selected_classifier_correct": 11,
+      "selected_classifier_accuracy_percent": 45.83333333333333,
+      "selected_classifier_round1_correct": 3,
+      "selected_classifier_round2_correct": 4,
+      "selected_classifier_round3_correct": 4
+    },
+    {
+      "points_per_channel": 48,
+      "total_features": 100,
+      "fixed_ridge_correct": 9,
+      "fixed_ridge_accuracy_percent": 37.5,
+      "fixed_ridge_round1_correct": 3,
+      "fixed_ridge_round2_correct": 4,
+      "fixed_ridge_round3_correct": 2,
+      "selected_classifier_correct": 11,
+      "selected_classifier_accuracy_percent": 45.83333333333333,
+      "selected_classifier_round1_correct": 3,
+      "selected_classifier_round2_correct": 4,
+      "selected_classifier_round3_correct": 4
+    },
+    {
+      "points_per_channel": 64,
+      "total_features": 132,
+      "fixed_ridge_correct": 9,
+      "fixed_ridge_accuracy_percent": 37.5,
+      "fixed_ridge_round1_correct": 2,
+      "fixed_ridge_round2_correct": 4,
+      "fixed_ridge_round3_correct": 3,
+      "selected_classifier_correct": 10,
+      "selected_classifier_accuracy_percent": 41.66666666666667,
+      "selected_classifier_round1_correct": 3,
+      "selected_classifier_round2_correct": 4,
+      "selected_classifier_round3_correct": 3
+    },
+    {
+      "points_per_channel": 96,
+      "total_features": 196,
+      "fixed_ridge_correct": 8,
+      "fixed_ridge_accuracy_percent": 33.33333333333333,
+      "fixed_ridge_round1_correct": 2,
+      "fixed_ridge_round2_correct": 4,
+      "fixed_ridge_round3_correct": 2,
+      "selected_classifier_correct": 8,
+      "selected_classifier_accuracy_percent": 33.33333333333333,
+      "selected_classifier_round1_correct": 2,
+      "selected_classifier_round2_correct": 4,
+      "selected_classifier_round3_correct": 2
+    }
+  ],
+  "nested_comparisons": [
+    {
+      "procedure": "training_selected_points_fixed_ridge",
+      "correct": 9,
+      "n": 24,
+      "accuracy_percent": 37.5,
+      "baseline_32_correct": 10,
+      "gain_correct": -1,
+      "gain_percentage_points": -4.166666666666666,
+      "corrected_errors": 1,
+      "new_errors": 2,
+      "round_differences": [
+        0,
+        0,
+        -1
+      ],
+      "round_level_signflip_p": 1.0
+    },
+    {
+      "procedure": "training_selected_points_and_classifier",
+      "correct": 10,
+      "n": 24,
+      "accuracy_percent": 41.66666666666667,
+      "baseline_32_correct": 11,
+      "gain_correct": -1,
+      "gain_percentage_points": -4.166666666666666,
+      "corrected_errors": 0,
+      "new_errors": 1,
+      "round_differences": [
+        -1,
+        0,
+        0
+      ],
+      "round_level_signflip_p": 1.0
+    }
+  ],
+  "caveats": "One previously examined participant/session, 24 known word windows, original templates. Best fixed-count test score is post-hoc. Round-level paired sign-flip has only 8 outcomes and cannot establish small p-values or new-session generalization.",
+  "emg_used": false,
+  "spirometer_used": false
+}

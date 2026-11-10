@@ -1,0 +1,52 @@
+{
+  "version": "V2 research candidate",
+  "baseline": "V1 frozen 2026-11-03 seven-recording evaluation",
+  "status": "Retrospective development; new recordings required for confirmation",
+  "metrics": [
+    {
+      "inputs": "EMG",
+      "v1_correct": 42,
+      "v2_correct": 53,
+      "n": 168,
+      "v1_accuracy": 25.0,
+      "v2_accuracy": 31.547619047619047,
+      "gain_percentage_points": 6.5476190476190474
+    },
+    {
+      "inputs": "Respiratory belt",
+      "v1_correct": 92,
+      "v2_correct": 106,
+      "n": 168,
+      "v1_accuracy": 54.761904761904766,
+      "v2_accuracy": 63.095238095238095,
+      "gain_percentage_points": 8.333333333333329
+    },
+    {
+      "inputs": "Belt + EMG",
+      "v1_correct": 62,
+      "v2_correct": 100,
+      "n": 168,
+      "v1_accuracy": 36.904761904761905,
+      "v2_accuracy": 59.523809523809526,
+      "gain_percentage_points": 22.61904761904762
+    }
+  ],
+  "source_sha256": {
+    "additional_signals.py": "89a590d97e320580f19ac938f30cb2d875910adec07267393bcba9b99244e2da",
+    "elastic_models.py": "a63f51e2043d2d819b2cd0c61c6dc9b3adc12ec904b7631b7b83f04279e45c1e",
+    "entropy_envelopes.py": "11c36b1ede6043dcc2c4cee4e123942d100257c010dfaa865f72d80787a55833",
+    "evaluate_fusion.py": "f97bada18139b7f6afe7e6c609b0db687fe480463dbba99d58d594e238767765",
+    "make_report.py": "cc628bb29d512995fb354eb97d2e5d0c29f0dfb0aafdb843f7a7b210738f1f1f",
+    "model_v2.py": "d18413c360a04918f994041f34a0bdff5ad7bfce875345d4e05aef77a0617656",
+    "pooled_models.py": "452ea734afe3e29a8384b7949fb8bf337e4502df29c4a1753199245860b15451",
+    "prepare_signals.py": "0b6a5a479c63e439b8905d9b58e9d31fa9b83d51351dfb3b9ff231fc3b96a42c",
+    "search_additional.py": "f1817818dc4a75da0c90ac4fb9bb7bd371deaae932f0b4832b9eb40337312ae8",
+    "search_entropy.py": "5170c6803ae8f73b00e5dceaed7c156479c4da8e4ad60c86970844537d959350",
+    "search_models.py": "ee4ee5458ffc375889762e8974733c1c7e616c09aee4450207a517d10b1427ba",
+    "semantic_models.py": "21128f455f01b0d5d39cc75e51ed07d785901a5fa0b154c74a0cd0820078c6d3",
+    "baseline_v1\\original_analysis.py": "1bdcf8a57aecb20a14aa89ede018d59fc31ef1f6ae2cb966945466367a836863",
+    "baseline_v1\\run_models.py": "e892afea37247c7c3a69e84ed6013e59419eab2942b6fd3c9e5227b8029c53a3"
+  },
+  "default_recommendation": "Fixed timing-preserving belt matcher; EMG/fusion remain optional research outputs",
+  "production_changed": false
+}

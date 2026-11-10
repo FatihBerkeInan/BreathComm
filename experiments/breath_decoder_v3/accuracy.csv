@@ -1,0 +1,43 @@
+procedure,sensor,subject,sum,size,accuracy_percent
+same_model_without_timing,Belt,P002,10,24,41.666666666666664
+same_model_without_timing,Belt,P003,2,24,8.333333333333334
+same_model_without_timing,Belt,P004,2,24,8.333333333333334
+same_model_without_timing,Belt,P005,3,24,12.5
+same_model_without_timing,Belt,P006__final_,8,24,33.333333333333336
+same_model_without_timing,Belt,P007,9,24,37.5
+same_model_without_timing,Belt,P008__fin_,12,24,50.0
+same_model_without_timing,Belt + EMG,P002,14,24,58.333333333333336
+same_model_without_timing,Belt + EMG,P003,1,24,4.166666666666667
+same_model_without_timing,Belt + EMG,P004,2,24,8.333333333333334
+same_model_without_timing,Belt + EMG,P005,5,24,20.833333333333332
+same_model_without_timing,Belt + EMG,P006__final_,8,24,33.333333333333336
+same_model_without_timing,Belt + EMG,P007,9,24,37.5
+same_model_without_timing,Belt + EMG,P008__fin_,11,24,45.833333333333336
+same_model_without_timing,EMG,P002,6,24,25.0
+same_model_without_timing,EMG,P003,3,24,12.5
+same_model_without_timing,EMG,P004,6,24,25.0
+same_model_without_timing,EMG,P005,4,24,16.666666666666668
+same_model_without_timing,EMG,P006__final_,2,24,8.333333333333334
+same_model_without_timing,EMG,P007,3,24,12.5
+same_model_without_timing,EMG,P008__fin_,4,24,16.666666666666668
+selected_with_timing,Belt,P002,19,24,79.16666666666667
+selected_with_timing,Belt,P003,3,24,12.5
+selected_with_timing,Belt,P004,2,24,8.333333333333334
+selected_with_timing,Belt,P005,10,24,41.666666666666664
+selected_with_timing,Belt,P006__final_,17,24,70.83333333333333
+selected_with_timing,Belt,P007,17,24,70.83333333333333
+selected_with_timing,Belt,P008__fin_,20,24,83.33333333333333
+selected_with_timing,Belt + EMG,P002,20,24,83.33333333333333
+selected_with_timing,Belt + EMG,P003,1,24,4.166666666666667
+selected_with_timing,Belt + EMG,P004,2,24,8.333333333333334
+selected_with_timing,Belt + EMG,P005,8,24,33.333333333333336
+selected_with_timing,Belt + EMG,P006__final_,17,24,70.83333333333333
+selected_with_timing,Belt + EMG,P007,18,24,75.0
+selected_with_timing,Belt + EMG,P008__fin_,18,24,75.0
+selected_with_timing,EMG,P002,12,24,50.0
+selected_with_timing,EMG,P003,3,24,12.5
+selected_with_timing,EMG,P004,5,24,20.833333333333332
+selected_with_timing,EMG,P005,3,24,12.5
+selected_with_timing,EMG,P006__final_,1,24,4.166666666666667
+selected_with_timing,EMG,P007,3,24,12.5
+selected_with_timing,EMG,P008__fin_,4,24,16.666666666666668

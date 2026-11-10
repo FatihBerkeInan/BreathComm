@@ -1,0 +1,21 @@
+{
+  "participant": "P001",
+  "sampling_rate_hz": 1200.0300025875576,
+  "method": "Offline zero-phase forward/backward Butterworth SOS filtering; no notch filter",
+  "butterworth_design_order": 4,
+  "spirometer_band_hz": [
+    0.05,
+    2.0
+  ],
+  "emg_band_hz": [
+    20.0,
+    450.0
+  ],
+  "emg_rms_window_ms": 100,
+  "emg_envelope_lowpass_hz": 2.0,
+  "envelope_lowpass_design_order": 2,
+  "emg_input_assumption": "raw EMG analog output, not a precomputed envelope",
+  "units": "ADC counts",
+  "interpretation": "Negative filtered spirometer values are filter-centering effects, not measured expiration. Baseline on original sensor cannot distinguish expiration from holding.",
+  "source_file": "C:\\Users\\fatih\\Desktop\\breathcomm_app\\word_rounds_data\\P001\\session_20261020_231037_227334\\samples.csv"
+}

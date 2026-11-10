@@ -1,0 +1,37 @@
+{
+  "data_root": "C:\\Users\\fatih\\Desktop\\breathcomm_app\\word_rounds_data_new\\word_rounds_data",
+  "points": 32,
+  "permutations": 5000,
+  "classes": [
+    "YES",
+    "NO",
+    "HELP",
+    "WATER",
+    "STOP",
+    "PAIN",
+    "MORE",
+    "BATHROOM"
+  ],
+  "classifiers": [
+    "centroid",
+    "ridge_10",
+    "dtw",
+    "ridge_0.1",
+    "ridge_1000",
+    "1nn"
+  ],
+  "inputs": [
+    "Respiratory belt",
+    "EMG",
+    "Belt + EMG"
+  ],
+  "evaluation": "Within-recording nested leave-one-round-out; training-only scaling and classifier selection",
+  "feature_counts": [
+    68,
+    210,
+    278
+  ],
+  "sample_rate_note": "Original estimate except a calibration acquisition gap: use intact round rates",
+  "high_counts_note": "Counts >=13000 are a saturation-risk diagnostic, not proof of clipping",
+  "test_scope": "Known experiment word windows; not continuous decoding or cross-person generalization"
+}

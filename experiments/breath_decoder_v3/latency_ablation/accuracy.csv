@@ -1,0 +1,15 @@
+procedure,sensor,subject,sum,size,accuracy_percent
+same_model_without_timing,Belt + EMG,P002,12,24,50.0
+same_model_without_timing,Belt + EMG,P003,2,24,8.333333333333334
+same_model_without_timing,Belt + EMG,P004,1,24,4.166666666666667
+same_model_without_timing,Belt + EMG,P005,5,24,20.833333333333332
+same_model_without_timing,Belt + EMG,P006__final_,5,24,20.833333333333332
+same_model_without_timing,Belt + EMG,P007,8,24,33.333333333333336
+same_model_without_timing,Belt + EMG,P008__fin_,10,24,41.666666666666664
+selected_with_timing,Belt + EMG,P002,18,24,75.0
+selected_with_timing,Belt + EMG,P003,3,24,12.5
+selected_with_timing,Belt + EMG,P004,1,24,4.166666666666667
+selected_with_timing,Belt + EMG,P005,8,24,33.333333333333336
+selected_with_timing,Belt + EMG,P006__final_,16,24,66.66666666666667
+selected_with_timing,Belt + EMG,P007,21,24,87.5
+selected_with_timing,Belt + EMG,P008__fin_,19,24,79.16666666666667

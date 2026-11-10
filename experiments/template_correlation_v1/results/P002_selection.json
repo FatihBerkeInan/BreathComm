@@ -1,0 +1,2147 @@
+[
+  {
+    "subject": "P002",
+    "held_round": 1,
+    "procedure": "direct_training_selected",
+    "chosen": "level_lag0.5",
+    "training_rounds": [
+      2,
+      3
+    ],
+    "training_correct": {
+      "level_lag0.0": 10,
+      "level_lag-0.5": 1,
+      "level_lag0.25": 13,
+      "level_lag0.5": 14,
+      "level_lag1.0": 5,
+      "derivative_lag0.0": 14,
+      "derivative_lag-0.5": 8,
+      "derivative_lag0.25": 5,
+      "derivative_lag0.5": 0,
+      "derivative_lag1.0": 0,
+      "positive_derivative_lag0.0": 12,
+      "positive_derivative_lag-0.5": 7,
+      "positive_derivative_lag0.25": 4,
+      "positive_derivative_lag0.5": 0,
+      "positive_derivative_lag1.0": 0
+    }
+  },
+  {
+    "subject": "P002",
+    "held_round": 2,
+    "procedure": "direct_training_selected",
+    "chosen": "positive_derivative_lag0.0",
+    "training_rounds": [
+      1,
+      3
+    ],
+    "training_correct": {
+      "level_lag0.0": 10,
+      "level_lag-0.5": 1,
+      "level_lag0.25": 11,
+      "level_lag0.5": 11,
+      "level_lag1.0": 3,
+      "derivative_lag0.0": 11,
+      "derivative_lag-0.5": 8,
+      "derivative_lag0.25": 4,
+      "derivative_lag0.5": 0,
+      "derivative_lag1.0": 0,
+      "positive_derivative_lag0.0": 12,
+      "positive_derivative_lag-0.5": 7,
+      "positive_derivative_lag0.25": 3,
+      "positive_derivative_lag0.5": 0,
+      "positive_derivative_lag1.0": 0
+    }
+  },
+  {
+    "subject": "P002",
+    "held_round": 3,
+    "procedure": "direct_training_selected",
+    "chosen": "level_lag0.25",
+    "training_rounds": [
+      1,
+      2
+    ],
+    "training_correct": {
+      "level_lag0.0": 10,
+      "level_lag-0.5": 2,
+      "level_lag0.25": 12,
+      "level_lag0.5": 11,
+      "level_lag1.0": 4,
+      "derivative_lag0.0": 11,
+      "derivative_lag-0.5": 8,
+      "derivative_lag0.25": 3,
+      "derivative_lag0.5": 0,
+      "derivative_lag1.0": 0,
+      "positive_derivative_lag0.0": 12,
+      "positive_derivative_lag-0.5": 6,
+      "positive_derivative_lag0.25": 3,
+      "positive_derivative_lag0.5": 0,
+      "positive_derivative_lag1.0": 0
+    }
+  },
+  {
+    "subject": "P002",
+    "held_round": 1,
+    "procedure": "belt_reconstructed_corr_mse_0ms",
+    "chosen": "fast_hgb",
+    "delay_seconds": 0.0,
+    "training_rounds": [
+      2,
+      3
+    ],
+    "selection_metric": "waveform_mse",
+    "inner": [
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.0,
+        "mse": 110476.71760343898,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.0,
+        "mse": 92260.49616111617,
+        "correct": 11
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.0,
+        "mse": 93648.98163049965,
+        "correct": 11
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.0,
+        "mse": 78664.77680125661,
+        "correct": 12
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.25,
+        "mse": 72513.52710653564,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.25,
+        "mse": 66315.53477742583,
+        "correct": 14
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.25,
+        "mse": 50729.09874857776,
+        "correct": 11
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.25,
+        "mse": 54289.79193085709,
+        "correct": 13
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.5,
+        "mse": 71795.51224200439,
+        "correct": 10
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.5,
+        "mse": 58027.717441677116,
+        "correct": 11
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.5,
+        "mse": 50631.82040764901,
+        "correct": 12
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.5,
+        "mse": 61995.82650793978,
+        "correct": 11
+      }
+    ]
+  },
+  {
+    "subject": "P002",
+    "held_round": 1,
+    "procedure": "belt_reconstructed_corr_mse_250ms",
+    "chosen": "rich_hgb",
+    "delay_seconds": 0.25,
+    "training_rounds": [
+      2,
+      3
+    ],
+    "selection_metric": "waveform_mse",
+    "inner": [
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.0,
+        "mse": 110476.71760343898,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.0,
+        "mse": 92260.49616111617,
+        "correct": 11
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.0,
+        "mse": 93648.98163049965,
+        "correct": 11
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.0,
+        "mse": 78664.77680125661,
+        "correct": 12
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.25,
+        "mse": 72513.52710653564,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.25,
+        "mse": 66315.53477742583,
+        "correct": 14
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.25,
+        "mse": 50729.09874857776,
+        "correct": 11
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.25,
+        "mse": 54289.79193085709,
+        "correct": 13
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.5,
+        "mse": 71795.51224200439,
+        "correct": 10
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.5,
+        "mse": 58027.717441677116,
+        "correct": 11
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.5,
+        "mse": 50631.82040764901,
+        "correct": 12
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.5,
+        "mse": 61995.82650793978,
+        "correct": 11
+      }
+    ]
+  },
+  {
+    "subject": "P002",
+    "held_round": 1,
+    "procedure": "belt_reconstructed_corr_mse_500ms",
+    "chosen": "rich_hgb",
+    "delay_seconds": 0.5,
+    "training_rounds": [
+      2,
+      3
+    ],
+    "selection_metric": "waveform_mse",
+    "inner": [
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.0,
+        "mse": 110476.71760343898,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.0,
+        "mse": 92260.49616111617,
+        "correct": 11
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.0,
+        "mse": 93648.98163049965,
+        "correct": 11
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.0,
+        "mse": 78664.77680125661,
+        "correct": 12
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.25,
+        "mse": 72513.52710653564,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.25,
+        "mse": 66315.53477742583,
+        "correct": 14
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.25,
+        "mse": 50729.09874857776,
+        "correct": 11
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.25,
+        "mse": 54289.79193085709,
+        "correct": 13
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.5,
+        "mse": 71795.51224200439,
+        "correct": 10
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.5,
+        "mse": 58027.717441677116,
+        "correct": 11
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.5,
+        "mse": 50631.82040764901,
+        "correct": 12
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.5,
+        "mse": 61995.82650793978,
+        "correct": 11
+      }
+    ]
+  },
+  {
+    "subject": "P002",
+    "held_round": 1,
+    "procedure": "belt_reconstructed_corr_word_selected",
+    "chosen": "hgb_original",
+    "delay_seconds": 0.25,
+    "training_rounds": [
+      2,
+      3
+    ],
+    "selection_metric": "word_accuracy",
+    "inner": [
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.0,
+        "mse": 110476.71760343898,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.0,
+        "mse": 92260.49616111617,
+        "correct": 11
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.0,
+        "mse": 93648.98163049965,
+        "correct": 11
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.0,
+        "mse": 78664.77680125661,
+        "correct": 12
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.25,
+        "mse": 72513.52710653564,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.25,
+        "mse": 66315.53477742583,
+        "correct": 14
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.25,
+        "mse": 50729.09874857776,
+        "correct": 11
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.25,
+        "mse": 54289.79193085709,
+        "correct": 13
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.5,
+        "mse": 71795.51224200439,
+        "correct": 10
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.5,
+        "mse": 58027.717441677116,
+        "correct": 11
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.5,
+        "mse": 50631.82040764901,
+        "correct": 12
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.5,
+        "mse": 61995.82650793978,
+        "correct": 11
+      }
+    ]
+  },
+  {
+    "subject": "P002",
+    "held_round": 2,
+    "procedure": "belt_reconstructed_corr_mse_0ms",
+    "chosen": "fast_hgb",
+    "delay_seconds": 0.0,
+    "training_rounds": [
+      1,
+      3
+    ],
+    "selection_metric": "waveform_mse",
+    "inner": [
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.0,
+        "mse": 123000.97131479828,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.0,
+        "mse": 125335.67330652202,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.0,
+        "mse": 126706.03806892692,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.0,
+        "mse": 106966.0725083215,
+        "correct": 12
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.25,
+        "mse": 84272.28059270028,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.25,
+        "mse": 81086.98708103935,
+        "correct": 11
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.25,
+        "mse": 65667.38817077888,
+        "correct": 9
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.25,
+        "mse": 69419.44539754429,
+        "correct": 9
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.5,
+        "mse": 80976.88821108619,
+        "correct": 10
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.5,
+        "mse": 79083.93883967015,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.5,
+        "mse": 70169.20114799506,
+        "correct": 9
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.5,
+        "mse": 83022.78400875577,
+        "correct": 9
+      }
+    ]
+  },
+  {
+    "subject": "P002",
+    "held_round": 2,
+    "procedure": "belt_reconstructed_corr_mse_250ms",
+    "chosen": "rich_hgb",
+    "delay_seconds": 0.25,
+    "training_rounds": [
+      1,
+      3
+    ],
+    "selection_metric": "waveform_mse",
+    "inner": [
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.0,
+        "mse": 123000.97131479828,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.0,
+        "mse": 125335.67330652202,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.0,
+        "mse": 126706.03806892692,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.0,
+        "mse": 106966.0725083215,
+        "correct": 12
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.25,
+        "mse": 84272.28059270028,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.25,
+        "mse": 81086.98708103935,
+        "correct": 11
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.25,
+        "mse": 65667.38817077888,
+        "correct": 9
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.25,
+        "mse": 69419.44539754429,
+        "correct": 9
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.5,
+        "mse": 80976.88821108619,
+        "correct": 10
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.5,
+        "mse": 79083.93883967015,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.5,
+        "mse": 70169.20114799506,
+        "correct": 9
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.5,
+        "mse": 83022.78400875577,
+        "correct": 9
+      }
+    ]
+  },
+  {
+    "subject": "P002",
+    "held_round": 2,
+    "procedure": "belt_reconstructed_corr_mse_500ms",
+    "chosen": "rich_hgb",
+    "delay_seconds": 0.5,
+    "training_rounds": [
+      1,
+      3
+    ],
+    "selection_metric": "waveform_mse",
+    "inner": [
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.0,
+        "mse": 123000.97131479828,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.0,
+        "mse": 125335.67330652202,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.0,
+        "mse": 126706.03806892692,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.0,
+        "mse": 106966.0725083215,
+        "correct": 12
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.25,
+        "mse": 84272.28059270028,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.25,
+        "mse": 81086.98708103935,
+        "correct": 11
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.25,
+        "mse": 65667.38817077888,
+        "correct": 9
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.25,
+        "mse": 69419.44539754429,
+        "correct": 9
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.5,
+        "mse": 80976.88821108619,
+        "correct": 10
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.5,
+        "mse": 79083.93883967015,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.5,
+        "mse": 70169.20114799506,
+        "correct": 9
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.5,
+        "mse": 83022.78400875577,
+        "correct": 9
+      }
+    ]
+  },
+  {
+    "subject": "P002",
+    "held_round": 2,
+    "procedure": "belt_reconstructed_corr_word_selected",
+    "chosen": "ridge100",
+    "delay_seconds": 0.0,
+    "training_rounds": [
+      1,
+      3
+    ],
+    "selection_metric": "word_accuracy",
+    "inner": [
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.0,
+        "mse": 123000.97131479828,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.0,
+        "mse": 125335.67330652202,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.0,
+        "mse": 126706.03806892692,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.0,
+        "mse": 106966.0725083215,
+        "correct": 12
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.25,
+        "mse": 84272.28059270028,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.25,
+        "mse": 81086.98708103935,
+        "correct": 11
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.25,
+        "mse": 65667.38817077888,
+        "correct": 9
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.25,
+        "mse": 69419.44539754429,
+        "correct": 9
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.5,
+        "mse": 80976.88821108619,
+        "correct": 10
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.5,
+        "mse": 79083.93883967015,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.5,
+        "mse": 70169.20114799506,
+        "correct": 9
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.5,
+        "mse": 83022.78400875577,
+        "correct": 9
+      }
+    ]
+  },
+  {
+    "subject": "P002",
+    "held_round": 3,
+    "procedure": "belt_reconstructed_corr_mse_0ms",
+    "chosen": "fast_hgb",
+    "delay_seconds": 0.0,
+    "training_rounds": [
+      1,
+      2
+    ],
+    "selection_metric": "waveform_mse",
+    "inner": [
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.0,
+        "mse": 146205.73316263012,
+        "correct": 10
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.0,
+        "mse": 141467.96651134093,
+        "correct": 7
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.0,
+        "mse": 136074.08582966024,
+        "correct": 8
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.0,
+        "mse": 116112.03467096781,
+        "correct": 10
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.25,
+        "mse": 104096.19961763371,
+        "correct": 10
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.25,
+        "mse": 93035.47334232117,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.25,
+        "mse": 79684.67680789923,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.25,
+        "mse": 83268.37704591666,
+        "correct": 10
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.5,
+        "mse": 100590.80272610032,
+        "correct": 8
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.5,
+        "mse": 98666.66867949904,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.5,
+        "mse": 86867.31022265578,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.5,
+        "mse": 119258.65528314434,
+        "correct": 8
+      }
+    ]
+  },
+  {
+    "subject": "P002",
+    "held_round": 3,
+    "procedure": "belt_reconstructed_corr_mse_250ms",
+    "chosen": "rich_hgb",
+    "delay_seconds": 0.25,
+    "training_rounds": [
+      1,
+      2
+    ],
+    "selection_metric": "waveform_mse",
+    "inner": [
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.0,
+        "mse": 146205.73316263012,
+        "correct": 10
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.0,
+        "mse": 141467.96651134093,
+        "correct": 7
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.0,
+        "mse": 136074.08582966024,
+        "correct": 8
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.0,
+        "mse": 116112.03467096781,
+        "correct": 10
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.25,
+        "mse": 104096.19961763371,
+        "correct": 10
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.25,
+        "mse": 93035.47334232117,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.25,
+        "mse": 79684.67680789923,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.25,
+        "mse": 83268.37704591666,
+        "correct": 10
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.5,
+        "mse": 100590.80272610032,
+        "correct": 8
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.5,
+        "mse": 98666.66867949904,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.5,
+        "mse": 86867.31022265578,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.5,
+        "mse": 119258.65528314434,
+        "correct": 8
+      }
+    ]
+  },
+  {
+    "subject": "P002",
+    "held_round": 3,
+    "procedure": "belt_reconstructed_corr_mse_500ms",
+    "chosen": "rich_hgb",
+    "delay_seconds": 0.5,
+    "training_rounds": [
+      1,
+      2
+    ],
+    "selection_metric": "waveform_mse",
+    "inner": [
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.0,
+        "mse": 146205.73316263012,
+        "correct": 10
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.0,
+        "mse": 141467.96651134093,
+        "correct": 7
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.0,
+        "mse": 136074.08582966024,
+        "correct": 8
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.0,
+        "mse": 116112.03467096781,
+        "correct": 10
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.25,
+        "mse": 104096.19961763371,
+        "correct": 10
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.25,
+        "mse": 93035.47334232117,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.25,
+        "mse": 79684.67680789923,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.25,
+        "mse": 83268.37704591666,
+        "correct": 10
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.5,
+        "mse": 100590.80272610032,
+        "correct": 8
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.5,
+        "mse": 98666.66867949904,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.5,
+        "mse": 86867.31022265578,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.5,
+        "mse": 119258.65528314434,
+        "correct": 8
+      }
+    ]
+  },
+  {
+    "subject": "P002",
+    "held_round": 3,
+    "procedure": "belt_reconstructed_corr_word_selected",
+    "chosen": "ridge100",
+    "delay_seconds": 0.0,
+    "training_rounds": [
+      1,
+      2
+    ],
+    "selection_metric": "word_accuracy",
+    "inner": [
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.0,
+        "mse": 146205.73316263012,
+        "correct": 10
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.0,
+        "mse": 141467.96651134093,
+        "correct": 7
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.0,
+        "mse": 136074.08582966024,
+        "correct": 8
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.0,
+        "mse": 116112.03467096781,
+        "correct": 10
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.25,
+        "mse": 104096.19961763371,
+        "correct": 10
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.25,
+        "mse": 93035.47334232117,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.25,
+        "mse": 79684.67680789923,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.25,
+        "mse": 83268.37704591666,
+        "correct": 10
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.5,
+        "mse": 100590.80272610032,
+        "correct": 8
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.5,
+        "mse": 98666.66867949904,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.5,
+        "mse": 86867.31022265578,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.5,
+        "mse": 119258.65528314434,
+        "correct": 8
+      }
+    ]
+  },
+  {
+    "subject": "P002",
+    "held_round": 1,
+    "procedure": "combined_reconstructed_corr_mse_0ms",
+    "chosen": "fast_hgb",
+    "delay_seconds": 0.0,
+    "training_rounds": [
+      2,
+      3
+    ],
+    "selection_metric": "waveform_mse",
+    "inner": [
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.0,
+        "mse": 110688.20290625264,
+        "correct": 13
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.0,
+        "mse": 96919.50370989088,
+        "correct": 12
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.0,
+        "mse": 91320.76722563562,
+        "correct": 12
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.0,
+        "mse": 77906.70501565846,
+        "correct": 12
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.25,
+        "mse": 72157.97642844873,
+        "correct": 14
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.25,
+        "mse": 63410.53668984678,
+        "correct": 13
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.25,
+        "mse": 52139.12894714986,
+        "correct": 11
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.25,
+        "mse": 53008.73325235151,
+        "correct": 13
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.5,
+        "mse": 72729.52222481453,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.5,
+        "mse": 59610.50045935906,
+        "correct": 11
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.5,
+        "mse": 49930.473941684555,
+        "correct": 12
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.5,
+        "mse": 58146.189422306765,
+        "correct": 12
+      }
+    ]
+  },
+  {
+    "subject": "P002",
+    "held_round": 1,
+    "procedure": "combined_reconstructed_corr_mse_250ms",
+    "chosen": "rich_hgb",
+    "delay_seconds": 0.25,
+    "training_rounds": [
+      2,
+      3
+    ],
+    "selection_metric": "waveform_mse",
+    "inner": [
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.0,
+        "mse": 110688.20290625264,
+        "correct": 13
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.0,
+        "mse": 96919.50370989088,
+        "correct": 12
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.0,
+        "mse": 91320.76722563562,
+        "correct": 12
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.0,
+        "mse": 77906.70501565846,
+        "correct": 12
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.25,
+        "mse": 72157.97642844873,
+        "correct": 14
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.25,
+        "mse": 63410.53668984678,
+        "correct": 13
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.25,
+        "mse": 52139.12894714986,
+        "correct": 11
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.25,
+        "mse": 53008.73325235151,
+        "correct": 13
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.5,
+        "mse": 72729.52222481453,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.5,
+        "mse": 59610.50045935906,
+        "correct": 11
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.5,
+        "mse": 49930.473941684555,
+        "correct": 12
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.5,
+        "mse": 58146.189422306765,
+        "correct": 12
+      }
+    ]
+  },
+  {
+    "subject": "P002",
+    "held_round": 1,
+    "procedure": "combined_reconstructed_corr_mse_500ms",
+    "chosen": "rich_hgb",
+    "delay_seconds": 0.5,
+    "training_rounds": [
+      2,
+      3
+    ],
+    "selection_metric": "waveform_mse",
+    "inner": [
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.0,
+        "mse": 110688.20290625264,
+        "correct": 13
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.0,
+        "mse": 96919.50370989088,
+        "correct": 12
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.0,
+        "mse": 91320.76722563562,
+        "correct": 12
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.0,
+        "mse": 77906.70501565846,
+        "correct": 12
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.25,
+        "mse": 72157.97642844873,
+        "correct": 14
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.25,
+        "mse": 63410.53668984678,
+        "correct": 13
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.25,
+        "mse": 52139.12894714986,
+        "correct": 11
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.25,
+        "mse": 53008.73325235151,
+        "correct": 13
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.5,
+        "mse": 72729.52222481453,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.5,
+        "mse": 59610.50045935906,
+        "correct": 11
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.5,
+        "mse": 49930.473941684555,
+        "correct": 12
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.5,
+        "mse": 58146.189422306765,
+        "correct": 12
+      }
+    ]
+  },
+  {
+    "subject": "P002",
+    "held_round": 1,
+    "procedure": "combined_reconstructed_corr_word_selected",
+    "chosen": "ridge100",
+    "delay_seconds": 0.25,
+    "training_rounds": [
+      2,
+      3
+    ],
+    "selection_metric": "word_accuracy",
+    "inner": [
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.0,
+        "mse": 110688.20290625264,
+        "correct": 13
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.0,
+        "mse": 96919.50370989088,
+        "correct": 12
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.0,
+        "mse": 91320.76722563562,
+        "correct": 12
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.0,
+        "mse": 77906.70501565846,
+        "correct": 12
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.25,
+        "mse": 72157.97642844873,
+        "correct": 14
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.25,
+        "mse": 63410.53668984678,
+        "correct": 13
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.25,
+        "mse": 52139.12894714986,
+        "correct": 11
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.25,
+        "mse": 53008.73325235151,
+        "correct": 13
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.5,
+        "mse": 72729.52222481453,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.5,
+        "mse": 59610.50045935906,
+        "correct": 11
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.5,
+        "mse": 49930.473941684555,
+        "correct": 12
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.5,
+        "mse": 58146.189422306765,
+        "correct": 12
+      }
+    ]
+  },
+  {
+    "subject": "P002",
+    "held_round": 2,
+    "procedure": "combined_reconstructed_corr_mse_0ms",
+    "chosen": "fast_hgb",
+    "delay_seconds": 0.0,
+    "training_rounds": [
+      1,
+      3
+    ],
+    "selection_metric": "waveform_mse",
+    "inner": [
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.0,
+        "mse": 137420.0827778366,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.0,
+        "mse": 124707.14518321794,
+        "correct": 11
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.0,
+        "mse": 122260.53639457466,
+        "correct": 11
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.0,
+        "mse": 103742.6874543711,
+        "correct": 13
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.25,
+        "mse": 92384.57550192153,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.25,
+        "mse": 80576.64904835573,
+        "correct": 11
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.25,
+        "mse": 62669.41564096941,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.25,
+        "mse": 65373.94646406841,
+        "correct": 10
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.5,
+        "mse": 87575.68347152027,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.5,
+        "mse": 78988.23608219044,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.5,
+        "mse": 65973.26250102429,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.5,
+        "mse": 80149.24794857469,
+        "correct": 10
+      }
+    ]
+  },
+  {
+    "subject": "P002",
+    "held_round": 2,
+    "procedure": "combined_reconstructed_corr_mse_250ms",
+    "chosen": "rich_hgb",
+    "delay_seconds": 0.25,
+    "training_rounds": [
+      1,
+      3
+    ],
+    "selection_metric": "waveform_mse",
+    "inner": [
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.0,
+        "mse": 137420.0827778366,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.0,
+        "mse": 124707.14518321794,
+        "correct": 11
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.0,
+        "mse": 122260.53639457466,
+        "correct": 11
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.0,
+        "mse": 103742.6874543711,
+        "correct": 13
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.25,
+        "mse": 92384.57550192153,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.25,
+        "mse": 80576.64904835573,
+        "correct": 11
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.25,
+        "mse": 62669.41564096941,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.25,
+        "mse": 65373.94646406841,
+        "correct": 10
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.5,
+        "mse": 87575.68347152027,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.5,
+        "mse": 78988.23608219044,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.5,
+        "mse": 65973.26250102429,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.5,
+        "mse": 80149.24794857469,
+        "correct": 10
+      }
+    ]
+  },
+  {
+    "subject": "P002",
+    "held_round": 2,
+    "procedure": "combined_reconstructed_corr_mse_500ms",
+    "chosen": "rich_hgb",
+    "delay_seconds": 0.5,
+    "training_rounds": [
+      1,
+      3
+    ],
+    "selection_metric": "waveform_mse",
+    "inner": [
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.0,
+        "mse": 137420.0827778366,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.0,
+        "mse": 124707.14518321794,
+        "correct": 11
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.0,
+        "mse": 122260.53639457466,
+        "correct": 11
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.0,
+        "mse": 103742.6874543711,
+        "correct": 13
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.25,
+        "mse": 92384.57550192153,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.25,
+        "mse": 80576.64904835573,
+        "correct": 11
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.25,
+        "mse": 62669.41564096941,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.25,
+        "mse": 65373.94646406841,
+        "correct": 10
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.5,
+        "mse": 87575.68347152027,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.5,
+        "mse": 78988.23608219044,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.5,
+        "mse": 65973.26250102429,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.5,
+        "mse": 80149.24794857469,
+        "correct": 10
+      }
+    ]
+  },
+  {
+    "subject": "P002",
+    "held_round": 2,
+    "procedure": "combined_reconstructed_corr_word_selected",
+    "chosen": "fast_hgb",
+    "delay_seconds": 0.0,
+    "training_rounds": [
+      1,
+      3
+    ],
+    "selection_metric": "word_accuracy",
+    "inner": [
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.0,
+        "mse": 137420.0827778366,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.0,
+        "mse": 124707.14518321794,
+        "correct": 11
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.0,
+        "mse": 122260.53639457466,
+        "correct": 11
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.0,
+        "mse": 103742.6874543711,
+        "correct": 13
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.25,
+        "mse": 92384.57550192153,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.25,
+        "mse": 80576.64904835573,
+        "correct": 11
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.25,
+        "mse": 62669.41564096941,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.25,
+        "mse": 65373.94646406841,
+        "correct": 10
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.5,
+        "mse": 87575.68347152027,
+        "correct": 12
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.5,
+        "mse": 78988.23608219044,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.5,
+        "mse": 65973.26250102429,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.5,
+        "mse": 80149.24794857469,
+        "correct": 10
+      }
+    ]
+  },
+  {
+    "subject": "P002",
+    "held_round": 3,
+    "procedure": "combined_reconstructed_corr_mse_0ms",
+    "chosen": "fast_hgb",
+    "delay_seconds": 0.0,
+    "training_rounds": [
+      1,
+      2
+    ],
+    "selection_metric": "waveform_mse",
+    "inner": [
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.0,
+        "mse": 147341.32318837126,
+        "correct": 10
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.0,
+        "mse": 139493.1508477775,
+        "correct": 8
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.0,
+        "mse": 130030.8919021198,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.0,
+        "mse": 108720.44840766829,
+        "correct": 11
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.25,
+        "mse": 104081.88857955323,
+        "correct": 11
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.25,
+        "mse": 87803.9374321611,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.25,
+        "mse": 78121.53284947644,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.25,
+        "mse": 81147.49651775337,
+        "correct": 9
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.5,
+        "mse": 98982.75598166785,
+        "correct": 11
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.5,
+        "mse": 96212.43109987842,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.5,
+        "mse": 82886.53564110518,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.5,
+        "mse": 108975.83536937131,
+        "correct": 10
+      }
+    ]
+  },
+  {
+    "subject": "P002",
+    "held_round": 3,
+    "procedure": "combined_reconstructed_corr_mse_250ms",
+    "chosen": "rich_hgb",
+    "delay_seconds": 0.25,
+    "training_rounds": [
+      1,
+      2
+    ],
+    "selection_metric": "waveform_mse",
+    "inner": [
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.0,
+        "mse": 147341.32318837126,
+        "correct": 10
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.0,
+        "mse": 139493.1508477775,
+        "correct": 8
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.0,
+        "mse": 130030.8919021198,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.0,
+        "mse": 108720.44840766829,
+        "correct": 11
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.25,
+        "mse": 104081.88857955323,
+        "correct": 11
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.25,
+        "mse": 87803.9374321611,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.25,
+        "mse": 78121.53284947644,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.25,
+        "mse": 81147.49651775337,
+        "correct": 9
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.5,
+        "mse": 98982.75598166785,
+        "correct": 11
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.5,
+        "mse": 96212.43109987842,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.5,
+        "mse": 82886.53564110518,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.5,
+        "mse": 108975.83536937131,
+        "correct": 10
+      }
+    ]
+  },
+  {
+    "subject": "P002",
+    "held_round": 3,
+    "procedure": "combined_reconstructed_corr_mse_500ms",
+    "chosen": "rich_hgb",
+    "delay_seconds": 0.5,
+    "training_rounds": [
+      1,
+      2
+    ],
+    "selection_metric": "waveform_mse",
+    "inner": [
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.0,
+        "mse": 147341.32318837126,
+        "correct": 10
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.0,
+        "mse": 139493.1508477775,
+        "correct": 8
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.0,
+        "mse": 130030.8919021198,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.0,
+        "mse": 108720.44840766829,
+        "correct": 11
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.25,
+        "mse": 104081.88857955323,
+        "correct": 11
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.25,
+        "mse": 87803.9374321611,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.25,
+        "mse": 78121.53284947644,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.25,
+        "mse": 81147.49651775337,
+        "correct": 9
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.5,
+        "mse": 98982.75598166785,
+        "correct": 11
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.5,
+        "mse": 96212.43109987842,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.5,
+        "mse": 82886.53564110518,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.5,
+        "mse": 108975.83536937131,
+        "correct": 10
+      }
+    ]
+  },
+  {
+    "subject": "P002",
+    "held_round": 3,
+    "procedure": "combined_reconstructed_corr_word_selected",
+    "chosen": "fast_hgb",
+    "delay_seconds": 0.0,
+    "training_rounds": [
+      1,
+      2
+    ],
+    "selection_metric": "word_accuracy",
+    "inner": [
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.0,
+        "mse": 147341.32318837126,
+        "correct": 10
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.0,
+        "mse": 139493.1508477775,
+        "correct": 8
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.0,
+        "mse": 130030.8919021198,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.0,
+        "mse": 108720.44840766829,
+        "correct": 11
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.25,
+        "mse": 104081.88857955323,
+        "correct": 11
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.25,
+        "mse": 87803.9374321611,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.25,
+        "mse": 78121.53284947644,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.25,
+        "mse": 81147.49651775337,
+        "correct": 9
+      },
+      {
+        "algorithm": "ridge100",
+        "delay_seconds": 0.5,
+        "mse": 98982.75598166785,
+        "correct": 11
+      },
+      {
+        "algorithm": "hgb_original",
+        "delay_seconds": 0.5,
+        "mse": 96212.43109987842,
+        "correct": 10
+      },
+      {
+        "algorithm": "rich_hgb",
+        "delay_seconds": 0.5,
+        "mse": 82886.53564110518,
+        "correct": 10
+      },
+      {
+        "algorithm": "fast_hgb",
+        "delay_seconds": 0.5,
+        "mse": 108975.83536937131,
+        "correct": 10
+      }
+    ]
+  }
+]

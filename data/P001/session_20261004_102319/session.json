@@ -1,0 +1,533 @@
+{
+  "participant_id": "P001",
+  "created": "2026-10-04T10:23:19",
+  "config": {
+    "participant_id": "P001",
+    "words": [
+      "YES",
+      "NO",
+      "HELP",
+      "WATER",
+      "STOP",
+      "PAIN",
+      "MORE",
+      "BATHROOM"
+    ],
+    "data_root": "C:\\Users\\fatih\\breathcomm_app\\data",
+    "display": {
+      "past_s": 4.0,
+      "future_s": 12.0,
+      "fps": 60,
+      "theme": "dark",
+      "y_label": "Relative tidal volume",
+      "units": "L",
+      "practice_gap_s": 2.5,
+      "practice_lead_s": 2.0
+    },
+    "acq": {
+      "source": "sim",
+      "sim_mode": "follow",
+      "port": "",
+      "baud": 115200,
+      "spiro_signal": "volume",
+      "columns": "timestamp,spiro,ecg,emg",
+      "time_scale": 1.0,
+      "use_host_time": false,
+      "auto_zero": true,
+      "nominal_fs": 500.0
+    },
+    "experiment": {
+      "reps_per_word": 10,
+      "order": "block",
+      "seed": null,
+      "countdown_s": 3,
+      "go_s": 0.7,
+      "post_roll_s": 1.0,
+      "iti_s": 3.0,
+      "show_match": false,
+      "show_feedback": true
+    },
+    "calibration": {
+      "duration_s": 60.0
+    },
+    "templates": {
+      "depth_levels": {
+        "S": 0.7,
+        "M": 1.0,
+        "D": 1.3
+      },
+      "length_factors": {
+        "short": 0.6,
+        "normal": 1.0,
+        "long": 1.35
+      },
+      "hold_s": 0.8,
+      "max_duration_s": 12.0,
+      "tail_s": 0.4,
+      "fs": 100.0,
+      "scale_timing_to_baseline": true,
+      "ti_limits": [
+        0.6,
+        3.5
+      ],
+      "te_limits": [
+        0.8,
+        4.5
+      ]
+    }
+  },
+  "experiment": {
+    "reps_per_word": 10,
+    "order": "block",
+    "seed": 305911,
+    "countdown_s": 3,
+    "go_s": 0.7,
+    "post_roll_s": 1.0,
+    "iti_s": 3.0,
+    "show_match": false,
+    "show_feedback": true
+  },
+  "source": {
+    "kind": "sim",
+    "message": "Simulated (follow) @ 500 Hz"
+  },
+  "fs_measured": 500.00000535510486,
+  "mapping": {
+    "YES": "T11",
+    "NO": "T05",
+    "HELP": "T12",
+    "WATER": "T10",
+    "STOP": "T02",
+    "PAIN": "T06",
+    "MORE": "T01",
+    "BATHROOM": "T08"
+  },
+  "baseline": {
+    "amplitude": 0.5,
+    "t_insp": 1.5,
+    "t_exp": 2.0,
+    "rate_bpm": 15.0,
+    "breath_duration": 4.0,
+    "n_breaths": 0,
+    "source": "default"
+  },
+  "templates": {
+    "T01": {
+      "template_id": "T01",
+      "description": "small short -> large long -> small short",
+      "duration_s": 10.93,
+      "breaths": [
+        {
+          "index": 1,
+          "depth": "S",
+          "length": "short",
+          "shape": "smooth",
+          "amplitude": 0.35,
+          "t_insp": 0.9,
+          "t_hold": 0.0,
+          "t_exp": 1.2,
+          "pause_after": 0.8,
+          "start": 0.0
+        },
+        {
+          "index": 2,
+          "depth": "D",
+          "length": "long",
+          "shape": "smooth",
+          "amplitude": 0.65,
+          "t_insp": 2.025,
+          "t_hold": 0.0,
+          "t_exp": 2.7,
+          "pause_after": 0.8,
+          "start": 2.9
+        },
+        {
+          "index": 3,
+          "depth": "S",
+          "length": "short",
+          "shape": "smooth",
+          "amplitude": 0.35,
+          "t_insp": 0.9,
+          "t_hold": 0.0,
+          "t_exp": 1.2,
+          "pause_after": 0.0,
+          "start": 8.425
+        }
+      ],
+      "baseline": {
+        "amplitude": 0.5,
+        "t_insp": 1.5,
+        "t_exp": 2.0,
+        "rate_bpm": 15.0,
+        "breath_duration": 4.0,
+        "n_breaths": 0,
+        "source": "default"
+      }
+    },
+    "T02": {
+      "template_id": "T02",
+      "description": "large short -> small long -> large long",
+      "duration_s": 12.0,
+      "breaths": [
+        {
+          "index": 1,
+          "depth": "D",
+          "length": "short",
+          "shape": "smooth",
+          "amplitude": 0.65,
+          "t_insp": 0.7939,
+          "t_hold": 0.0,
+          "t_exp": 1.0586,
+          "pause_after": 0.7057,
+          "start": 0.0
+        },
+        {
+          "index": 2,
+          "depth": "S",
+          "length": "long",
+          "shape": "smooth",
+          "amplitude": 0.35,
+          "t_insp": 1.7863,
+          "t_hold": 0.0,
+          "t_exp": 2.3817,
+          "pause_after": 0.7057,
+          "start": 2.5582
+        },
+        {
+          "index": 3,
+          "depth": "D",
+          "length": "long",
+          "shape": "smooth",
+          "amplitude": 0.65,
+          "t_insp": 1.7863,
+          "t_hold": 0.0,
+          "t_exp": 2.3817,
+          "pause_after": 0.0,
+          "start": 7.4319
+        }
+      ],
+      "baseline": {
+        "amplitude": 0.5,
+        "t_insp": 1.5,
+        "t_exp": 2.0,
+        "rate_bpm": 15.0,
+        "breath_duration": 4.0,
+        "n_breaths": 0,
+        "source": "default"
+      }
+    },
+    "T05": {
+      "template_id": "T05",
+      "description": "medium -> medium with breath-hold -> small short",
+      "duration_s": 11.9,
+      "breaths": [
+        {
+          "index": 1,
+          "depth": "M",
+          "length": "normal",
+          "shape": "smooth",
+          "amplitude": 0.5,
+          "t_insp": 1.5,
+          "t_hold": 0.0,
+          "t_exp": 2.0,
+          "pause_after": 0.8,
+          "start": 0.0
+        },
+        {
+          "index": 2,
+          "depth": "M",
+          "length": "normal",
+          "shape": "plateau",
+          "amplitude": 0.5,
+          "t_insp": 1.5,
+          "t_hold": 0.8,
+          "t_exp": 2.0,
+          "pause_after": 0.8,
+          "start": 4.3
+        },
+        {
+          "index": 3,
+          "depth": "S",
+          "length": "short",
+          "shape": "smooth",
+          "amplitude": 0.35,
+          "t_insp": 0.9,
+          "t_hold": 0.0,
+          "t_exp": 1.2,
+          "pause_after": 0.0,
+          "start": 9.4
+        }
+      ],
+      "baseline": {
+        "amplitude": 0.5,
+        "t_insp": 1.5,
+        "t_exp": 2.0,
+        "rate_bpm": 15.0,
+        "breath_duration": 4.0,
+        "n_breaths": 0,
+        "source": "default"
+      }
+    },
+    "T06": {
+      "template_id": "T06",
+      "description": "quick deep sniff, long pause -> small short -> small short",
+      "duration_s": 9.3,
+      "breaths": [
+        {
+          "index": 1,
+          "depth": "D",
+          "length": "short",
+          "shape": "sharp",
+          "amplitude": 0.65,
+          "t_insp": 0.9,
+          "t_hold": 0.0,
+          "t_exp": 1.2,
+          "pause_after": 1.8,
+          "start": 0.0
+        },
+        {
+          "index": 2,
+          "depth": "S",
+          "length": "short",
+          "shape": "smooth",
+          "amplitude": 0.35,
+          "t_insp": 0.9,
+          "t_hold": 0.0,
+          "t_exp": 1.2,
+          "pause_after": 0.8,
+          "start": 3.9
+        },
+        {
+          "index": 3,
+          "depth": "S",
+          "length": "short",
+          "shape": "smooth",
+          "amplitude": 0.35,
+          "t_insp": 0.9,
+          "t_hold": 0.0,
+          "t_exp": 1.2,
+          "pause_after": 0.0,
+          "start": 6.8
+        }
+      ],
+      "baseline": {
+        "amplitude": 0.5,
+        "t_insp": 1.5,
+        "t_exp": 2.0,
+        "rate_bpm": 15.0,
+        "breath_duration": 4.0,
+        "n_breaths": 0,
+        "source": "default"
+      }
+    },
+    "T08": {
+      "template_id": "T08",
+      "description": "slow ramp -> small short -> slow ramp",
+      "duration_s": 12.0,
+      "breaths": [
+        {
+          "index": 1,
+          "depth": "M",
+          "length": "long",
+          "shape": "ramp",
+          "amplitude": 0.5,
+          "t_insp": 1.828,
+          "t_hold": 0.0,
+          "t_exp": 2.4374,
+          "pause_after": 0.7222,
+          "start": 0.0
+        },
+        {
+          "index": 2,
+          "depth": "S",
+          "length": "short",
+          "shape": "smooth",
+          "amplitude": 0.35,
+          "t_insp": 0.8125,
+          "t_hold": 0.0,
+          "t_exp": 1.0833,
+          "pause_after": 0.4514,
+          "start": 4.9875
+        },
+        {
+          "index": 3,
+          "depth": "M",
+          "length": "long",
+          "shape": "ramp",
+          "amplitude": 0.5,
+          "t_insp": 1.828,
+          "t_hold": 0.0,
+          "t_exp": 2.4374,
+          "pause_after": 0.0,
+          "start": 7.3346
+        }
+      ],
+      "baseline": {
+        "amplitude": 0.5,
+        "t_insp": 1.5,
+        "t_exp": 2.0,
+        "rate_bpm": 15.0,
+        "breath_duration": 4.0,
+        "n_breaths": 0,
+        "source": "default"
+      }
+    },
+    "T10": {
+      "template_id": "T10",
+      "description": "small long -> small long -> quick deep",
+      "duration_s": 12.0,
+      "breaths": [
+        {
+          "index": 1,
+          "depth": "S",
+          "length": "long",
+          "shape": "smooth",
+          "amplitude": 0.35,
+          "t_insp": 1.7863,
+          "t_hold": 0.0,
+          "t_exp": 2.3817,
+          "pause_after": 0.7057,
+          "start": 0.0
+        },
+        {
+          "index": 2,
+          "depth": "S",
+          "length": "long",
+          "shape": "smooth",
+          "amplitude": 0.35,
+          "t_insp": 1.7863,
+          "t_hold": 0.0,
+          "t_exp": 2.3817,
+          "pause_after": 0.7057,
+          "start": 4.8738
+        },
+        {
+          "index": 3,
+          "depth": "D",
+          "length": "short",
+          "shape": "sharp",
+          "amplitude": 0.65,
+          "t_insp": 0.7939,
+          "t_hold": 0.0,
+          "t_exp": 1.0586,
+          "pause_after": 0.0,
+          "start": 9.7475
+        }
+      ],
+      "baseline": {
+        "amplitude": 0.5,
+        "t_insp": 1.5,
+        "t_exp": 2.0,
+        "rate_bpm": 15.0,
+        "breath_duration": 4.0,
+        "n_breaths": 0,
+        "source": "default"
+      }
+    },
+    "T11": {
+      "template_id": "T11",
+      "description": "medium short -> deep slow ramp -> medium short",
+      "duration_s": 10.93,
+      "breaths": [
+        {
+          "index": 1,
+          "depth": "M",
+          "length": "short",
+          "shape": "smooth",
+          "amplitude": 0.5,
+          "t_insp": 0.9,
+          "t_hold": 0.0,
+          "t_exp": 1.2,
+          "pause_after": 0.8,
+          "start": 0.0
+        },
+        {
+          "index": 2,
+          "depth": "D",
+          "length": "long",
+          "shape": "ramp",
+          "amplitude": 0.65,
+          "t_insp": 2.025,
+          "t_hold": 0.0,
+          "t_exp": 2.7,
+          "pause_after": 0.8,
+          "start": 2.9
+        },
+        {
+          "index": 3,
+          "depth": "M",
+          "length": "short",
+          "shape": "smooth",
+          "amplitude": 0.5,
+          "t_insp": 0.9,
+          "t_hold": 0.0,
+          "t_exp": 1.2,
+          "pause_after": 0.0,
+          "start": 8.425
+        }
+      ],
+      "baseline": {
+        "amplitude": 0.5,
+        "t_insp": 1.5,
+        "t_exp": 2.0,
+        "rate_bpm": 15.0,
+        "breath_duration": 4.0,
+        "n_breaths": 0,
+        "source": "default"
+      }
+    },
+    "T12": {
+      "template_id": "T12",
+      "description": "deep long, pause -> small short -> deep short",
+      "duration_s": 11.33,
+      "breaths": [
+        {
+          "index": 1,
+          "depth": "D",
+          "length": "long",
+          "shape": "smooth",
+          "amplitude": 0.65,
+          "t_insp": 2.025,
+          "t_hold": 0.0,
+          "t_exp": 2.7,
+          "pause_after": 1.6,
+          "start": 0.0
+        },
+        {
+          "index": 2,
+          "depth": "S",
+          "length": "short",
+          "shape": "smooth",
+          "amplitude": 0.35,
+          "t_insp": 0.9,
+          "t_hold": 0.0,
+          "t_exp": 1.2,
+          "pause_after": 0.4,
+          "start": 6.325
+        },
+        {
+          "index": 3,
+          "depth": "D",
+          "length": "short",
+          "shape": "smooth",
+          "amplitude": 0.65,
+          "t_insp": 0.9,
+          "t_hold": 0.0,
+          "t_exp": 1.2,
+          "pause_after": 0.0,
+          "start": 8.825
+        }
+      ],
+      "baseline": {
+        "amplitude": 0.5,
+        "t_insp": 1.5,
+        "t_exp": 2.0,
+        "rate_bpm": 15.0,
+        "breath_duration": 4.0,
+        "n_breaths": 0,
+        "source": "default"
+      }
+    }
+  },
+  "n_trials": 80
+}

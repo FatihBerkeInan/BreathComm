@@ -1,0 +1,10 @@
+{
+  "replayed_word_predictions": 1152,
+  "preserved_reference_predictions": 288,
+  "reconstruction_crossfit_regressors_checked": 36,
+  "reloaded_outer_models": 18,
+  "test_round_absent_from_all_training": true,
+  "source_hashes_unchanged": true,
+  "exact_synthetic_templates_recovered": true,
+  "P003_excluded_and_retained": true
+}

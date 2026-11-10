@@ -1,0 +1,13 @@
+training,classifier,correct,n
+Subject1,centroid,19,24
+Subject1,ridge_10,20,24
+Subject1,dtw,5,24
+Subject1,ridge_0.1,20,24
+Subject1,ridge_1000,18,24
+Subject1,1nn,18,24
+session_20261027_102422_191698,centroid,23,24
+session_20261027_102422_191698,ridge_10,20,24
+session_20261027_102422_191698,dtw,16,24
+session_20261027_102422_191698,ridge_0.1,20,24
+session_20261027_102422_191698,ridge_1000,23,24
+session_20261027_102422_191698,1nn,23,24

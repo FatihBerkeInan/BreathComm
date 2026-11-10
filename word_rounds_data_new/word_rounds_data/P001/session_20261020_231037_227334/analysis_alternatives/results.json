@@ -1,0 +1,590 @@
+{
+  "subject": "P001",
+  "session": "session_20261020_231037_227334",
+  "reconstruction": [
+    {
+      "inputs": "Respiratory belt",
+      "r2": 0.5384982605508204,
+      "r": 0.7339043115052222,
+      "rmse": 395.0005305305356
+    },
+    {
+      "inputs": "EMG",
+      "r2": -0.0153582142622843,
+      "r": 0.0445642380309988,
+      "rmse": 585.8961593041007
+    },
+    {
+      "inputs": "Belt + EMG",
+      "r2": 0.5183708897409063,
+      "r": 0.720630276499814,
+      "rmse": 403.5221436006725
+    }
+  ],
+  "reconstruction_folds": [
+    {
+      "inputs": "Respiratory belt",
+      "test_round": 1,
+      "model": "boost_original",
+      "r2": 0.4331189252448816,
+      "r": 0.6795171707389293,
+      "rmse": 408.9940916325494
+    },
+    {
+      "inputs": "Respiratory belt",
+      "test_round": 2,
+      "model": "boost_original",
+      "r2": 0.5887862958185648,
+      "r": 0.7794759150306547,
+      "rmse": 402.6619145343802
+    },
+    {
+      "inputs": "Respiratory belt",
+      "test_round": 3,
+      "model": "random_forest",
+      "r2": 0.5730454672690586,
+      "r": 0.7570824076066647,
+      "rmse": 372.37544622516
+    },
+    {
+      "inputs": "EMG",
+      "test_round": 1,
+      "model": "rbf_kernel",
+      "r2": -0.0207928519189528,
+      "r": 0.0557207680988158,
+      "rmse": 548.8325558881834
+    },
+    {
+      "inputs": "EMG",
+      "test_round": 2,
+      "model": "rbf_kernel",
+      "r2": 0.0070668666106151,
+      "r": 0.0845980515650887,
+      "rmse": 625.7008800869784
+    },
+    {
+      "inputs": "EMG",
+      "test_round": 3,
+      "model": "rbf_kernel",
+      "r2": -0.0379672974523699,
+      "r": 0.0187367094424397,
+      "rmse": 580.6067194904938
+    },
+    {
+      "inputs": "Belt + EMG",
+      "test_round": 1,
+      "model": "boost_original",
+      "r2": 0.4190010053480222,
+      "r": 0.6771353942896331,
+      "rmse": 414.0556788572517
+    },
+    {
+      "inputs": "Belt + EMG",
+      "test_round": 2,
+      "model": "boost_original",
+      "r2": 0.5732751116025931,
+      "r": 0.7711008498283759,
+      "rmse": 410.1859222132316
+    },
+    {
+      "inputs": "Belt + EMG",
+      "test_round": 3,
+      "model": "boost_original",
+      "r2": 0.5418474308280724,
+      "r": 0.739724513843361,
+      "rmse": 385.74054123515
+    }
+  ],
+  "classification": [
+    {
+      "inputs": "Respiratory belt",
+      "correct": 12,
+      "n": 24,
+      "accuracy_percent": 50.0,
+      "confusion": [
+        [
+          2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "inputs": "EMG",
+      "correct": 3,
+      "n": 24,
+      "accuracy_percent": 12.5,
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "inputs": "Belt + EMG",
+      "correct": 5,
+      "n": 24,
+      "accuracy_percent": 20.833333333333336,
+      "confusion": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "inputs": "Any inputs",
+      "correct": 12,
+      "n": 24,
+      "accuracy_percent": 50.0,
+      "confusion": [
+        [
+          2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2
+        ]
+      ]
+    }
+  ],
+  "classification_folds": [
+    {
+      "inputs": "Respiratory belt",
+      "test_round": 1,
+      "features": "Respiratory belt|shape",
+      "model": "ridge.1",
+      "inner_correct": 8,
+      "inner_n": 16,
+      "correct": 4,
+      "n": 8
+    },
+    {
+      "inputs": "EMG",
+      "test_round": 1,
+      "features": "EMG|original",
+      "model": "ridge.1",
+      "inner_correct": 5,
+      "inner_n": 16,
+      "correct": 1,
+      "n": 8
+    },
+    {
+      "inputs": "Belt + EMG",
+      "test_round": 1,
+      "features": "Belt + EMG|original",
+      "model": "centroid",
+      "inner_correct": 6,
+      "inner_n": 16,
+      "correct": 2,
+      "n": 8
+    },
+    {
+      "inputs": "Any inputs",
+      "test_round": 1,
+      "features": "Respiratory belt|shape",
+      "model": "ridge.1",
+      "inner_correct": 8,
+      "inner_n": 16,
+      "correct": 4,
+      "n": 8
+    },
+    {
+      "inputs": "Respiratory belt",
+      "test_round": 2,
+      "features": "Respiratory belt|shape",
+      "model": "centroid",
+      "inner_correct": 9,
+      "inner_n": 16,
+      "correct": 4,
+      "n": 8
+    },
+    {
+      "inputs": "EMG",
+      "test_round": 2,
+      "features": "EMG|summary",
+      "model": "centroid",
+      "inner_correct": 4,
+      "inner_n": 16,
+      "correct": 2,
+      "n": 8
+    },
+    {
+      "inputs": "Belt + EMG",
+      "test_round": 2,
+      "features": "Belt + EMG|shape",
+      "model": "ridge.1",
+      "inner_correct": 4,
+      "inner_n": 16,
+      "correct": 2,
+      "n": 8
+    },
+    {
+      "inputs": "Any inputs",
+      "test_round": 2,
+      "features": "Respiratory belt|shape",
+      "model": "centroid",
+      "inner_correct": 9,
+      "inner_n": 16,
+      "correct": 4,
+      "n": 8
+    },
+    {
+      "inputs": "Respiratory belt",
+      "test_round": 3,
+      "features": "Respiratory belt|reconstructed_spiro",
+      "model": "centroid",
+      "inner_correct": 8,
+      "inner_n": 16,
+      "correct": 4,
+      "n": 8
+    },
+    {
+      "inputs": "EMG",
+      "test_round": 3,
+      "features": "EMG|summary",
+      "model": "ridge.1",
+      "inner_correct": 4,
+      "inner_n": 16,
+      "correct": 0,
+      "n": 8
+    },
+    {
+      "inputs": "Belt + EMG",
+      "test_round": 3,
+      "features": "Belt + EMG|summary",
+      "model": "centroid",
+      "inner_correct": 4,
+      "inner_n": 16,
+      "correct": 1,
+      "n": 8
+    },
+    {
+      "inputs": "Any inputs",
+      "test_round": 3,
+      "features": "Respiratory belt|reconstructed_spiro",
+      "model": "centroid",
+      "inner_correct": 8,
+      "inner_n": 16,
+      "correct": 4,
+      "n": 8
+    }
+  ],
+  "n_classification_candidates": 159,
+  "regression_models": [
+    "ridge1",
+    "ridge100",
+    "ridge10000",
+    "boost_original",
+    "extra_trees",
+    "random_forest",
+    "boost_deeper",
+    "neighbors",
+    "rbf_kernel"
+  ],
+  "validation": "Nested whole-round holdout. Model/features/input choice use only inner training rounds. Entire recording previously examined: all results exploratory; require untouched new-session validation.",
+  "pipeline": "Ridge100 mapping to spirometer learned only from training-round spirometry. Training reconstructions cross-fit by round, or four guarded temporal blocks when only one training round is available. 3-second guards. No test spirometry is supplied to word classifier.",
+  "scope": "Eight known pre-segmented word presentations per round, three rounds, one participant. No target waveform, word order, absolute clock, or round number as predictive features. No new permutation significance claimed for expanded search.",
+  "elapsed_seconds": 10.469000000011874
+}

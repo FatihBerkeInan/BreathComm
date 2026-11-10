@@ -1,0 +1,13 @@
+protocol,mode,sum,size,accuracy_percent
+pooled_held_round,belt,56,144,38.888888888888886
+pooled_held_round,belt_direct_word_baseline,73,144,50.69444444444444
+pooled_held_round,combined,73,144,50.69444444444444
+pooled_held_round,combined_direct_word_baseline,63,144,43.75
+pooled_held_round,emg,45,144,31.25
+pooled_held_round,emg_direct_word_baseline,41,144,28.47222222222222
+unseen_subject,belt,47,144,32.638888888888886
+unseen_subject,belt_direct_word_baseline,21,144,14.583333333333334
+unseen_subject,combined,49,144,34.02777777777778
+unseen_subject,combined_direct_word_baseline,24,144,16.666666666666668
+unseen_subject,emg,15,144,10.416666666666666
+unseen_subject,emg_direct_word_baseline,18,144,12.5

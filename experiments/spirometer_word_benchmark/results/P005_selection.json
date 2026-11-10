@@ -1,0 +1,149 @@
+[
+  {
+    "subject": "P005",
+    "held_round": 1,
+    "sensor": "spiro",
+    "chosen": "mean_l1",
+    "training_rounds": [
+      2,
+      3
+    ],
+    "inner_correct": {
+      "mean_l1": 8,
+      "nearest_l1": 8,
+      "ridge10": 5,
+      "svm1": 5,
+      "svm10": 5,
+      "shift_l1": 8
+    }
+  },
+  {
+    "subject": "P005",
+    "held_round": 1,
+    "sensor": "belt",
+    "chosen": "shift_l1",
+    "training_rounds": [
+      2,
+      3
+    ],
+    "inner_correct": {
+      "mean_l1": 5,
+      "nearest_l1": 5,
+      "ridge10": 2,
+      "svm1": 2,
+      "svm10": 2,
+      "shift_l1": 6
+    }
+  },
+  {
+    "subject": "P005",
+    "held_round": 1,
+    "sensor": "reconstructed",
+    "chosen": "fixed_mean_l1",
+    "reconstruction_algorithm": "ridge100",
+    "training_rounds": [
+      2,
+      3
+    ],
+    "crossfit": "Each training round reconstructed by regressor trained on other outer-training round only.",
+    "delay_seconds": 0.5
+  },
+  {
+    "subject": "P005",
+    "held_round": 2,
+    "sensor": "spiro",
+    "chosen": "mean_l1",
+    "training_rounds": [
+      1,
+      3
+    ],
+    "inner_correct": {
+      "mean_l1": 10,
+      "nearest_l1": 10,
+      "ridge10": 5,
+      "svm1": 4,
+      "svm10": 4,
+      "shift_l1": 6
+    }
+  },
+  {
+    "subject": "P005",
+    "held_round": 2,
+    "sensor": "belt",
+    "chosen": "svm1",
+    "training_rounds": [
+      1,
+      3
+    ],
+    "inner_correct": {
+      "mean_l1": 6,
+      "nearest_l1": 6,
+      "ridge10": 6,
+      "svm1": 7,
+      "svm10": 7,
+      "shift_l1": 4
+    }
+  },
+  {
+    "subject": "P005",
+    "held_round": 2,
+    "sensor": "reconstructed",
+    "chosen": "fixed_mean_l1",
+    "reconstruction_algorithm": "fast_hgb",
+    "training_rounds": [
+      1,
+      3
+    ],
+    "crossfit": "Each training round reconstructed by regressor trained on other outer-training round only.",
+    "delay_seconds": 0.5
+  },
+  {
+    "subject": "P005",
+    "held_round": 3,
+    "sensor": "spiro",
+    "chosen": "mean_l1",
+    "training_rounds": [
+      1,
+      2
+    ],
+    "inner_correct": {
+      "mean_l1": 5,
+      "nearest_l1": 5,
+      "ridge10": 4,
+      "svm1": 4,
+      "svm10": 4,
+      "shift_l1": 5
+    }
+  },
+  {
+    "subject": "P005",
+    "held_round": 3,
+    "sensor": "belt",
+    "chosen": "mean_l1",
+    "training_rounds": [
+      1,
+      2
+    ],
+    "inner_correct": {
+      "mean_l1": 3,
+      "nearest_l1": 3,
+      "ridge10": 2,
+      "svm1": 2,
+      "svm10": 2,
+      "shift_l1": 3
+    }
+  },
+  {
+    "subject": "P005",
+    "held_round": 3,
+    "sensor": "reconstructed",
+    "chosen": "fixed_mean_l1",
+    "reconstruction_algorithm": "ridge100",
+    "training_rounds": [
+      1,
+      2
+    ],
+    "crossfit": "Each training round reconstructed by regressor trained on other outer-training round only.",
+    "delay_seconds": 0.5
+  }
+]

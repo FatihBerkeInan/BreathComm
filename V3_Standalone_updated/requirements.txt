@@ -1,0 +1,10 @@
+numpy>=2.0
+pandas
+scipy
+neurokit2
+numba
+matplotlib
+pyarrow
+jupyterlab
+ipympl
+ipywidgets

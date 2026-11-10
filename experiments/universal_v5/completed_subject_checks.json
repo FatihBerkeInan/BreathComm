@@ -1,0 +1,16 @@
+{
+  "complete_unseen_subject_predictions": 432,
+  "per_input_trials": 144,
+  "included_subjects": [
+    "P002",
+    "P004",
+    "P005",
+    "P006__final_",
+    "P007",
+    "P008__fin_"
+  ],
+  "P003_excluded_and_raw_retained": true,
+  "source_checkpoint_sha256": "4c058d30792d3a31651bf4460f1a04a9805325c05cee0a585907011d11ac2773",
+  "full_round_comparison_complete": false,
+  "final_structured_model_export_complete": false
+}

@@ -1,0 +1,148 @@
+{
+  "version": "subject_specific_v6",
+  "subjects": [
+    "P002",
+    "P004",
+    "P005",
+    "P006__final_",
+    "P007",
+    "P008__fin_"
+  ],
+  "cohort": {
+    "version": "2026-11-05",
+    "collected_subjects": [
+      "P002",
+      "P003",
+      "P004",
+      "P005",
+      "P006__final_",
+      "P007",
+      "P008__fin_"
+    ],
+    "included_subjects": [
+      "P002",
+      "P004",
+      "P005",
+      "P006__final_",
+      "P007",
+      "P008__fin_"
+    ],
+    "excluded_subjects": {
+      "P003": {
+        "reason": "User-directed exclusion: respiratory belt stayed near its lower floor for most word samples; 93.3% between 250 and 290 ADC counts, centered near 270. Weak and inconsistent respiratory response despite active spirometer breaths.",
+        "confirmed_clipping": false,
+        "retain_raw_data": true,
+        "applies_to": "New analyses from universal V5 onward. Historical V1-V4 results remain unchanged."
+      }
+    }
+  },
+  "standalone_candidates": {
+    "shape_l1": [
+      "match",
+      0,
+      0
+    ],
+    "shape_shift": [
+      "match",
+      0,
+      2
+    ],
+    "shape_dtw1": [
+      "match",
+      1,
+      0
+    ],
+    "shape_dtw2": [
+      "match",
+      2,
+      0
+    ],
+    "duration_default": [
+      "duration",
+      "default",
+      false,
+      1.0
+    ],
+    "duration_adaptive": [
+      "duration",
+      "adaptive",
+      false,
+      1.0
+    ],
+    "ordinal_adaptive": [
+      "duration",
+      "adaptive",
+      true,
+      1.0
+    ],
+    "ordinal_timing2": [
+      "duration",
+      "adaptive",
+      true,
+      2.0
+    ],
+    "hsmm_tight": [
+      "hsmm",
+      0.3
+    ],
+    "hsmm_loose": [
+      "hsmm",
+      0.6
+    ],
+    "rocket_ridge1": [
+      "rocket",
+      1,
+      false
+    ],
+    "rocket_ridge10": [
+      "rocket",
+      10,
+      false
+    ],
+    "rocket_augmented": [
+      "rocket",
+      10,
+      true
+    ],
+    "minirocket_ridge1": [
+      "minirocket",
+      1
+    ],
+    "minirocket_ridge10": [
+      "minirocket",
+      10
+    ],
+    "event_default_timing": [
+      "events",
+      "default",
+      true
+    ],
+    "event_adaptive_timing": [
+      "events",
+      "adaptive",
+      true
+    ],
+    "event_relative": [
+      "events",
+      "default",
+      false
+    ]
+  },
+  "source_hashes": {
+    "baseline.py": "25674126773ddad2dd74ffa4b2ae0693a917bb4096047742d12ebf827c024457",
+    "breath.py": "c0b72adcb567f28ca0cb87dc59679efb01135bcfbdd442fb1a0d36e40d6c6654",
+    "evaluate.py": "ec93ec90c5c389d8d283badd5422bd7e60d1bed2d029ebf308bfce3e42971181",
+    "evaluate_capture.py": "7d5fe79356a6745a70c13ebb8ebc9dfbbf4022c0ab78e0ada62efee1ceda52ab",
+    "methods.py": "fad1fc227f996fb70ca5e929682b379639a1d15b9a54a0838b9a1246cac8b7cb",
+    "offline_guard.py": "31b2a56ff98b6a58368dea73dcf7792931c6f9fe653b8395a190e82c94f3a8d1",
+    "processing.py": "3d1b8e9b5ceb3ec5247fbff0a62db09d22bfd77d5e38617a5146077bd59b2d55",
+    "report.py": "02a4687d388a115556bfc83c3a498001e35352f16583b495b51577d6a4598c1e",
+    "verify.py": "a9d03e496fa14c7470c53c5637f2d0b51bbaafb2987539545f50de21e66bb4b3"
+  },
+  "baseline_reference_matches": 288,
+  "recommended": "unchanged V4 belt",
+  "python": "3.12.7",
+  "numpy": "1.26.4",
+  "scipy": "1.12.0",
+  "sklearn": "1.5.1"
+}

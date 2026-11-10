@@ -1,0 +1,8 @@
+{
+  "all_word_predictions_replayed": 4320,
+  "reloaded_outer_model_bundles": 36,
+  "training_only_selections_checked": 162,
+  "raw_and_prior_results_hashes_unchanged": true,
+  "P003_excluded": true,
+  "all_144_trials_retained_per_procedure": true
+}

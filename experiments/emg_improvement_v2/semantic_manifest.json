@@ -1,0 +1,254 @@
+[
+  {
+    "feature": "semantic/rms20_100",
+    "model": "category_C0.1_gap0.0",
+    "bank": "rms20_100",
+    "C": 0.1,
+    "gap_weight": 0.0
+  },
+  {
+    "feature": "semantic/rms20_100",
+    "model": "category_C0.1_gap0.5",
+    "bank": "rms20_100",
+    "C": 0.1,
+    "gap_weight": 0.5
+  },
+  {
+    "feature": "semantic/rms20_100",
+    "model": "category_C0.1_gap2.0",
+    "bank": "rms20_100",
+    "C": 0.1,
+    "gap_weight": 2.0
+  },
+  {
+    "feature": "semantic/rms20_100",
+    "model": "category_C1.0_gap0.0",
+    "bank": "rms20_100",
+    "C": 1.0,
+    "gap_weight": 0.0
+  },
+  {
+    "feature": "semantic/rms20_100",
+    "model": "category_C1.0_gap0.5",
+    "bank": "rms20_100",
+    "C": 1.0,
+    "gap_weight": 0.5
+  },
+  {
+    "feature": "semantic/rms20_100",
+    "model": "category_C1.0_gap2.0",
+    "bank": "rms20_100",
+    "C": 1.0,
+    "gap_weight": 2.0
+  },
+  {
+    "feature": "semantic/rms40_250_notch",
+    "model": "category_C0.1_gap0.0",
+    "bank": "rms40_250_notch",
+    "C": 0.1,
+    "gap_weight": 0.0
+  },
+  {
+    "feature": "semantic/rms40_250_notch",
+    "model": "category_C0.1_gap0.5",
+    "bank": "rms40_250_notch",
+    "C": 0.1,
+    "gap_weight": 0.5
+  },
+  {
+    "feature": "semantic/rms40_250_notch",
+    "model": "category_C0.1_gap2.0",
+    "bank": "rms40_250_notch",
+    "C": 0.1,
+    "gap_weight": 2.0
+  },
+  {
+    "feature": "semantic/rms40_250_notch",
+    "model": "category_C1.0_gap0.0",
+    "bank": "rms40_250_notch",
+    "C": 1.0,
+    "gap_weight": 0.0
+  },
+  {
+    "feature": "semantic/rms40_250_notch",
+    "model": "category_C1.0_gap0.5",
+    "bank": "rms40_250_notch",
+    "C": 1.0,
+    "gap_weight": 0.5
+  },
+  {
+    "feature": "semantic/rms40_250_notch",
+    "model": "category_C1.0_gap2.0",
+    "bank": "rms40_250_notch",
+    "C": 1.0,
+    "gap_weight": 2.0
+  },
+  {
+    "feature": "semantic/rms80_250_notch",
+    "model": "category_C0.1_gap0.0",
+    "bank": "rms80_250_notch",
+    "C": 0.1,
+    "gap_weight": 0.0
+  },
+  {
+    "feature": "semantic/rms80_250_notch",
+    "model": "category_C0.1_gap0.5",
+    "bank": "rms80_250_notch",
+    "C": 0.1,
+    "gap_weight": 0.5
+  },
+  {
+    "feature": "semantic/rms80_250_notch",
+    "model": "category_C0.1_gap2.0",
+    "bank": "rms80_250_notch",
+    "C": 0.1,
+    "gap_weight": 2.0
+  },
+  {
+    "feature": "semantic/rms80_250_notch",
+    "model": "category_C1.0_gap0.0",
+    "bank": "rms80_250_notch",
+    "C": 1.0,
+    "gap_weight": 0.0
+  },
+  {
+    "feature": "semantic/rms80_250_notch",
+    "model": "category_C1.0_gap0.5",
+    "bank": "rms80_250_notch",
+    "C": 1.0,
+    "gap_weight": 0.5
+  },
+  {
+    "feature": "semantic/rms80_250_notch",
+    "model": "category_C1.0_gap2.0",
+    "bank": "rms80_250_notch",
+    "C": 1.0,
+    "gap_weight": 2.0
+  },
+  {
+    "feature": "semantic/arv40_250_notch",
+    "model": "category_C0.1_gap0.0",
+    "bank": "arv40_250_notch",
+    "C": 0.1,
+    "gap_weight": 0.0
+  },
+  {
+    "feature": "semantic/arv40_250_notch",
+    "model": "category_C0.1_gap0.5",
+    "bank": "arv40_250_notch",
+    "C": 0.1,
+    "gap_weight": 0.5
+  },
+  {
+    "feature": "semantic/arv40_250_notch",
+    "model": "category_C0.1_gap2.0",
+    "bank": "arv40_250_notch",
+    "C": 0.1,
+    "gap_weight": 2.0
+  },
+  {
+    "feature": "semantic/arv40_250_notch",
+    "model": "category_C1.0_gap0.0",
+    "bank": "arv40_250_notch",
+    "C": 1.0,
+    "gap_weight": 0.0
+  },
+  {
+    "feature": "semantic/arv40_250_notch",
+    "model": "category_C1.0_gap0.5",
+    "bank": "arv40_250_notch",
+    "C": 1.0,
+    "gap_weight": 0.5
+  },
+  {
+    "feature": "semantic/arv40_250_notch",
+    "model": "category_C1.0_gap2.0",
+    "bank": "arv40_250_notch",
+    "C": 1.0,
+    "gap_weight": 2.0
+  },
+  {
+    "feature": "semantic/gated_rms20_250",
+    "model": "category_C0.1_gap0.0",
+    "bank": "gated_rms20_250",
+    "C": 0.1,
+    "gap_weight": 0.0
+  },
+  {
+    "feature": "semantic/gated_rms20_250",
+    "model": "category_C0.1_gap0.5",
+    "bank": "gated_rms20_250",
+    "C": 0.1,
+    "gap_weight": 0.5
+  },
+  {
+    "feature": "semantic/gated_rms20_250",
+    "model": "category_C0.1_gap2.0",
+    "bank": "gated_rms20_250",
+    "C": 0.1,
+    "gap_weight": 2.0
+  },
+  {
+    "feature": "semantic/gated_rms20_250",
+    "model": "category_C1.0_gap0.0",
+    "bank": "gated_rms20_250",
+    "C": 1.0,
+    "gap_weight": 0.0
+  },
+  {
+    "feature": "semantic/gated_rms20_250",
+    "model": "category_C1.0_gap0.5",
+    "bank": "gated_rms20_250",
+    "C": 1.0,
+    "gap_weight": 0.5
+  },
+  {
+    "feature": "semantic/gated_rms20_250",
+    "model": "category_C1.0_gap2.0",
+    "bank": "gated_rms20_250",
+    "C": 1.0,
+    "gap_weight": 2.0
+  },
+  {
+    "feature": "semantic/gated_rms20_250_baseline",
+    "model": "category_C0.1_gap0.0",
+    "bank": "gated_rms20_250_baseline",
+    "C": 0.1,
+    "gap_weight": 0.0
+  },
+  {
+    "feature": "semantic/gated_rms20_250_baseline",
+    "model": "category_C0.1_gap0.5",
+    "bank": "gated_rms20_250_baseline",
+    "C": 0.1,
+    "gap_weight": 0.5
+  },
+  {
+    "feature": "semantic/gated_rms20_250_baseline",
+    "model": "category_C0.1_gap2.0",
+    "bank": "gated_rms20_250_baseline",
+    "C": 0.1,
+    "gap_weight": 2.0
+  },
+  {
+    "feature": "semantic/gated_rms20_250_baseline",
+    "model": "category_C1.0_gap0.0",
+    "bank": "gated_rms20_250_baseline",
+    "C": 1.0,
+    "gap_weight": 0.0
+  },
+  {
+    "feature": "semantic/gated_rms20_250_baseline",
+    "model": "category_C1.0_gap0.5",
+    "bank": "gated_rms20_250_baseline",
+    "C": 1.0,
+    "gap_weight": 0.5
+  },
+  {
+    "feature": "semantic/gated_rms20_250_baseline",
+    "model": "category_C1.0_gap2.0",
+    "bank": "gated_rms20_250_baseline",
+    "C": 1.0,
+    "gap_weight": 2.0
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "dtw_radius_zero_matches_L1": true,
+  "dtw_self_distance_zero": true,
+  "dtw_band_monotonicity": true,
+  "semi_markov_matches_brute_force": true,
+  "reloaded_outer_models": 18,
+  "training_rounds_disjoint_from_test": true,
+  "complete_methods": 18,
+  "P003_excluded": true
+}

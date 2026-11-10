@@ -1,0 +1,22 @@
+{
+  "primary_subjects": [
+    "P002",
+    "P003",
+    "P004",
+    "P005",
+    "P006__final_",
+    "P007",
+    "P008__fin_"
+  ],
+  "upper_band": [
+    13580.0,
+    13632.0
+  ],
+  "lower_belt_band": [
+    250.0,
+    290.0
+  ],
+  "nominal_adc_bits": 14,
+  "adc_fullscale": 16383,
+  "read_only": true
+}

@@ -1,0 +1,22 @@
+subject,sensor,test_round,kind,gap_weight,inner_correct,inner_n,training_breaths
+P002,Belt + EMG,1,trees,2.0,14,16,48
+P002,Belt + EMG,2,trees,0.5,13,16,48
+P002,Belt + EMG,3,trees,2.0,12,16,48
+P003,Belt + EMG,1,logistic_regularized,0.0,0,16,15
+P003,Belt + EMG,2,trees,2.0,2,16,24
+P003,Belt + EMG,3,trees,0.5,4,16,27
+P004,Belt + EMG,1,trees,0.0,2,16,21
+P004,Belt + EMG,2,logistic_regularized,0.0,2,16,24
+P004,Belt + EMG,3,trees,2.0,5,16,33
+P005,Belt + EMG,1,trees,2.0,11,16,45
+P005,Belt + EMG,2,trees,2.0,5,16,36
+P005,Belt + EMG,3,logistic,2.0,6,16,33
+P006__final_,Belt + EMG,1,trees,2.0,13,16,39
+P006__final_,Belt + EMG,2,trees,2.0,9,16,39
+P006__final_,Belt + EMG,3,trees,2.0,10,16,42
+P007,Belt + EMG,1,trees,2.0,11,16,48
+P007,Belt + EMG,2,trees,2.0,13,16,48
+P007,Belt + EMG,3,trees,2.0,13,16,48
+P008__fin_,Belt + EMG,1,logistic_regularized,2.0,8,16,48
+P008__fin_,Belt + EMG,2,trees,2.0,12,16,48
+P008__fin_,Belt + EMG,3,trees,2.0,13,16,48

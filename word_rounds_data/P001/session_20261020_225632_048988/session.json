@@ -1,0 +1,182 @@
+{
+  "participant": "P001",
+  "created": "2026-10-20T22:56:32.048988-04:00",
+  "source": "serial",
+  "acquisition": {
+    "source": "serial",
+    "sim_mode": "follow",
+    "port": "COM4",
+    "baud": 500000,
+    "spiro_signal": "sensor",
+    "columns": "timestamp,spiro,emg,resp_belt",
+    "time_scale": 0.001,
+    "use_host_time": false,
+    "auto_zero": true,
+    "nominal_fs": 1200
+  },
+  "seed": 1695545833,
+  "sequence": [
+    {
+      "round": 1,
+      "position": 1,
+      "word": "BATHROOM"
+    },
+    {
+      "round": 1,
+      "position": 2,
+      "word": "WATER"
+    },
+    {
+      "round": 1,
+      "position": 3,
+      "word": "STOP"
+    },
+    {
+      "round": 1,
+      "position": 4,
+      "word": "HELP"
+    },
+    {
+      "round": 1,
+      "position": 5,
+      "word": "NO"
+    },
+    {
+      "round": 1,
+      "position": 6,
+      "word": "PAIN"
+    },
+    {
+      "round": 1,
+      "position": 7,
+      "word": "YES"
+    },
+    {
+      "round": 1,
+      "position": 8,
+      "word": "MORE"
+    },
+    {
+      "round": 2,
+      "position": 1,
+      "word": "WATER"
+    },
+    {
+      "round": 2,
+      "position": 2,
+      "word": "HELP"
+    },
+    {
+      "round": 2,
+      "position": 3,
+      "word": "STOP"
+    },
+    {
+      "round": 2,
+      "position": 4,
+      "word": "NO"
+    },
+    {
+      "round": 2,
+      "position": 5,
+      "word": "MORE"
+    },
+    {
+      "round": 2,
+      "position": 6,
+      "word": "YES"
+    },
+    {
+      "round": 2,
+      "position": 7,
+      "word": "PAIN"
+    },
+    {
+      "round": 2,
+      "position": 8,
+      "word": "BATHROOM"
+    },
+    {
+      "round": 3,
+      "position": 1,
+      "word": "WATER"
+    },
+    {
+      "round": 3,
+      "position": 2,
+      "word": "BATHROOM"
+    },
+    {
+      "round": 3,
+      "position": 3,
+      "word": "NO"
+    },
+    {
+      "round": 3,
+      "position": 4,
+      "word": "YES"
+    },
+    {
+      "round": 3,
+      "position": 5,
+      "word": "PAIN"
+    },
+    {
+      "round": 3,
+      "position": 6,
+      "word": "MORE"
+    },
+    {
+      "round": 3,
+      "position": 7,
+      "word": "HELP"
+    },
+    {
+      "round": 3,
+      "position": 8,
+      "word": "STOP"
+    }
+  ],
+  "mapping": {
+    "YES": "T10",
+    "NO": "T06",
+    "HELP": "T01",
+    "WATER": "T02",
+    "STOP": "T04",
+    "PAIN": "T08",
+    "MORE": "T03",
+    "BATHROOM": "T12"
+  },
+  "units": "Source device units; timestamps in seconds",
+  "range_convention": "start inclusive, end exclusive",
+  "flow_zero_adc": null,
+  "calibration_signal": "sensor",
+  "status": "error",
+  "ranges": [
+    {
+      "phase": "calibration_countdown",
+      "round": "",
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 88.17338000000001,
+      "end_source_s": 88.233378,
+      "start_session_s": 0.0,
+      "end_session_s": 0.05999799999999311,
+      "status": "interrupted"
+    },
+    {
+      "phase": "calibration",
+      "round": "",
+      "position": "",
+      "word": "",
+      "template_id": "",
+      "start_source_s": 91.17338000000001,
+      "end_source_s": 151.17338,
+      "start_session_s": 3.0,
+      "end_session_s": 63.0,
+      "status": "not_recorded"
+    }
+  ],
+  "last_sample_source_s": 88.233378
+}

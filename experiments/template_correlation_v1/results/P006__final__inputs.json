@@ -1,0 +1,12 @@
+{
+  "subject": "P006__final_",
+  "folder": "C:\\Users\\fatih\\Desktop\\breathcomm_app\\word_rounds_data_new\\word_rounds_data\\P006__final_\\session_20261102_232814_526566",
+  "samples_sha256": "9ff9c797db5dcdb63de0b4fc659b07d72d6dd2e6e3ce8cea6b572fd59b635fe8",
+  "session_sha256": "7e4b1f972f084eb82edd61d9e2820f34af099a807a795343884361e1c7b67659",
+  "prior_predictions_sha256": {
+    "C:\\Users\\fatih\\Desktop\\breathcomm_app\\experiments\\spirometer_reconstruction_v2\\results\\P006__final__delay_predictions.csv.gz": "e2c97c32470749b2b4fc1205a199726b78b41e5d1bb4d6cb4550838fb1926c01",
+    "C:\\Users\\fatih\\Desktop\\breathcomm_app\\experiments\\spirometer_reconstruction_v2\\results\\P006__final__belt_predictions.csv.gz": "732af2a799457f4de10eb86a1f94a6811b32c09623d99fff5858d79aaa18c2d2"
+  },
+  "saved_model_procedures_replayed": 24,
+  "seconds": 35.03100000019185
+}

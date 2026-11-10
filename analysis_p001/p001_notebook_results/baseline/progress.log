@@ -1,0 +1,15 @@
+Prepared round 1: 2220 regression samples; 8 word trials
+Prepared round 2: 2220 regression samples; 8 word trials
+Prepared round 3: 2220 regression samples; 8 word trials
+Reconstruction {"inputs": "Respiratory belt", "test_round": 1, "selected_model": "('boosted_trees', None)", "r": 0.6795171707389293, "r2": 0.4331189252448816, "rmse": 408.9940916325494, "inspiration_auc": 0.9266249275362318}
+Reconstruction {"inputs": "Respiratory belt", "test_round": 2, "selected_model": "('boosted_trees', None)", "r": 0.7794759150306547, "r2": 0.5887862958185648, "rmse": 402.66191453438023, "inspiration_auc": 0.9520706089485451}
+Reconstruction {"inputs": "Respiratory belt", "test_round": 3, "selected_model": "('boosted_trees', None)", "r": 0.7750866648653293, "r2": 0.5997945891850723, "rmse": 360.52194083456294, "inspiration_auc": 0.9583161289374944}
+Reconstruction {"inputs": "EMG", "test_round": 1, "selected_model": "('ridge', 10000.0)", "r": 0.009695304325660067, "r2": -0.005028224318598173, "rmse": 544.5781147615337, "inspiration_auc": 0.46814917874396134}
+Reconstruction {"inputs": "EMG", "test_round": 2, "selected_model": "('boosted_trees', None)", "r": 0.08340444857718218, "r2": -0.0060287212751273245, "rmse": 629.8134836038399, "inspiration_auc": 0.530323979083623}
+Reconstruction {"inputs": "EMG", "test_round": 3, "selected_model": "('ridge', 10000.0)", "r": -0.021512840705795976, "r2": -0.049559252789346475, "rmse": 583.8398079977096, "inspiration_auc": 0.4585829670769065}
+Reconstruction {"inputs": "Belt + EMG", "test_round": 1, "selected_model": "('boosted_trees', None)", "r": 0.6771353942896331, "r2": 0.4190010053480222, "rmse": 414.0556788572517, "inspiration_auc": 0.9345499516908212}
+Reconstruction {"inputs": "Belt + EMG", "test_round": 2, "selected_model": "('boosted_trees', None)", "r": 0.7711008498283759, "r2": 0.5732751116025931, "rmse": 410.1859222132316, "inspiration_auc": 0.9500094501703584}
+Reconstruction {"inputs": "Belt + EMG", "test_round": 3, "selected_model": "('boosted_trees', None)", "r": 0.739724513843361, "r2": 0.5418474308280724, "rmse": 385.74054123515, "inspiration_auc": 0.9553572448594898}
+Word recognition {"inputs": "Respiratory belt", "correct": 11, "n": 24, "accuracy_percent": 45.83333333333333, "chance_percent": 12.5, "permutation_p": 0.0007998400319936012, "mean_null_accuracy_percent": 12.618333333333334}
+Word recognition {"inputs": "EMG", "correct": 2, "n": 24, "accuracy_percent": 8.333333333333332, "chance_percent": 12.5, "permutation_p": 0.7886422715456909, "mean_null_accuracy_percent": 12.520000000000001}
+Word recognition {"inputs": "Belt + EMG", "correct": 5, "n": 24, "accuracy_percent": 20.833333333333336, "chance_percent": 12.5, "permutation_p": 0.19636072785442912, "mean_null_accuracy_percent": 12.510833333333334}

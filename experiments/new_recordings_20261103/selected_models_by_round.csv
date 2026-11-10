@@ -1,0 +1,91 @@
+recording,subject_folder,legacy_identical_copy,inputs,test_round,selected_model,correct,n
+P001\session_20261020_231037_227334,P001,True,Respiratory belt,1,centroid,3,8
+P001\session_20261020_231037_227334,P001,True,Respiratory belt,2,centroid,4,8
+P001\session_20261020_231037_227334,P001,True,Respiratory belt,3,ridge_1000,4,8
+P001\session_20261020_231037_227334,P001,True,EMG,1,ridge_10,1,8
+P001\session_20261020_231037_227334,P001,True,EMG,2,ridge_10,1,8
+P001\session_20261020_231037_227334,P001,True,EMG,3,centroid,0,8
+P001\session_20261020_231037_227334,P001,True,Belt + EMG,1,centroid,2,8
+P001\session_20261020_231037_227334,P001,True,Belt + EMG,2,centroid,2,8
+P001\session_20261020_231037_227334,P001,True,Belt + EMG,3,ridge_1000,1,8
+P001\session_20261027_102422_191698,P001,True,Respiratory belt,1,ridge_1000,8,8
+P001\session_20261027_102422_191698,P001,True,Respiratory belt,2,ridge_1000,8,8
+P001\session_20261027_102422_191698,P001,True,Respiratory belt,3,centroid,7,8
+P001\session_20261027_102422_191698,P001,True,EMG,1,dtw,2,8
+P001\session_20261027_102422_191698,P001,True,EMG,2,dtw,3,8
+P001\session_20261027_102422_191698,P001,True,EMG,3,dtw,4,8
+P001\session_20261027_102422_191698,P001,True,Belt + EMG,1,dtw,2,8
+P001\session_20261027_102422_191698,P001,True,Belt + EMG,2,centroid,6,8
+P001\session_20261027_102422_191698,P001,True,Belt + EMG,3,dtw,6,8
+P001\Subject1,P001,True,Respiratory belt,1,centroid,7,8
+P001\Subject1,P001,True,Respiratory belt,2,centroid,7,8
+P001\Subject1,P001,True,Respiratory belt,3,centroid,5,8
+P001\Subject1,P001,True,EMG,1,dtw,2,8
+P001\Subject1,P001,True,EMG,2,ridge_10,2,8
+P001\Subject1,P001,True,EMG,3,ridge_1000,1,8
+P001\Subject1,P001,True,Belt + EMG,1,ridge_10,7,8
+P001\Subject1,P001,True,Belt + EMG,2,ridge_10,5,8
+P001\Subject1,P001,True,Belt + EMG,3,ridge_1000,2,8
+P002\session_20261102_204742_564984,P002,False,Respiratory belt,1,ridge_10,3,8
+P002\session_20261102_204742_564984,P002,False,Respiratory belt,2,ridge_1000,6,8
+P002\session_20261102_204742_564984,P002,False,Respiratory belt,3,ridge_1000,6,8
+P002\session_20261102_204742_564984,P002,False,EMG,1,ridge_10,3,8
+P002\session_20261102_204742_564984,P002,False,EMG,2,centroid,4,8
+P002\session_20261102_204742_564984,P002,False,EMG,3,ridge_10,4,8
+P002\session_20261102_204742_564984,P002,False,Belt + EMG,1,dtw,4,8
+P002\session_20261102_204742_564984,P002,False,Belt + EMG,2,ridge_1000,5,8
+P002\session_20261102_204742_564984,P002,False,Belt + EMG,3,dtw,5,8
+P003\session_20261102_220918_068186,P003,False,Respiratory belt,1,dtw,1,8
+P003\session_20261102_220918_068186,P003,False,Respiratory belt,2,centroid,2,8
+P003\session_20261102_220918_068186,P003,False,Respiratory belt,3,ridge_1000,4,8
+P003\session_20261102_220918_068186,P003,False,EMG,1,centroid,0,8
+P003\session_20261102_220918_068186,P003,False,EMG,2,centroid,0,8
+P003\session_20261102_220918_068186,P003,False,EMG,3,centroid,0,8
+P003\session_20261102_220918_068186,P003,False,Belt + EMG,1,ridge_10,0,8
+P003\session_20261102_220918_068186,P003,False,Belt + EMG,2,dtw,4,8
+P003\session_20261102_220918_068186,P003,False,Belt + EMG,3,centroid,1,8
+P004\session_20261102_221840_393170,P004,False,Respiratory belt,1,ridge_0.1,4,8
+P004\session_20261102_221840_393170,P004,False,Respiratory belt,2,centroid,3,8
+P004\session_20261102_221840_393170,P004,False,Respiratory belt,3,ridge_1000,2,8
+P004\session_20261102_221840_393170,P004,False,EMG,1,dtw,4,8
+P004\session_20261102_221840_393170,P004,False,EMG,2,centroid,1,8
+P004\session_20261102_221840_393170,P004,False,EMG,3,dtw,3,8
+P004\session_20261102_221840_393170,P004,False,Belt + EMG,1,centroid,2,8
+P004\session_20261102_221840_393170,P004,False,Belt + EMG,2,centroid,3,8
+P004\session_20261102_221840_393170,P004,False,Belt + EMG,3,ridge_1000,2,8
+P005\session_20261102_224134_340222,P005,False,Respiratory belt,1,ridge_10,2,8
+P005\session_20261102_224134_340222,P005,False,Respiratory belt,2,ridge_10,3,8
+P005\session_20261102_224134_340222,P005,False,Respiratory belt,3,ridge_10,5,8
+P005\session_20261102_224134_340222,P005,False,EMG,1,centroid,1,8
+P005\session_20261102_224134_340222,P005,False,EMG,2,centroid,2,8
+P005\session_20261102_224134_340222,P005,False,EMG,3,dtw,1,8
+P005\session_20261102_224134_340222,P005,False,Belt + EMG,1,ridge_1000,1,8
+P005\session_20261102_224134_340222,P005,False,Belt + EMG,2,centroid,2,8
+P005\session_20261102_224134_340222,P005,False,Belt + EMG,3,ridge_10,2,8
+P006__final_\session_20261102_232814_526566,P006__final_,False,Respiratory belt,1,centroid,3,8
+P006__final_\session_20261102_232814_526566,P006__final_,False,Respiratory belt,2,centroid,5,8
+P006__final_\session_20261102_232814_526566,P006__final_,False,Respiratory belt,3,centroid,4,8
+P006__final_\session_20261102_232814_526566,P006__final_,False,EMG,1,centroid,1,8
+P006__final_\session_20261102_232814_526566,P006__final_,False,EMG,2,dtw,2,8
+P006__final_\session_20261102_232814_526566,P006__final_,False,EMG,3,centroid,0,8
+P006__final_\session_20261102_232814_526566,P006__final_,False,Belt + EMG,1,ridge_10,1,8
+P006__final_\session_20261102_232814_526566,P006__final_,False,Belt + EMG,2,ridge_10,4,8
+P006__final_\session_20261102_232814_526566,P006__final_,False,Belt + EMG,3,centroid,2,8
+P007\session_20261102_235431_045040,P007,False,Respiratory belt,1,ridge_1000,6,8
+P007\session_20261102_235431_045040,P007,False,Respiratory belt,2,ridge_1000,7,8
+P007\session_20261102_235431_045040,P007,False,Respiratory belt,3,ridge_1000,8,8
+P007\session_20261102_235431_045040,P007,False,EMG,1,dtw,3,8
+P007\session_20261102_235431_045040,P007,False,EMG,2,centroid,1,8
+P007\session_20261102_235431_045040,P007,False,EMG,3,dtw,2,8
+P007\session_20261102_235431_045040,P007,False,Belt + EMG,1,ridge_10,3,8
+P007\session_20261102_235431_045040,P007,False,Belt + EMG,2,ridge_1000,3,8
+P007\session_20261102_235431_045040,P007,False,Belt + EMG,3,centroid,6,8
+P008__fin_\session_20261103_090209_785534,P008__fin_,False,Respiratory belt,1,ridge_1000,8,8
+P008__fin_\session_20261103_090209_785534,P008__fin_,False,Respiratory belt,2,dtw,4,8
+P008__fin_\session_20261103_090209_785534,P008__fin_,False,Respiratory belt,3,ridge_1000,6,8
+P008__fin_\session_20261103_090209_785534,P008__fin_,False,EMG,1,centroid,3,8
+P008__fin_\session_20261103_090209_785534,P008__fin_,False,EMG,2,centroid,5,8
+P008__fin_\session_20261103_090209_785534,P008__fin_,False,EMG,3,ridge_1000,2,8
+P008__fin_\session_20261103_090209_785534,P008__fin_,False,Belt + EMG,1,dtw,3,8
+P008__fin_\session_20261103_090209_785534,P008__fin_,False,Belt + EMG,2,centroid,6,8
+P008__fin_\session_20261103_090209_785534,P008__fin_,False,Belt + EMG,3,ridge_1000,3,8

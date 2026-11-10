@@ -1,0 +1,20 @@
+# P001 belt point-count experiment
+
+Whole rounds held out. Point count and classifier selection use only inner training rounds. Ties prefer fewer points, then original classifier order. 32-point original procedure predictions reproduced exactly.
+
+One previously examined participant/session, 24 known word windows, original templates. Best fixed-count test score is post-hoc. Round-level paired sign-flip has only 8 outcomes and cannot establish small p-values or new-session generalization.
+
+ points_per_channel  total_features  fixed_ridge_correct  fixed_ridge_accuracy_percent  fixed_ridge_round1_correct  fixed_ridge_round2_correct  fixed_ridge_round3_correct  selected_classifier_correct  selected_classifier_accuracy_percent  selected_classifier_round1_correct  selected_classifier_round2_correct  selected_classifier_round3_correct
+                  8              20                    7                     29.166667                           2                           3                           2                            6                             25.000000                                   2                                   3                                   1
+                 16              36                    8                     33.333333                           2                           3                           3                            9                             37.500000                                   3                                   3                                   3
+                 24              52                   10                     41.666667                           3                           4                           3                           10                             41.666667                                   3                                   4                                   3
+                 32              68                   10                     41.666667                           3                           4                           3                           11                             45.833333                                   3                                   4                                   4
+                 48             100                    9                     37.500000                           3                           4                           2                           11                             45.833333                                   3                                   4                                   4
+                 64             132                    9                     37.500000                           2                           4                           3                           10                             41.666667                                   3                                   4                                   3
+                 96             196                    8                     33.333333                           2                           4                           2                            8                             33.333333                                   2                                   4                                   2
+
+## Training-only point-count selection
+
+                              procedure  correct  n  accuracy_percent  baseline_32_correct  gain_correct  gain_percentage_points  corrected_errors  new_errors round_differences  round_level_signflip_p
+   training_selected_points_fixed_ridge        9 24         37.500000                   10            -1               -4.166667                 1           2        [0, 0, -1]                     1.0
+training_selected_points_and_classifier       10 24         41.666667                   11            -1               -4.166667                 0           1        [-1, 0, 0]                     1.0

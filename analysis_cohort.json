@@ -1,0 +1,13 @@
+{
+  "version": "2026-11-05",
+  "collected_subjects": ["P002", "P003", "P004", "P005", "P006__final_", "P007", "P008__fin_"],
+  "included_subjects": ["P002", "P004", "P005", "P006__final_", "P007", "P008__fin_"],
+  "excluded_subjects": {
+    "P003": {
+      "reason": "User-directed exclusion: respiratory belt stayed near its lower floor for most word samples; 93.3% between 250 and 290 ADC counts, centered near 270. Weak and inconsistent respiratory response despite active spirometer breaths.",
+      "confirmed_clipping": false,
+      "retain_raw_data": true,
+      "applies_to": "New analyses from universal V5 onward. Historical V1-V4 results remain unchanged."
+    }
+  }
+}

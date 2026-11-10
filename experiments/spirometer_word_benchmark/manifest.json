@@ -1,0 +1,25 @@
+{
+  "cohort": [
+    "P002",
+    "P004",
+    "P005",
+    "P006__final_",
+    "P007",
+    "P008__fin_"
+  ],
+  "classification_trials": 144,
+  "spirometer_input": "spiro_signal",
+  "reconstructed_input": "belt-only V2, 500 ms delayed",
+  "clinical_gold_standard_superiority_not_established": true,
+  "sources": {
+    "baseline.py": "25674126773ddad2dd74ffa4b2ae0693a917bb4096047742d12ebf827c024457",
+    "breath.py": "c0b72adcb567f28ca0cb87dc59679efb01135bcfbdd442fb1a0d36e40d6c6654",
+    "classifiers.py": "07fc3c552a1fcec7f9d94ec0be74d9f17a464af49cabdfa3347c30ffb23ad2d4",
+    "evaluate.py": "799886cfc0ee5d623799fdbdf4c80d428b341aed5a5593695af086d554008500",
+    "offline_guard.py": "31b2a56ff98b6a58368dea73dcf7792931c6f9fe653b8395a190e82c94f3a8d1",
+    "processing.py": "297c43c0aae70ea1148f609afac5ca6f677384fb922c41bdeebc3eceed2d87c3",
+    "reconstruction_pipeline.py": "647d33d2b9cdc5982c9058b2e33a464f88be560ab578e86713473e0e3860b5b4",
+    "report.py": "02840b92f49dfe3838561ada9a2572c7f8694cb4fc073dea8f3c7029f685bf30",
+    "verify.py": "0651eed7ea692d2fc63ceb3537e901be7f0dcc3856ffc4393be649ab9cdac6a5"
+  }
+}

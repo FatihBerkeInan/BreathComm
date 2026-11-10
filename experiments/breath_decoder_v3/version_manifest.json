@@ -1,0 +1,53 @@
+{
+  "version": "V3 breath-probability and interval decoder",
+  "status": "Retrospective candidate",
+  "n_subjects": 7,
+  "n_words": 168,
+  "expected_breaths": 504,
+  "best_hybrid_correct": 113,
+  "best_hybrid_accuracy": 67.26190476190476,
+  "comparison_v2_correct": 106,
+  "evaluation": "Outer held-out rounds; inner training-round model/timing/fusion tuning",
+  "unchanged_versions": [
+    "V1",
+    "V2"
+  ],
+  "code_sha256": {
+    "diagnostics.py": "a20cb227ac8de8ab25827e68ff7583ac5d17d26bdbb050a7e0e3c155c51db3de",
+    "evaluate_hybrid.py": "7dfa3e282789482f15943416103b271935595fc6f2f4ca082bb37d8ad479060d",
+    "hybrid_model.py": "d47ef91a6d88c4c8054efae68099acd1f623dbe1eb1f01404a446506fb0725c0",
+    "make_report.py": "bac41c571d5c5b59e65b50f16d62a13520dba673b612cc4bf94dfeab64d86df1",
+    "run_breath_decoder.py": "55395eba865de72899aaa2527c909b4b58a299c90c2e2d549dd7e553f5d270b9",
+    "run_latency_ablation.py": "825ae4f23f37056d5675c8bef691558c59b0cdc461f0ea70491185344a4625b3"
+  },
+  "data_sha256": [
+    {
+      "recording": "P002\\session_20261102_204742_564984",
+      "sha256": "0cc4f65fc7312f9a5c8e5f81411ffc6743038408da21f312e93b7d489f73ceca"
+    },
+    {
+      "recording": "P003\\session_20261102_220918_068186",
+      "sha256": "5d0682fd0109a516cc1fa2a7ddb20ac6344c0b55480bcff34ff5e2c30724c6ff"
+    },
+    {
+      "recording": "P004\\session_20261102_221840_393170",
+      "sha256": "880ec911ce438eaba67094810549f668ad9985902080485f6913f3fc43f95ac5"
+    },
+    {
+      "recording": "P005\\session_20261102_224134_340222",
+      "sha256": "c5b7332b7a599c80d8daa83209f468cd46fcdaf38ae9e4d18943e90da6d1d484"
+    },
+    {
+      "recording": "P006__final_\\session_20261102_232814_526566",
+      "sha256": "9ff9c797db5dcdb63de0b4fc659b07d72d6dd2e6e3ce8cea6b572fd59b635fe8"
+    },
+    {
+      "recording": "P007\\session_20261102_235431_045040",
+      "sha256": "5a96dafee7d6bb283b58745e84f3a3ca677de8fbf879293a7dc63c870f76f85f"
+    },
+    {
+      "recording": "P008__fin_\\session_20261103_090209_785534",
+      "sha256": "482946de2abe89c9325982cbf13eb93a5f67d51db2d10d0e6bb6ac225c538a67"
+    }
+  ]
+}
