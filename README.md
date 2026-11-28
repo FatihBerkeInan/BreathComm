@@ -1,89 +1,132 @@
-# BreathComm: respiratory-pattern communication experiment
+<div align="center">
 
-A desktop app (PyQt5) in which every word has a three-breath target waveform. The
-participant sees the **gray target** scroll right-to-left toward a **NOW cursor**
-and breathes to make the **green spirometer trace** follow it. Both traces share the
-same time axis and the same fixed y-axis. The green trace is never normalised.
+# BreathComm
+### Exploring communication through controlled breathing
 
-## Run
+A wearable-sensing research prototype that maps three-breath patterns to eight everyday words.
 
+[How it works](#how-it-works) · [Results](#results) · [Try the simulator](#try-it-without-hardware) · [Methods](docs/methods.md) · [Code guide](docs/code-guide.md)
+
+</div>
+
+---
+
+## The idea
+
+Could someone express **“help,” “water,” or “pain”** through a deliberate breathing pattern?
+
+BreathComm explores that question using a respiratory belt, surface electromyography (EMG), and a spirometer reference. The project combines signal acquisition, personalized word decoding, waveform reconstruction, and interactive training tools. It began as a Georgia Tech BMED 3110 team project.
+
+**Research prototype:** the reported results come from retrospective development evaluation within recordings. They do not establish clinical usefulness, unseen-person performance, or fresh live accuracy.
+
+## How it works
+
+<table>
+<tr><td width="50%" valign="top">
+
+**Three breaths form a word**
+
+Depth, duration, and the spacing between breaths define the pattern. Each recording has its own calibrated word-template mapping.
+
+<img src="docs/figures/breathing-code.svg" alt="Illustrative three-breath code showing breath depth, duration, and gaps" width="440">
+
+</td><td width="50%" valign="top">
+
+**Wearable inputs, a separate reference**
+
+The belt measures chest expansion; EMG captures muscle activity. The spirometer is a reference for reconstruction, not a wearable classifier input.
+
+<img src="docs/figures/hardware-system.svg" alt="Respiratory belt and EMG acquisition through Arduino UNO R4, with a separate spirometer reference" width="440">
+
+</td></tr>
+</table>
+
+The included buffered firmware targets an **Arduino UNO R4 Minima**, requests **14-bit ADC readings**, and samples each of three channels at approximately **1,200 samples/s**. See [hardware and acquisition](docs/hardware.md) for channel order and timing details.
+
+## Results
+
+### Eight-word classification
+
+**342 of 408 held-out words were decoded correctly with the belt template-correlation method: 83.8%.**
+
+| Input | Evaluated decoder | Correct / total | Word accuracy |
+| :--- | :--- | ---: | ---: |
+| Respiratory belt | Template correlation | 342 / 408 | **83.8%** |
+| Belt + EMG | Adaptive hybrid | 317 / 408 | **77.7%** |
+| EMG | EMG ensemble | 98 / 408 | **24.0%** |
+
+These are the best evaluated systems for each input setup. Because decoder families differ, this comparison does not isolate the effect of adding a sensor. In the supplementary hybrid comparison, belt accuracy is 78.2% and combined accuracy is 77.7%.
+
+<p align="center"><img src="docs/figures/word-accuracy.svg" alt="Final word accuracy across 17 recording IDs, with individual recording points and descriptive mean plus sample SD" width="650"></p>
+
+*Points represent recording IDs; black diamonds and bars show the mean and sample SD. The dashed line is eight-class chance, 12.5%.*
+
+### Spirometer waveform reconstruction
+
+At **500 ms added acquisition delay**, belt-based reconstruction had mean **Pearson r = 0.530** and **R² = 0.263** across recording IDs. The target is recorded inspiration-only spirometer ADC, rather than calibrated airflow or lung volume.
+
+<p align="center"><img src="docs/figures/reconstruction.svg" alt="Reconstruction correlation and R squared for belt, combined, and EMG inputs at 500 ms added delay" width="780"></p>
+
+**How to read these numbers:** three complete rounds were evaluated by holding out one round at a time within each recording. The reporting cohort has 17 numbered recording IDs, each contributing 24 word trials. Recording IDs can include repeat recordings from the same person. One near-floor belt recording was excluded after results were reviewed. Including all 18 IDs gives **80.1%** belt word accuracy.
+
+[Detailed results and confusion matrices](docs/results.md) · [Evaluation choices and limitations](docs/methods.md) · [Aggregate result tables](results/)
+
+## Try it without hardware
+
+Use Python 3.11 or newer:
+
+```bash
+git clone https://github.com/FatihBerkeInan/breathcomm_app.git
+cd breathcomm_app
+python -m venv .venv
 ```
-run_app.bat                                   # simulated spirometer, participant P001
-run_app.bat --participant P007
-run_app.bat --source serial --port COM5 --baud 115200 --signal flow
-run_app.bat --source serial --port COM5 --columns timestamp,spiro,ecg,emg --time-scale 0.001
+
+Activate the environment, then install the application dependencies:
+
+```bash
+# Windows
+.venv\Scripts\activate
+
+# macOS / Linux
+source .venv/bin/activate
+
+pip install -r requirements.txt
+python -m breathcomm --source sim --participant DEMO --windowed
 ```
 
-Or: `%USERPROFILE%\anaconda3\python.exe -m breathcomm --help`. Requirements are PyQt5, numpy,
-scipy and pyserial (all included in Anaconda). Tests: `python -m pytest tests`.
+This opens the simulated acquisition and template-training interface. Simulated sensor traces are generated by software; this mode does not demonstrate the reported classifier accuracy.
 
-## Screens
+A separate breathing-pattern game includes a **Demo (simulated)** mode:
 
-| Tab | What it does |
-|---|---|
-| **CALIBRATION** | "Breathe normally for 60 s". Live trace, then rate, amplitude, breath duration, Ti and Te. **ACCEPT BASELINE** rescales every template to this participant (shallow/normal/deep = 0.7/1.0/1.3 × baseline amplitude; short/normal/long = 0.6/1.0/1.35 × baseline Ti/Te). **ZERO SPIROMETER** sets the current level to 0. |
-| **TRAINING** | Grid of all words, each with its template and the live signal. Click a word to enlarge it. The buttons are **START PRACTICE / PAUSE / RESTART PATTERN / NEXT WORD**, and there is an optional match badge. Nothing here is recorded. |
-| **EXPERIMENT** | Generates a randomised sequence (words × repetitions, never the same word twice in a row, either block-randomised or fully shuffled, with a stored seed). Each trial runs: countdown 3-2-1-GO, the target, a post-roll, save, a pause, then the next trial. The active card is enlarged and the other words are dimmed. The match indicator and the green feedback can each be switched off. |
-| **DATA / SESSION STATUS** | Participant ID, the word→template mapping (random per participant, editable, saved), data-source selection, display settings, session folder and recent events. |
-
-The status bar shows participant, mode, spirometer/ECG/EMG state and the measured sampling rate.
-
-Simulated modes: *follows the target* is a virtual participant with lag, gain error and noise.
-*Spontaneous* is resting breathing. *Keyboard*: hold **SPACE** to inhale.
-
-## Data (`data/<participant>/`)
-
-```
-participant.json                 mapping, mapping seed, baseline, calibration history
-calibration_<stamp>.csv          raw calibration stream
-session_<stamp>/
-  session.json                   full config, mapping, baseline, template params, source info
-  sequence.csv                   planned trial order
-  events.csv                     markers on the stream time axis
-  trials.csv                     one metadata row per trial (times, template params, fs, match score, feedback flags)
-  raw_stream.csv                 every sample received while the experiment ran
-  trials/trial_###_<WORD>.csv    per sample: participant_id, trial_number, target_word, template_id,
-                                 repetition_number, timestamp, phase, target_waveform_value,
-                                 spirometer_value (raw), spirometer_volume (displayed), ECG_value, EMG_value
-  trials/trial_###_<WORD>.json   trial metadata + template + participant-template mapping
+```bash
+python poster_game/app.py
 ```
 
-Event markers: `EXPERIMENT_START, TRIAL_START, COUNTDOWN_START, TARGET_START,
-BREATH_1_START, BREATH_2_START, BREATH_3_START, TARGET_END, TRIAL_END` (also
-`TRIAL_ABORTED`, `EXPERIMENT_PAUSED/RESUMED/STOPPED/END`). Each timestamp is the **scheduled
-stream time** of the event, so it lines up exactly with the sample timestamps.
+Choose **Demo (simulated)** in the application. Its score is a pattern-following game score, not word-classification accuracy.
 
-## Hardware
+## Explore the code
 
-The acquisition layer (`breathcomm/acquisition.py`) is separate from the UI. A source runs on
-its own thread and calls `push(t, spiro, ecg, emg)` into a ring buffer. The display reads that
-buffer at screen rate (about 60 fps, independent of the sampling rate) and averages samples only
-in its drawing copy. The raw data is never modified.
+| Component | What is included |
+| :--- | :--- |
+| [Acquisition and training interface](breathcomm/) | Sensor streams, calibration, word templates, session handling, and desktop UI |
+| [Three-round recording protocol](word_rounds/) | Calibrated templates and randomized eight-word rounds |
+| [Buffered Arduino firmware](arduino/word_rounds_r4_buffered/) | Timer-driven acquisition and explicit overflow/error reporting |
+| [Personalized research pipelines](research/) | Word classification, training-round policy selection, regression, and held-out-round evaluation |
+| [Breathing-pattern game](poster_game/) | Interactive feedback, synthetic demo, and generated-signal checks |
+| [Figures and aggregate results](docs/figures/) | Selected final figures, with [summary CSVs](results/) |
 
-* **Serial / USB**: one text line per sample, e.g. `12.001,0.13,0.0041,0.028`. Column order is
-  configurable. Missing channels become NaN. Timestamps can be in s, ms or µs, or the samples can
-  be stamped on arrival. The port can be `COM5` or `socket://host:port`, so a network stream
-  also works.
-* **Flow vs volume**: if the device outputs flow, choose *Flow* and it is integrated to volume
-  (with a leaky integrator). Auto-zero keeps the end-expiratory level at 0 by shifting the trace,
-  never rescaling it. It assumes breath-holds shorter than ~8 s; turn it off if you need longer ones.
-* **Arduino Uno**: flash `arduino/breathcomm_uno/breathcomm_uno.ino` (A0 = spirometer,
-  A1 = ECG, A2 = EMG, D10/D11 = AD8232 lead-off). It samples at 500 Hz using a hardware timer
-  and sends `ms,spiro,ecg,emg` at 250000 baud. In the app choose Serial / USB, set baud 250000,
-  and set Timestamps to *milliseconds*, or run
-  `run_app.bat --source serial --port COM3 --baud 250000 --time-scale 0.001 --signal flow`.
-  Keep the spirometer free of airflow for ~1 s after connecting, because the Uno resets and
-  measures its zero offset then. Values are in ADC counts, so run Calibration first.
-* **New hardware**: subclass `DataSource`, implement `_run()`, and add it to `make_source()`.
+The research source retains the numerical pipeline used for the final evaluation, with portable local-manifest/output handling. Participant-trained models are not distributed. Re-running evaluation requires locally supplied recordings; the simulator and game can run without them.
 
-## Changing things
+## What is next?
 
-* Words: `DEFAULT_WORDS` in `config.py`. The library has 12 templates, so up to 12 words.
-* Templates: `LIBRARY` in `templates.py`. Each breath has depth (S/M/D), length
-  (short/normal/long), shape (smooth/sharp/ramp/plateau) and a pause. Levels and factors are
-  in `TemplateGenConfig`. Templates longer than 12 s are compressed uniformly.
-* Display window (4 s history + 12 s upcoming by default), theme, and the gap between training
-  repetitions: `DisplayConfig`.
-* **ECG + EMG only (no spirometer feedback)**: untick *Show live spirometer feedback*. The
-  spirometer is still recorded but not displayed, and `feedback_shown` is saved per trial. Trial
-  files hold every channel on a common time base with event markers, ready for ECG/EMG classification.
+Fresh-session testing, evaluation with intended users, more reliable calibration, and robust automatic word-end detection are important next steps. A higher retrospective score alone does not resolve those usability questions.
+
+## People
+
+**BMED 3110 team:** Al Ahmadi, Zain Ali, Fatih B. Inan, Hayden Lewis, and Shannen Wang.  
+**Repository contact:** [Fatih B. Inan](https://github.com/FatihBerkeInan) · [finan3@gatech.edu](mailto:finan3@gatech.edu)
+
+[Reproduction and source notes](docs/reproducibility.md)
+
+This repository contains selected software, aggregate results, and figures. Raw participant recordings, identifying metadata, trained participant models, development archives, and temporary outputs are excluded from the current source tree.
+

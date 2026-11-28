@@ -1,3 +1,0 @@
-procedure,correct,n,accuracy_percent,baseline_32_correct,gain_correct,gain_percentage_points,corrected_errors,new_errors,round_differences,round_level_signflip_p
-training_selected_points_fixed_ridge,9,24,37.5,10,-1,-4.166666666666666,1,2,"[0, 0, -1]",1.0
-training_selected_points_and_classifier,10,24,41.66666666666667,11,-1,-4.166666666666666,0,1,"[-1, 0, 0]",1.0

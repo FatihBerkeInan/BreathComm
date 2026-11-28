@@ -1,0 +1,4 @@
+Input,Decoder,Correct,Trials,Accuracy_percent,SD_across_recordings_percent
+Belt,Template correlation,342,408,83.8235294117647,17.914386539818754
+Belt + EMG,Adaptive hybrid,317,408,77.69607843137254,24.06863993051072
+EMG,EMG ensemble,98,408,24.019607843137255,20.01135809020415

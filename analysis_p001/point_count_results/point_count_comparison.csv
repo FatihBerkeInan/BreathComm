@@ -1,8 +1,0 @@
-points_per_channel,total_features,fixed_ridge_correct,fixed_ridge_accuracy_percent,fixed_ridge_round1_correct,fixed_ridge_round2_correct,fixed_ridge_round3_correct,selected_classifier_correct,selected_classifier_accuracy_percent,selected_classifier_round1_correct,selected_classifier_round2_correct,selected_classifier_round3_correct
-8,20,7,29.166666666666668,2,3,2,6,25.0,2,3,1
-16,36,8,33.33333333333333,2,3,3,9,37.5,3,3,3
-24,52,10,41.66666666666667,3,4,3,10,41.66666666666667,3,4,3
-32,68,10,41.66666666666667,3,4,3,11,45.83333333333333,3,4,4
-48,100,9,37.5,3,4,2,11,45.83333333333333,3,4,4
-64,132,9,37.5,2,4,3,10,41.66666666666667,3,4,3
-96,196,8,33.33333333333333,2,4,2,8,33.33333333333333,2,4,2

@@ -1,1 +1,0 @@
-"""Respiratory-pattern communication experiment."""

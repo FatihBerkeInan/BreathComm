@@ -1,1 +1,0 @@
-participant_id,trial_number,target_word,template_id,repetition_number,trial_start,countdown_start,target_start,target_end,trial_end,wall_start,wall_end,fs_nominal,fs_measured,n_samples,match_score,feedback_shown,match_indicator_shown,file,template_params

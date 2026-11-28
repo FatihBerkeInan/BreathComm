@@ -1,4 +1,0 @@
-procedure,old_correct,new_correct,gain_percentage_points,subject_bootstrap_95_low,subject_bootstrap_95_high,subject_signflip_two_sided_p,improved_subjects,worse_subjects
-EMG_robust_fixed,42,53,6.547619047619048,-3.571428571428571,19.047619047619047,0.4375,4,3
-Belt_timing_fixed,92,106,8.333333333333332,-1.1904761904761905,17.857142857142858,0.1875,4,2
-Combined_training_selected,62,100,22.61904761904762,8.928571428571429,35.714285714285715,0.046875,6,1

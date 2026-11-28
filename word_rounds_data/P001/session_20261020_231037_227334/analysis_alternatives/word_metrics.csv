@@ -1,5 +1,0 @@
-inputs,correct,n,accuracy_percent
-Respiratory belt,12,24,50.0
-EMG,3,24,12.5
-Belt + EMG,5,24,20.833333333333336
-Any inputs,12,24,50.0

@@ -1,7 +1,0 @@
-protocol,mode,sum,size,accuracy_percent
-pooled_held_round,belt,56,144,38.888888888888886
-pooled_held_round,combined,73,144,50.69444444444444
-pooled_held_round,emg,45,144,31.25
-unseen_subject,belt,47,144,32.638888888888886
-unseen_subject,combined,49,144,34.02777777777778
-unseen_subject,emg,15,144,10.416666666666666

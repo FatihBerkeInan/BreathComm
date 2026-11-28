@@ -1,5 +1,0 @@
-method,correct,n,accuracy_percent,balanced_accuracy_percent
-"Waveform features (68), Ridge",10,24,41.66666666666667,41.666666666666664
-"All respiratory features, Ridge",1,24,4.166666666666666,4.166666666666666
-"RFECV respiratory features, Ridge",2,24,8.333333333333332,8.333333333333332
-"All respiratory features, Extra Trees",6,24,25.0,25.0

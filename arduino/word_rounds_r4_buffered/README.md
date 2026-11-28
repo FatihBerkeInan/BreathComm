@@ -38,8 +38,8 @@ alongside maximum ISR duration.
 
 Flash `word_rounds_r4_buffered.ino` with board **Arduino UNO R4 Minima**
 (`arduino:renesas_uno:minima`). After flashing, open
-`run_word_rounds_buffered.bat` or `run_word_rounds.bat` in the project root.
-Both now use the buffered firmware. Change the port argument if Windows assigns another port.
+the command in [Hardware and acquisition](../../docs/hardware.md).
+Change the port argument to match the connected board.
 
 - Serial baud setting: 500000 (native USB CDC transport).
 - Sample rate: 1200 samples per second per channel.
@@ -58,7 +58,7 @@ the recording with an acquisition error, rather than silently ignoring data
 loss. Live hardware checks should confirm the measured rate, channel response,
 and zero overruns before collecting participant data. Recalibrate after flashing:
 the ADC count range has changed from 10-bit to 14-bit.
-The launchers request firmware identity explicitly so a rapid USB reconnect
+The acquisition application requests firmware identity explicitly so a rapid USB reconnect
 cannot miss the startup banner. The app sends `Stop` before closing a known
 buffered-firmware connection, avoiding Windows USB shutdown stalls.
 

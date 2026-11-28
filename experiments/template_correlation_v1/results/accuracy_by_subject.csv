@@ -1,7 +1,0 @@
-subject,belt_reconstructed_corr_mse_0ms,belt_reconstructed_corr_mse_250ms,belt_reconstructed_corr_mse_500ms,belt_reconstructed_corr_word_selected,combined_reconstructed_corr_mse_0ms,combined_reconstructed_corr_mse_250ms,combined_reconstructed_corr_mse_500ms,combined_reconstructed_corr_word_selected,direct_derivative_lag-0.5,direct_derivative_lag0.0,direct_derivative_lag0.25,direct_derivative_lag0.5,direct_derivative_lag1.0,direct_level_lag-0.5,direct_level_lag0.0,direct_level_lag0.25,direct_level_lag0.5,direct_level_lag1.0,direct_positive_derivative_lag-0.5,direct_positive_derivative_lag0.0,direct_positive_derivative_lag0.25,direct_positive_derivative_lag0.5,direct_positive_derivative_lag1.0,direct_training_selected,previous_belt_reconstruction_corr_0ms,previous_belt_reconstruction_corr_250ms,previous_belt_reconstruction_corr_500ms,reference_belt_emg_v4,reference_measured_spiro_template_corr,reference_top_belt_v4
-P002,17,16,16,16,19,17,16,20,12,18,6,0,0,2,15,18,18,6,10,18,5,0,0,16,16,16,16,20,20,20
-P004,10,10,9,12,13,13,13,12,6,12,11,7,1,1,4,8,10,8,4,8,7,7,2,8,11,10,9,12,18,12
-P005,11,15,13,11,12,12,9,12,6,13,4,1,0,0,10,16,12,0,6,12,5,2,0,16,12,15,13,10,16,11
-P006__final_,18,21,21,20,19,20,22,20,7,19,18,1,0,6,11,17,21,13,7,20,23,16,2,23,18,21,21,22,23,22
-P007,20,22,22,23,19,22,23,21,3,22,15,1,0,0,4,16,24,8,1,22,13,2,0,24,21,22,22,23,22,23
-P008__fin_,23,24,24,23,23,24,24,24,5,23,18,2,0,0,2,11,24,22,7,19,8,0,0,24,23,24,24,21,24,22
