@@ -123,10 +123,7 @@ Fresh-session testing, evaluation with intended users, more reliable calibration
 
 ## People
 
-**BMED 3110 team:** Al Ahmadi, Zain Ali, Fatih B. Inan, Hayden Lewis, and Shannen Wang.  
+**BMED 3110 team:** Fatih B. Inan, Al Ahmadi, Zain Ali, Hayden Lewis, and Shannen Wang.  
 **Repository contact:** [Fatih B. Inan](https://github.com/FatihBerkeInan) · [finan3@gatech.edu](mailto:finan3@gatech.edu)
 
 [Reproduction and source notes](docs/reproducibility.md)
-
-This repository contains selected software, aggregate results, and figures. Raw participant recordings, identifying metadata, trained participant models, development archives, and temporary outputs are excluded from the current source tree.
-
