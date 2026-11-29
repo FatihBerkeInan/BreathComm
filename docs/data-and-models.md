@@ -10,11 +10,11 @@ The [data-v1 release](https://github.com/FatihBerkeInan/breathcomm_app/releases/
 
 ## Quick start
 
-From a fresh copy of the repository, using Python 3.11 or newer:
+From a fresh copy of the repository, using Python 3.11 or 3.12:
 
 ```powershell
 python -m venv .venv
-.venv\Scripts\python.exe -m pip install -r research/requirements.txt
+.venv\Scripts\python.exe -m pip install -r research/requirements.txt -r research/release-environment.txt
 .venv\Scripts\python.exe tools/download_research_assets.py
 .venv\Scripts\python.exe research/replay_release.py --subject S01 --task words
 ```
