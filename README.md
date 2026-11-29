@@ -5,7 +5,7 @@
 
 Personalized decoding of three-breath patterns into eight everyday words.
 
-[How it works](#how-it-works) · [Results](#results) · [Try the simulator](#try-it-without-hardware) · [Methods](docs/methods.md) · [Code guide](docs/code-guide.md)
+[How it works](#how-it-works) · [Results](#results) · [Data & models](docs/data-and-models.md) · [Try the simulator](#try-it-without-hardware) · [Methods](docs/methods.md) · [Code guide](docs/code-guide.md)
 
 </div>
 
@@ -69,6 +69,12 @@ At **500 ms added acquisition delay**, belt-based reconstruction had mean **Pear
 
 [Detailed results and confusion matrices](docs/results.md) · [Evaluation choices and limitations](docs/methods.md) · [Aggregate result tables](results/)
 
+## Download the study data and models
+
+The [research release](https://github.com/FatihBerkeInan/breathcomm_app/releases/tag/data-v1) includes **18 numbered recordings**, **378 fold-trained model files**, saved predictions, and checksums. The 17-recording reporting cohort and S13 sensitivity recording are both available, with identifying metadata removed.
+
+[Download recordings](https://github.com/FatihBerkeInan/breathcomm_app/releases/download/data-v1/BreathComm-recordings-v1.zip) · [Download models](https://github.com/FatihBerkeInan/breathcomm_app/releases/download/data-v1/BreathComm-models-v1.zip) · [Replay or retrain](docs/data-and-models.md)
+
 ## Try it without hardware
 
 Use Python 3.11 or newer:
@@ -113,7 +119,7 @@ Choose **Demo (simulated)** in the application. Its score is a pattern-following
 | [Breathing-pattern game](poster_game/) | Interactive feedback, synthetic demo, and generated-signal checks |
 | [Figures and aggregate results](docs/figures/) | Selected final figures, with [summary CSVs](results/) |
 
-The research source retains the numerical pipeline used for the final evaluation, with portable local-manifest/output handling. Participant-trained models are not distributed. Re-running evaluation requires locally supplied recordings; the simulator and game can run without them.
+The research source retains the numerical pipeline used for the final evaluation, with portable local-manifest/output handling. The study recordings and saved evaluation models are available in the [research release](https://github.com/FatihBerkeInan/breathcomm_app/releases/tag/data-v1). Use the [download and replay guide](docs/data-and-models.md) to test the models or train new ones; the simulator and game can also run without study data.
 
 ## Development priorities
 

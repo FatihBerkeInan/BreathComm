@@ -36,3 +36,8 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
+
+# Downloaded release assets and extracted study artifacts
+.research_assets/
+dataset/
+pretrained/

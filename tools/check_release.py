@@ -11,7 +11,7 @@ ALLOWED_CSV = {'word-summary.csv', 'reconstruction-summary.csv', 'cohort-sensiti
 
 
 def main():
-    files = [p for p in ROOT.rglob('*') if p.is_file() and not any(x in p.parts for x in ['.git', '__pycache__', '.venv'])]
+    files = [p for p in ROOT.rglob('*') if p.is_file() and not any(x in p.parts for x in ['.git', '__pycache__', '.venv', '.research_assets', 'dataset', 'pretrained'])]
     for path in files:
         relative = path.relative_to(ROOT)
         assert not any(x in relative.parts for x in ['data', 'datasets', 'recordings', 'models', 'outputs']), relative

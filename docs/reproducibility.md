@@ -1,30 +1,29 @@
 # Reproduction and source notes
 
-This public source edition was assembled on 2026-11-28 from the final BreathComm Desktop project.
+## Public research assets
+
+The [data-v1 release](https://github.com/FatihBerkeInan/breathcomm_app/releases/tag/data-v1) contains the final study recordings, de-identified session metadata, saved evaluation models, selection settings, predictions, and archive checksums. See [download and replay instructions](data-and-models.md).
+
+All 18 final recording IDs are included. Main reporting uses 17 IDs, with S13 retained for sensitivity analysis. Repeated-recording groups are recorded without personal names. Sample CSV bytes retain their original hashes. Names, demographics, collection dates, serial-port fields and personal folder mappings are excluded; the public metadata hashes reflect those changes.
 
 ## Results provenance
 
-- Main word/reconstruction figures and summary tables: `Main_Publication_Results`.
-- Confusion matrices, hybrid comparison, and sensitivity table: `publication_results_excluding_S13`.
-- Protocol/hardware illustrations: the revised poster figure set.
-- Processing/evaluation diagram: final report outline figure set.
-- Numerical analysis source: `experiments/final_dataset_v1`.
+- Main word and reconstruction figures and tables: final publication result exports.
+- Confusion matrices, hybrid comparison and sensitivity table: the 17-ID reporting edition.
+- Numerical analysis source and saved models: final-dataset evaluation pipeline.
 
-These names describe local source editions, not additional data folders shipped in this repository. Figures are selected existing exports. No reranking, new fitting, model retuning, or new participant exclusion was performed for the repository presentation.
+The release does not retune models, change signal values, rerank recordings or introduce exclusions. Stored checkpoint models and predictions are retained as evaluation artifacts.
 
-## What can be reproduced publicly?
+## Replay verification
 
-The application simulator, synthetic calibration checks, aggregate counts, and software paths are available without study data. The public summary CSVs contain aggregate results only.
+The public source was tested against released S01 data and checkpoints. Word-system reload checks verified 72 held-out predictions. All 18 reconstruction checkpoints were reloaded, verifying 42,516 saved predictions. Source hashes were checked before and after evaluation. This is an end-to-end release check on one recording, not a fresh retraining of the full cohort.
 
-Reproducing study-level accuracy or fitting a participant-specific model requires authorized local recordings. Raw traces, individual recording tables, trial-level predictions, identifying metadata, personal folder mappings, participant-trained models, and notebook output are excluded from the current source tree.
+The archive integrity checks cover both downloads. All 378 model files were load-checked during packaging, and their individual hashes are indexed in the model archive. The packaging environment is recorded in [release-environment.txt](../research/release-environment.txt).
 
-## Packaging changes
+## Evaluation scope
 
-The public evaluator preserves the analysis functions and adds explicit local-manifest/output options. The manifest creator calculates hashes locally. Machine-specific temporary directories in the synthetic game tests are replaced with the operating system's temporary directory.
+Models are personalized, with entire rounds held out within each recording. They are not universal new-person classifiers. The direct belt template matcher uses training-round policy selection and is recomputed from the released signal and codebook. The simulator and synthetic checks are separate from study evaluation.
 
-The GUI simulator and research evaluation are separate workflows. Neither a running simulator nor a synthetic check confirms live physiological classification accuracy.
+## Team
 
-## Attribution
-
-BMED 3110 team: Al Ahmadi, Zain Ali, Fatih B. Inan, Hayden Lewis, and Shannen Wang, as listed in the final report outline. This repository presents a collaborative course project and subsequent research/development work. Contact Fatih B. Inan for project questions.
-
+Fatih B. Inan · Al Ahmadi · Zain Ali · Hayden Lewis · Shannen Wang

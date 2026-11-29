@@ -6,7 +6,7 @@
 - `python -m word_rounds --source sim --participant DEMO`: three-round acquisition interface.
 - `python poster_game/app.py`: pattern-following game with a simulated mode.
 
-The game stores newly generated local scores/recordings under its ignored data directory. No saved scores or study recordings are included.
+The game stores newly generated local scores/recordings under its ignored data directory. Study recordings and trained evaluation models are provided separately through the [research release](data-and-models.md).
 
 ## Analysis source
 
@@ -21,7 +21,11 @@ The [research](../research/) directory contains:
 | evaluate.py | Training-round policy choice, held-out evaluation, model reload checks, and source-hash verification |
 | prepare_manifest.py | Create a private local input manifest from a supplied recording |
 
-The numerical functions come from the final evaluation. The public adapter replaces the original Desktop-specific input manifest and output paths with explicit command-line arguments. It does not distribute recording-derived models.
+The numerical functions come from the final evaluation. The public adapter replaces the original Desktop-specific input manifest and output paths with explicit command-line arguments. Saved recording-derived evaluation models are available as release downloads.
+
+## Running with the released data
+
+Follow the [download and replay guide](data-and-models.md). It includes verified downloads, a saved-model replay wrapper, and commands for training from scratch.
 
 ## Running with your own local recording
 
