@@ -1,9 +1,9 @@
 <div align="center">
 
 # BreathComm
-### Exploring communication through controlled breathing
+### A wearable interface for breathing-based communication
 
-A wearable-sensing research prototype that maps three-breath patterns to eight everyday words.
+Personalized decoding of three-breath patterns into eight everyday words.
 
 [How it works](#how-it-works) · [Results](#results) · [Try the simulator](#try-it-without-hardware) · [Methods](docs/methods.md) · [Code guide](docs/code-guide.md)
 
@@ -11,13 +11,11 @@ A wearable-sensing research prototype that maps three-breath patterns to eight e
 
 ---
 
-## The idea
+## Project overview
 
-Could someone express **“help,” “water,” or “pain”** through a deliberate breathing pattern?
+BreathComm investigates controlled breathing as an accessible communication channel. Three-breath patterns encode words such as **“help,” “water,” and “pain,”** with depth, duration, and timing providing the structure for personalized decoding.
 
-BreathComm explores that question using a respiratory belt, surface electromyography (EMG), and a spirometer reference. The project combines signal acquisition, personalized word decoding, waveform reconstruction, and interactive training tools. It began as a Georgia Tech BMED 3110 team project.
-
-**Research prototype:** the reported results come from retrospective development evaluation within recordings. They do not establish clinical usefulness, unseen-person performance, or fresh live accuracy.
+The system integrates respiratory-belt and surface EMG acquisition, calibrated word templates, signal classification, spirometer waveform reconstruction, and interactive training interfaces. Reported performance reflects retrospective evaluation within recordings; prospective validation is a subsequent development stage.
 
 ## How it works
 
@@ -67,7 +65,7 @@ At **500 ms added acquisition delay**, belt-based reconstruction had mean **Pear
 
 <p align="center"><img src="docs/figures/reconstruction.svg" alt="Reconstruction correlation and R squared for belt, combined, and EMG inputs at 500 ms added delay" width="780"></p>
 
-**How to read these numbers:** three complete rounds were evaluated by holding out one round at a time within each recording. The reporting cohort has 17 numbered recording IDs, each contributing 24 word trials. Recording IDs can include repeat recordings from the same person. One near-floor belt recording was excluded after results were reviewed. Including all 18 IDs gives **80.1%** belt word accuracy.
+**Evaluation design:** three complete rounds were evaluated by holding out one round at a time within each recording. The reporting cohort has 17 numbered recording IDs, each contributing 24 word trials. Recording IDs can include repeat recordings from the same person. One near-floor belt recording was excluded after results were reviewed. Including all 18 IDs gives **80.1%** belt word accuracy.
 
 [Detailed results and confusion matrices](docs/results.md) · [Evaluation choices and limitations](docs/methods.md) · [Aggregate result tables](results/)
 
@@ -117,13 +115,14 @@ Choose **Demo (simulated)** in the application. Its score is a pattern-following
 
 The research source retains the numerical pipeline used for the final evaluation, with portable local-manifest/output handling. Participant-trained models are not distributed. Re-running evaluation requires locally supplied recordings; the simulator and game can run without them.
 
-## What is next?
+## Development priorities
 
-Fresh-session testing, evaluation with intended users, more reliable calibration, and robust automatic word-end detection are important next steps. A higher retrospective score alone does not resolve those usability questions.
-
-## People
-
-**BMED 3110 team:** Fatih B. Inan, Al Ahmadi, Zain Ali, Hayden Lewis, and Shannen Wang.  
-**Repository contact:** [Fatih B. Inan](https://github.com/FatihBerkeInan) · [finan3@gatech.edu](mailto:finan3@gatech.edu)
+Further development focuses on fresh-session evaluation, testing with intended users, calibration consistency, and automatic word-end detection. These priorities connect decoding performance with the reliability and usability of the complete communication workflow.
 
 [Reproduction and source notes](docs/reproducibility.md)
+
+## Team
+
+Fatih B. Inan · Al Ahmadi · Zain Ali · Hayden Lewis · Shannen Wang
+
+[Research profile](https://scholar.google.com/citations?user=NAZg13cAAAAJ) · [finan3@gatech.edu](mailto:finan3@gatech.edu)
