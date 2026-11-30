@@ -1,0 +1,4 @@
+outcome,mode,n,above,below,ties,p_raw,p_Holm,family,significant_Holm_005
+Median recording-level accuracy greater than 12.5%,Belt,17,17,0,0,7.62939453125e-06,2.288818359375e-05,3 one-sided exact sign tests,True
+Median recording-level accuracy greater than 12.5%,Belt + EMG,17,16,0,1,1.52587890625e-05,3.0517578125e-05,3 one-sided exact sign tests,True
+Median recording-level accuracy greater than 12.5%,EMG,17,11,4,2,0.05923461914062499,0.05923461914062499,3 one-sided exact sign tests,False

@@ -1,0 +1,4 @@
+outcome,comparison,n,mean_difference,SD_difference,p_raw,p_Holm,family,significant_Holm_005
+Matched adaptive-hybrid family accuracy (%),Belt minus Belt + EMG,17,0.4901960784314118,1.3837732586565097,0.5,0.5,3 matched-family comparisons,False
+Matched adaptive-hybrid family accuracy (%),Belt minus EMG,17,54.1666666666667,28.98005779842413,6.103515625e-05,0.00018310546875,3 matched-family comparisons,True
+Matched adaptive-hybrid family accuracy (%),Belt + EMG minus EMG,17,53.6764705882353,29.23661081186925,6.103515625e-05,0.00018310546875,3 matched-family comparisons,True

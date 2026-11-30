@@ -1,0 +1,10 @@
+cohort,outcome,comparison,n,mean_difference,SD_difference,p_raw,p_Holm,family,significant_Holm_005
+"17 recording IDs, S13 excluded",Word accuracy (%),Belt minus Belt + EMG,17,6.127450980392118,16.47794500441816,0.1640625,0.328125,9 primary comparisons,False
+"17 recording IDs, S13 excluded",Word accuracy (%),Belt minus EMG,17,59.80392156862752,31.003933178695608,6.103515625e-05,0.00042724609375,9 primary comparisons,True
+"17 recording IDs, S13 excluded",Word accuracy (%),Belt + EMG minus EMG,17,53.6764705882353,29.23661081186925,6.103515625e-05,0.00042724609375,9 primary comparisons,True
+"17 recording IDs, S13 excluded",Reconstruction r,Belt minus Belt + EMG,17,0.00873571905382353,0.025397914886275817,0.175506591796875,0.328125,9 primary comparisons,False
+"17 recording IDs, S13 excluded",Reconstruction r,Belt minus EMG,17,0.40898831604311764,0.1941497783177906,1.52587890625e-05,0.0001373291015625,9 primary comparisons,True
+"17 recording IDs, S13 excluded",Reconstruction r,Belt + EMG minus EMG,17,0.4002525969892353,0.19366988409163077,1.52587890625e-05,0.0001373291015625,9 primary comparisons,True
+"17 recording IDs, S13 excluded",Reconstruction R2,Belt minus Belt + EMG,17,0.0611889660012353,0.1314814134462655,0.0531005859375,0.1593017578125,9 primary comparisons,False
+"17 recording IDs, S13 excluded",Reconstruction R2,Belt minus EMG,17,0.2865571453781176,0.2008935912767352,6.103515625e-05,0.00042724609375,9 primary comparisons,True
+"17 recording IDs, S13 excluded",Reconstruction R2,Belt + EMG minus EMG,17,0.22536817937664708,0.27909773895349316,0.00604248046875,0.024169921875,9 primary comparisons,True

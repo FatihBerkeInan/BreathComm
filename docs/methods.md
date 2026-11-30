@@ -34,7 +34,11 @@ EMG-only models exclude belt inputs. Candidate regressors include ridge and hist
 
 ## Uncertainty
 
-Means and sample SD describe recording IDs. Error bars are not independence-based confidence intervals. No significance stars or new inferential claims are added to this presentation. Negative R² values are retained.
+Means and sample SD describe recording IDs. Error bars are not independence-based confidence intervals. Negative R² values are retained. The original plots remain descriptive; additional exploratory tests are reported in the [results text and CSV tables](results.md#additional-exploratory-statistical-results).
+
+The saved tests enumerate all 2^17 sign-flip assignments across paired recording-level summaries, using the absolute mean difference for two-sided p-values. Holm correction covers nine primary comparisons: three system pairs for word accuracy, reconstruction Pearson r, and reconstruction R² at 500 ms. Correlation comparisons use arithmetic r without Fisher transformation. Three matched-decoder accuracy tests and three one-sided exact sign tests of median accuracy above 12.5% form separately Holm-adjusted secondary families; sign-test ties are omitted. Significance is assessed at adjusted p < 0.05. RMSE and 0-versus-500 ms comparisons remain descriptive. The complete 18-ID sensitivity analysis uses 2^18 assignments and a separate nine-test Holm family.
+
+These analyses were added after result review and exclusion, so they are exploratory. Paired permutation tests assume independent units and exchangeable labels/sign-symmetric paired differences. Because recording IDs are not established here as independent unique participants, p-values are conditional on that assumption. If IDs repeat a participant, participant-level grouping and reanalysis are needed. Neither breaths, samples, word trials nor cross-validation folds are treated as independent replicates. Nonsignificant results do not establish equivalence.
 
 ## Live interfaces
 
