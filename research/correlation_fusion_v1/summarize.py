@@ -101,7 +101,7 @@ def summarize(source, output):
 
     plt.rcParams.update({'font.family': 'DejaVu Sans', 'svg.fonttype': 'none',
                          'axes.spines.top': False, 'axes.spines.right': False})
-    plot_word_accuracy(report, figures / 'accuracy.svg')
+    plot_word_accuracy(report, figures / 'word-accuracy-paired.svg')
 
     fig, ax = plt.subplots(figsize=(7.2, 3.6), layout='constrained')
     bars = ax.bar(range(len(weight_counts)), weight_counts, color='#a9500b', width=.55)

@@ -51,7 +51,7 @@ The included buffered firmware targets an **Arduino UNO R4 Minima**, requests **
 | Belt + EMG | Weighted correlation fusion | 350 / 408 | **85.8%** |
 | EMG | Learned EMG template correlation | 95 / 408 | 23.3% |
 
-<p align="center"><img src="results/correlation_fusion_v1/figures/accuracy.svg" alt="Paired word accuracy for belt, belt plus EMG, and EMG across 17 recording IDs" width="650"></p>
+<p align="center"><img src="results/correlation_fusion_v1/figures/word-accuracy-paired.svg" alt="Paired word accuracy for belt, belt plus EMG, and EMG across 17 recording IDs" width="650"></p>
 
 *Each dot is a recording ID. Gray lines connect the same ID across inputs, black diamonds and whiskers show mean ± sample SD, and the dashed line marks 12.5% chance.*
 

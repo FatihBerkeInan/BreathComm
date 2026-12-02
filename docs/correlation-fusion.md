@@ -10,7 +10,7 @@ Belt + EMG fusion classified **350 of 408 words (85.8%)** across the 17 reportin
 
 The reporting cohort follows the [S13 exclusion](methods.md#reporting-exclusion). [Exact accuracy and SD](../results/correlation_fusion_v1/accuracy.csv)
 
-![Word accuracy by decoder, shown as mean and sample standard deviation across recording IDs](../results/correlation_fusion_v1/figures/accuracy.svg)
+![Word accuracy by decoder, shown as mean and sample standard deviation across recording IDs](../results/correlation_fusion_v1/figures/word-accuracy-paired.svg)
 
 Each dot is a recording ID. Gray lines connect the same ID across inputs, black diamonds and whiskers show mean ± sample SD, and the dashed line marks 12.5% chance.
 
