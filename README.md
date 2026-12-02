@@ -50,15 +50,14 @@ The included buffered firmware targets an **Arduino UNO R4 Minima**, requests **
 | Respiratory belt | Belt template correlation | 342 / 408 | 83.8% |
 | Belt + EMG | Weighted correlation fusion | 350 / 408 | **85.8%** |
 | EMG | Learned EMG template correlation | 95 / 408 | 23.3% |
-| Belt + EMG | Previous adaptive hybrid | 317 / 408 | 77.7% |
 
-<p align="center"><img src="results/correlation_fusion_v1/figures/accuracy.svg" alt="Held-out word accuracy for the new correlation-fusion decoder and comparison methods across 17 recording IDs" width="780"></p>
+<p align="center"><img src="results/correlation_fusion_v1/figures/accuracy.svg" alt="Paired word accuracy for belt, belt plus EMG, and EMG across 17 recording IDs" width="650"></p>
 
-*Bars show the mean accuracy across 17 recording IDs, whiskers show sample SD, and the dashed line marks 12.5% chance.*
+*Each dot is a recording ID. Gray lines connect the same ID across inputs, black diamonds and whiskers show mean ± sample SD, and the dashed line marks 12.5% chance.*
 
-Fusion scored 2.0 percentage points above belt alone and 8.1 points above the previous hybrid. Neither difference reached statistical significance after Holm correction.
+Fusion scored 2.0 percentage points above belt alone. The difference did not reach statistical significance after Holm correction (adjusted p = 0.50).
 
-[Statistical tests and confusion matrices](docs/correlation-fusion.md) · [Decoder code](research/correlation_fusion_v1/) · [Original results and paired chart](docs/results.md#word-classification)
+[Statistical tests and confusion matrices](docs/correlation-fusion.md) · [Decoder code](research/correlation_fusion_v1/)
 
 ### Spirometer waveform reconstruction
 
@@ -68,7 +67,7 @@ At **500 ms added acquisition delay**, belt-based reconstruction had mean **Pear
 
 **Evaluation design:** three complete rounds were evaluated by holding out one round at a time within each recording. The reporting cohort has 17 numbered recording IDs, each contributing 24 word trials. Recording IDs can include repeat recordings from the same person. One near-floor belt recording was excluded after results were reviewed. Including all 18 IDs gives **80.1%** belt word accuracy.
 
-[Detailed results and confusion matrices](docs/results.md) · [Evaluation choices and limitations](docs/methods.md) · [Aggregate result tables](results/)
+[Detailed results and confusion matrices](docs/correlation-fusion.md) · [Evaluation choices and limitations](docs/methods.md) · [Aggregate result tables](results/)
 
 ## Download the study data and models
 

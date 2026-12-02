@@ -1,30 +1,28 @@
 # Correlation-fusion word decoding
 
-The new belt + EMG decoder classified **350 of 408 words (85.8%)** across the 17 reporting recording IDs. It scored 8.1 percentage points above the previous adaptive hybrid and 2.0 points above belt template matching. Both comparisons fell short of the adjusted significance threshold.
+Belt + EMG fusion classified **350 of 408 words (85.8%)** across the 17 reporting recording IDs. It scored 2.0 percentage points above belt template matching (adjusted p = 0.50).
 
 | Decoder | Reporting cohort, 17 IDs | Sensitivity, all 18 IDs |
 | --- | ---: | ---: |
 | Belt template correlation | 342/408 (83.8%) | 346/432 (80.1%) |
 | Belt + EMG correlation fusion | **350/408 (85.8%)** | **355/432 (82.2%)** |
 | EMG template correlation | 95/408 (23.3%) | 104/432 (24.1%) |
-| Previous belt + EMG adaptive hybrid | 317/408 (77.7%) | 325/432 (75.2%) |
 
-The reporting cohort follows the original [S13 exclusion](methods.md#reporting-exclusion). The previous EMG ensemble scored 24.0% on that cohort and is documented with the original evaluation. [Previous results](results.md) � [Exact accuracy and SD](../results/correlation_fusion_v1/accuracy.csv)
+The reporting cohort follows the [S13 exclusion](methods.md#reporting-exclusion). [Exact accuracy and SD](../results/correlation_fusion_v1/accuracy.csv)
 
 ![Word accuracy by decoder, shown as mean and sample standard deviation across recording IDs](../results/correlation_fusion_v1/figures/accuracy.svg)
 
-Bars show mean accuracy, whiskers show sample SD across recording IDs, and the dashed line marks 12.5% uniform chance.
+Each dot is a recording ID. Gray lines connect the same ID across inputs, black diamonds and whiskers show mean ± sample SD, and the dashed line marks 12.5% chance.
 
 ## Exploratory statistical comparisons
 
-The two-sided exact paired permutation test uses the absolute mean paired difference. For the grouped analysis, average each known repeat-recording pair before testing, giving each group equal weight. The test then flips the signs of group differences under the assumption of independent groups and sign symmetry. Holm adjustment covers the two fusion comparisons separately within each cohort and unit of analysis. These retrospective tests use the same development dataset as the original evaluation.
+The two-sided exact paired permutation test uses the absolute mean paired difference. For the grouped analysis, average each known repeat-recording pair before testing, giving each group equal weight. The test then flips the signs of group differences under the assumption of independent groups and sign symmetry. Holm adjustment covers the two fusion comparisons separately within each cohort and unit of analysis. These tests use the retrospective development dataset.
 
 | Fusion compared with | Mean difference, recording IDs | Raw p, recording IDs | Holm p, recording IDs | Holm p, repeats grouped |
 | --- | ---: | ---: | ---: | ---: |
 | Belt template | +1.96 pp | 0.5000 | 0.5000 | 0.5000 |
-| Previous adaptive hybrid | +8.09 pp | 0.0371 | 0.0742 | 0.0586 |
 
-The recording-level analysis uses 17 IDs and the grouped analysis uses 15 groups. With all 18 recording IDs included, grouped Holm p-values were 0.3125 against belt and 0.1333 against the previous hybrid. [All paired tests and effect estimates](../results/correlation_fusion_v1/paired-tests.csv)
+The recording-level analysis uses 17 IDs and the grouped analysis uses 15 groups. With all 18 recording IDs included, the grouped Holm p-value against belt was 0.3125. [All paired tests and effect estimates](../results/correlation_fusion_v1/paired-tests.csv)
 
 ## How the decoder uses EMG
 

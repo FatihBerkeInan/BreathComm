@@ -15,6 +15,41 @@ WORDS = ['YES', 'NO', 'HELP', 'WATER', 'STOP', 'PAIN', 'MORE', 'BATHROOM']
 REPEATS = {'S15': 'S07', 'S12': 'S09'}
 
 
+def plot_word_accuracy(report, path):
+    """Match the original publication figure's paired-dot layout and styling."""
+    accuracy = report.groupby(['subject', 'method']).correct.mean().unstack() * 100
+    values = accuracy[METHODS[:3]].to_numpy()
+    labels = ['Belt', 'Belt + EMG', 'EMG']
+    colors = ['#0072B2', '#D55E00', '#009E73']
+    style = {'font.family': 'DejaVu Sans', 'font.size': 9, 'axes.titlesize': 10,
+             'axes.labelsize': 9, 'xtick.labelsize': 8, 'ytick.labelsize': 8,
+             'axes.spines.top': False, 'axes.spines.right': False, 'axes.linewidth': .7,
+             'svg.fonttype': 'none', 'savefig.facecolor': 'white'}
+    with plt.rc_context(style):
+        fig, ax = plt.subplots(figsize=(90 / 25.4, 85 / 25.4), layout='constrained')
+        jitter = np.random.default_rng(13).uniform(-.12, .12, len(values))
+        for offset, row in zip(jitter, values):
+            ax.plot(np.arange(3) + offset, row, color='.70', lw=.55, alpha=.45, zorder=1)
+        for i, (column, color) in enumerate(zip(values.T, colors)):
+            ax.scatter(i + jitter, column, s=22, facecolor=color, edgecolor='white',
+                       lw=.45, alpha=.85, zorder=2)
+            ax.errorbar(i + .23, column.mean(), yerr=column.std(ddof=1), fmt='D',
+                        color='black', ms=4, capsize=3, lw=1.2, zorder=4)
+        ax.set_xticks(range(3), labels)
+        ax.set_xlim(-.35, 2.4)
+        ax.set_ylabel('Word accuracy (%)')
+        ax.set_title('Word decoding', loc='left', fontweight='bold')
+        ax.grid(axis='y', color='.91', lw=.55)
+        ax.set_axisbelow(True)
+        ax.set_ylim(-5, 120)
+        ax.axhline(12.5, color='.45', ls='--', lw=.8)
+        ax.set_yticks([0, 25, 50, 75, 100])
+        for i, column in enumerate(values.T):
+            ax.text(i, 115, f'{column.mean():.1f}%', ha='center', fontsize=9, fontweight='bold')
+        fig.savefig(path, dpi=600, bbox_inches='tight', pad_inches=.07)
+        plt.close(fig)
+
+
 def paired_test(differences):
     values = np.asarray(differences, dtype=float)
     observed = abs(values.sum())
@@ -66,21 +101,7 @@ def summarize(source, output):
 
     plt.rcParams.update({'font.family': 'DejaVu Sans', 'svg.fonttype': 'none',
                          'axes.spines.top': False, 'axes.spines.right': False})
-    fig, ax = plt.subplots(figsize=(8.8, 4.2), layout='constrained')
-    data = summary.iloc[:4]
-    pos = np.arange(4)
-    colors = ['#246c99', '#a9500b', '#05785e', '#677384']
-    ax.barh(pos, data.mean_accuracy_pct, color=colors, height=.58)
-    ax.errorbar(data.mean_accuracy_pct, pos, xerr=data.sd_pct, fmt='none', color='#202a38', capsize=4)
-    for i, row in enumerate(data.itertuples()):
-        ax.text(107, i, f'{row.mean_accuracy_pct:.1f}%', va='center', fontweight='bold')
-    ax.axvline(12.5, linestyle='--', color='#606978', lw=1)
-    ax.set(yticks=pos, yticklabels=LABELS, xlim=(0, 119), xticks=np.arange(0,101,20),
-           xlabel='Word accuracy (%)', title='Held-out word accuracy across 17 recording IDs')
-    ax.invert_yaxis()
-    ax.grid(axis='x', alpha=.2)
-    fig.savefig(figures / 'accuracy.svg')
-    plt.close(fig)
+    plot_word_accuracy(report, figures / 'accuracy.svg')
 
     fig, ax = plt.subplots(figsize=(7.2, 3.6), layout='constrained')
     bars = ax.bar(range(len(weight_counts)), weight_counts, color='#a9500b', width=.55)
