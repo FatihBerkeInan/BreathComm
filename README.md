@@ -43,7 +43,11 @@ The included buffered firmware targets an **Arduino UNO R4 Minima**, requests **
 
 ## Results
 
-### Eight-word classification
+### Correlation-fusion word decoding
+
+The follow-up decoder scored **85.8% (350/408)** with belt + EMG, compared with **83.8%** for belt template matching and **77.7%** for the previous hybrid. Neither fusion comparison reached the Holm-adjusted significance threshold. [New graphs and statistical results](docs/correlation-fusion.md) · [Decoder code](research/correlation_fusion_v1/)
+
+### Original eight-word evaluation
 
 **342 of 408 held-out words were decoded correctly with the belt template-correlation method: 83.8%.**
 

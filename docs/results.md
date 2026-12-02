@@ -1,5 +1,7 @@
 # Results
 
+This page preserves the original evaluation, including the original hybrid decoder, reconstruction, figures, and statistical comparisons. See the [follow-up correlation-fusion experiment](correlation-fusion.md) for the new decoder. The [original repository snapshot](https://github.com/FatihBerkeInan/BreathComm/tree/c2919a3070f1d14d220114a76cded35d6672f939) contains the prior code and results together.
+
 These results use the reporting choices described in [Methods](methods.md).
 
 ## Word classification

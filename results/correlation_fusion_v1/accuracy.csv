@@ -1,0 +1,9 @@
+cohort,method,recording_ids,correct,trials,mean_accuracy_pct,sd_pct
+Reporting cohort,belt_correlation,17,342,408,83.8235294117647,17.914386539818754
+Reporting cohort,new_correlation_fusion,17,350,408,85.7843137254902,17.05656080046236
+Reporting cohort,emg_template_only,17,95,408,23.284313725490193,17.309154280190146
+Reporting cohort,original_combined_hybrid,17,317,408,77.69607843137254,24.06863993051072
+All recordings,belt_correlation,18,346,432,80.09259259259258,23.507558388310162
+All recordings,new_correlation_fusion,18,355,432,82.17592592592594,22.5428765194677
+All recordings,emg_template_only,18,104,432,24.074074074074076,17.123372230469382
+All recordings,original_combined_hybrid,18,325,432,75.23148148148147,25.584356107095395

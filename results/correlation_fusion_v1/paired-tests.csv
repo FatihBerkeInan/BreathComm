@@ -1,0 +1,9 @@
+cohort,unit,n,method,comparator,mean_difference_pp,exact_p,holm_p
+Reporting cohort,Recording ID,17,new_correlation_fusion,belt_correlation,1.96078431372549,0.5,0.5
+Reporting cohort,Recording ID,17,new_correlation_fusion,original_combined_hybrid,8.088235294117645,0.037109375,0.07421875
+Reporting cohort,Repeat recordings grouped,15,new_correlation_fusion,belt_correlation,2.222222222222222,0.5,0.5
+Reporting cohort,Repeat recordings grouped,15,new_correlation_fusion,original_combined_hybrid,8.888888888888888,0.029296875,0.05859375
+All recordings,Recording ID,18,new_correlation_fusion,belt_correlation,2.0833333333333335,0.3125,0.3125
+All recordings,Recording ID,18,new_correlation_fusion,original_combined_hybrid,6.944444444444443,0.0743408203125,0.148681640625
+All recordings,Repeat recordings grouped,16,new_correlation_fusion,belt_correlation,2.34375,0.3125,0.3125
+All recordings,Repeat recordings grouped,16,new_correlation_fusion,original_combined_hybrid,7.552083333333332,0.066650390625,0.13330078125
