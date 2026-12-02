@@ -45,23 +45,20 @@ The included buffered firmware targets an **Arduino UNO R4 Minima**, requests **
 
 ### Correlation-fusion word decoding
 
-The follow-up decoder scored **85.8% (350/408)** with belt + EMG, compared with **83.8%** for belt template matching and **77.7%** for the previous hybrid. Neither fusion comparison reached the Holm-adjusted significance threshold. [New graphs and statistical results](docs/correlation-fusion.md) · [Decoder code](research/correlation_fusion_v1/)
-
-### Original eight-word evaluation
-
-**342 of 408 held-out words were decoded correctly with the belt template-correlation method: 83.8%.**
-
-| Input | Evaluated decoder | Correct / total | Word accuracy |
+| Input | Decoder | Correct / total | Word accuracy |
 | :--- | :--- | ---: | ---: |
-| Respiratory belt | Template correlation | 342 / 408 | **83.8%** |
-| Belt + EMG | Adaptive hybrid | 317 / 408 | **77.7%** |
-| EMG | EMG ensemble | 98 / 408 | **24.0%** |
+| Respiratory belt | Belt template correlation | 342 / 408 | 83.8% |
+| Belt + EMG | Weighted correlation fusion | 350 / 408 | **85.8%** |
+| EMG | Learned EMG template correlation | 95 / 408 | 23.3% |
+| Belt + EMG | Previous adaptive hybrid | 317 / 408 | 77.7% |
 
-These are the best evaluated systems for each input setup. Because decoder families differ, this comparison does not isolate the effect of adding a sensor. In the supplementary hybrid comparison, belt accuracy is 78.2% and combined accuracy is 77.7%.
+<p align="center"><img src="results/correlation_fusion_v1/figures/accuracy.svg" alt="Held-out word accuracy for the new correlation-fusion decoder and comparison methods across 17 recording IDs" width="780"></p>
 
-<p align="center"><img src="docs/figures/word-accuracy.svg" alt="Final word accuracy across 17 recording IDs, with individual recording points and descriptive mean plus sample SD" width="650"></p>
+*Bars show the mean accuracy across 17 recording IDs, whiskers show sample SD, and the dashed line marks 12.5% chance.*
 
-*Points represent recording IDs; black diamonds and bars show the mean and sample SD. The dashed line is eight-class chance, 12.5%.*
+Fusion scored 2.0 percentage points above belt alone and 8.1 points above the previous hybrid. Neither difference reached statistical significance after Holm correction.
+
+[Statistical tests and confusion matrices](docs/correlation-fusion.md) · [Decoder code](research/correlation_fusion_v1/) · [Original results and paired chart](docs/results.md#word-classification)
 
 ### Spirometer waveform reconstruction
 
